@@ -2228,3 +2228,40 @@ Qivalis B.V.",NL,https://qivalis.eu/trust-center/white-paper,,,,2,004a824307908a
 2026-11-23,casps,changed,f85b6a955c7ac0d4,549300OOZDNZ3F2XJW21,Hidden Road Partners CIV NL B.V.,NL,,last_update_changed,ae_commercial_name|ac_lastupdate,"register row content changed (ae_commercial_name, ac_lastupdate)",2,dce3a7b1d869998e,d74b403ba4231ccb
 2026-11-23,casps,added,cfbd7f1da5539bd3,254900QWGNL1STBZDC19,"Uphold Digital Assets Europe, Unipessoal Lda",PT,,,,,2,a13bf4773d964c77,141d8eee11f2c9fb
 2026-11-23,ncasp,added,066bcb938d45e6b7,,Swipelux OÜ,EE,,,,,2,e993aa8c1c801dd0,7b05a2bc4af64a6c
+2026-11-30,other-wp,changed,9fd2e859c55b0fa3,984500R35C7N1E698319,DGRX Sales GmbH,AT,WWW.DESERTGREENER.IO,last_update_changed,wp_lastupdate,register row content changed (wp_lastupdate),2,0fddb029cb6c831d,783a8c4a168b3a41
+2026-11-30,other-wp,added,506b3e1f3b3089fd,,K2 Digital Assets LLC,IE,https://www.k2powerblock.com/whitepaper,,,,2,197a45846191e77c,d6b30ea748a8ddc0
+2026-11-30,other-wp,added,13bef2b876e0a254,254900O71GPRAB092V10,Axis Robotics Limited,IE,https://axisrobotics.ai/mica_whitepaper/,modification_noted,,,2,3c45c4303e8d9638,43f471bc1475bc60
+2026-11-30,other-wp,added,5ace83f30c969842,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://dash.eunice.ai/mica_whitepaper,,,,2,bf430a81bfe603b6,a5c4df6183265404
+2026-11-30,other-wp,added,f91818af1e939840,,MINI LABS CORP.,IE,https://minicoin.xyz/whitepaper-mica,modification_noted,,,2,86b404664a8f6208,3c5842c97e3d79be
+2026-11-30,other-wp,added,6107cd1f21161832,,"Xsolla ZK, Inc.",IE,https://xsolla.org/mica-whitepaper.html,,,,2,2041ae462ab72a45,71dcff2c0786097a
+2026-11-30,other-wp,added,977cb0d3408c1050,984500067FABE8B3C405,Metaco Intelligence Foundation,IE,https://www.zoth.io/,,,,2,3562eef5da712e41,4ed6782717459b93
+2026-11-30,other-wp,added,629cab613aaab638,984500E0LJ1003E4C014,Ultima Liquiditas JE Ltd.,IE,https://jumper.xyz/it,,,,2,4c2fca786a9e4035,126698df79e05bbc
+2026-11-30,other-wp,added,db5776915f798b9b,,Aerodrome Foundation,MT,https://aero.xyz/documents/legal-disclosures.pdf,modification_noted,,,2,b0d1b9e066ebc7d3,2982fb8b4d52db56
+2026-11-30,other-wp,added,e6f8c62b98401c85,,GLMall Marketplace Ltd,MT,https://www.glbrain.com/download/WhitePaper-%7BToken%20id%7D-%7BEntity%20id%7D-%7BCountry%20code%7D-261117083250-en.xhtml,,,,2,a030f8dd2b7c35a6,1f3921f019e3af4f
+2026-11-30,other-wp,added,10662e1657c81e30,,Sei Foundation,MT,https://my.okx.com/whitepaper/sei-sei.xhtml,modification_noted,,,2,7f6ed1de861399bc,19caf2df2555f52a
+2026-11-30,other-wp,removed,1f1a15139a8618be,,Bright Signal Invest AS,NO,https://disclosuretoken.com,,,not in two consecutive exports (missing since 2026-11-23),2,84f3e8fdf72659c8,817628549a5b4352
+2026-11-30,emt-wp,changed,a242ee6d5a157561,969500OYUDADGZKCR583,Circle Internet Financial Europe SAS,FR,https://www.circle.com/fr/legal/mica-eurc-whitepaper,last_update_changed,ae_DTI|wp_lastupdate,"register row content changed (ae_DTI, wp_lastupdate)",2,2ef5700d49d7641d,bc00aa43c047998b
+2026-11-30,emt-wp,changed,97a900f3f0745aaf,969500OYUDADGZKCR583,Circle Internet Financial Europe SAS,FR,https://www.circle.com/fr/legal/mica-usdc-whitepaper,last_update_changed,ae_DTI|wp_lastupdate,"register row content changed (ae_DTI, wp_lastupdate)",2,faa6f4ff6c0ed7da,5fe716851bbeb7d1
+2026-11-30,casps,changed,d5b4f64470236bdd,9845002BEC2C588CC678,Validvent Technology GmbH,AT,,last_update_changed,ae_address|ac_lastupdate,"register row content changed (ae_address, ac_lastupdate)",2,f808d8728160a089,9f195e31807d66a8
+2026-11-30,casps,changed,04501a8ea3bdd9a4,254900ERDZ4CZ5IF7P56,WB-Shields Innovations GmbH,AT,,,ae_address,register row content changed (ae_address),2,c20b3157bf4b2215,396874fa7dd1dc1d
+2026-11-30,casps,changed,2f9fa20ab73f7de0,984500I2EA955E934537,Krypto Knight Ltd,CY,,last_update_changed,ae_address|ac_lastupdate,"register row content changed (ae_address, ac_lastupdate)",2,dd3ba70fc7daaf00,f14d5ce67ab8fdb7
+2026-11-30,casps,changed,5a08a6db184de2e6,391200EYHDBM1YQI7A32,DLT Securities GmbH,DE,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,7abb241434953a98,64d45d0d999b7c4d
+2026-11-30,casps,added,49b1fc845f7256e5,529900DXTOU2U9IZDY54,meine Volksbank Raiffeisenbank eG,DE,,,,,2,ab192160b90451e7,c9e974f3767f531f
+2026-11-30,casps,added,7b79fe107e855fb5,529900S5P5N8SBXTZG56,Volksbank Vechta eG,DE,,,,,2,0de4e2d9f8650424,01893097c524837d
+2026-11-30,casps,added,c37ab236b56bd8b8,5299002L2ADKMUUHYE52,Volksbank Plochingen eG,DE,,,,,2,952ae9f66ae0fbd1,1768e6cdd09346a1
+2026-11-30,casps,added,1a4ada84ad6f0638,529900TW43QJ0F6TWD45,VR-Bank Ismaning Hallbergmoos Neufahrn eG,DE,,,,,2,8b51036757b8ed5a,3079cf118c6ba2c3
+2026-11-30,casps,changed,6a7c809348f47711,959800BLRZ4Z36U5HK79,PRAKMA MARKETS S.L.,ES,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,118351083eef3c52,3d8630432480c95c
+2026-11-30,casps,added,ce7e19855cda8871,95980056YZ3H2T2ADP41,"VENGA EUROPE, S.L.",ES,,,,,2,506610254842e2a4,5d5a7e45d831a31c
+2026-11-30,casps,changed,cc01f7bca490b841,724500BUG93MDFGYQG03,Monflo B.V.,NL,,service_countries_added|service_countries_removed|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,207bda3ce1429219,b83f692f3f409013
+2026-11-30,casps,changed,4c0fc79c4264e186,7245009PUAT6U71IXZ51,Change Securities B.V.,NL,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,87f39c18c8d2d1fb,818cb6bba37eb2d7
+2026-11-30,casps,changed,7b0c17ad797de0df,724500QZRWKCU8D2L569,Digital Currency Services B.V.,NL,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,639c46969b4d3946,20b91b6a268e2bcc
+2026-11-30,casps,changed,090e76bd4c7d8e3d,894500CUU8Y0ZBG8DX95,Webull Securities (Europe) B.V.,NL,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,4f0980a9ecd567da,fbfa3211841d890b
+2026-11-30,casps,added,3b0f56bcbc723658,984500503M8DF9A49333,Altery Connect EU B.V.,NL,,,,,2,f8ac788f57c7f883,11d484a20fccfc9a
+2026-11-30,casps,changed,e5001b86862baf64,549300V4H4USWZUCE073,"Bison Bank, S.A.",PT,,,ac_legal_basis,register row content changed (ac_legal_basis),2,e0cc7498c1c96264,67e033e9e333efd9
+2026-11-30,casps,changed,cfbd7f1da5539bd3,254900QWGNL1STBZDC19,"Uphold Digital Assets Europe, Unipessoal Lda",PT,,comments_changed,ae_commercial_name|ac_comments|ac_legal_basis,"register row content changed (ae_commercial_name, ac_comments, ac_legal_basis)",2,a13bf4773d964c77,68db959ec49c3975
+2026-11-30,casps,changed,7545d4d83916195c,529900OSVFQK3XISEQ85,ILIRIKA borzno posredniška hiša d.d.,SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,35c8d9f853c976e2,25db841447db1601
+2026-11-30,casps,changed,fd23ffd32f3a9290,485100UM87L7ILR4L484,INCREMENTUM poslovne storitve d.o.o.,SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,7000437460bf42f2,eff12344c84585b9
+2026-11-30,casps,changed,7303322619ce9d5a,485100OLL2HA92JDWC71,Orcabay finančne storitve d.o.o.,SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,effbadb63473521f,d009df035e124785
+2026-11-30,casps,changed,758c0ed7ea3eab7c,485100FKB79GMCXY4P55,GateHub Exchange družba za izvajanje storitev v zvezi s kriptosredstvi d.o.o.,SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,d4a56048c624a1ba,913b8ccf5bc50f27
+2026-11-30,casps,changed,8677d6046a89e30e,485100CIMEOMSMFT8G48,"ICONOMI EUROPE, borznoposredniška družba, d.o.o.",SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,770fa760e9bbe858,48b10ae236839def
+2026-11-30,ncasp,added,fdb098d9a4ef975c,,Maturesorio,IT,,,,,2,289757c2e8af4672,16db0ef79e036841

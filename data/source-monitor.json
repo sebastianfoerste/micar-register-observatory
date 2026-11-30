@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-23",
+ "checked_on": "2026-11-30",
  "observations": [
   {
    "source_id": "other-wp",
@@ -15,8 +15,8 @@
    "final_url": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv",
    "content_type": "text/csv",
    "charset": "utf-8",
-   "last_modified": "Wed, 18 Nov 2026 15:02:49 GMT",
-   "content_length": 256050,
+   "last_modified": "Fri, 27 Nov 2026 16:04:36 GMT",
+   "content_length": 257725,
    "csv_header": [
     "ae_competentAuthority",
     "ae_homeMemberState",
@@ -32,7 +32,7 @@
     "wp_comments",
     "wp_lastupdate"
    ],
-   "row_count": 1080,
+   "row_count": 1090,
    "last_update_line": null,
    "linked_csv_urls": null
   },
@@ -50,8 +50,8 @@
    "final_url": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
    "content_type": "text/csv",
    "charset": "utf-8",
-   "last_modified": "Wed, 18 Nov 2026 15:03:15 GMT",
-   "content_length": 18252,
+   "last_modified": "Fri, 27 Nov 2026 16:04:01 GMT",
+   "content_length": 18356,
    "csv_header": [
     "ae_competentAuthority",
     "ae_homeMemberState",
@@ -129,8 +129,8 @@
    "final_url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
    "content_type": "text/csv",
    "charset": "utf-8",
-   "last_modified": "Fri, 20 Nov 2026 14:25:32 GMT",
-   "content_length": 201660,
+   "last_modified": "Fri, 27 Nov 2026 16:03:45 GMT",
+   "content_length": 204349,
    "csv_header": [
     "ae_competentAuthority",
     "ae_homeMemberState",
@@ -149,7 +149,7 @@
     "ac_lastupdate",
     "ac_legal_basis"
    ],
-   "row_count": 409,
+   "row_count": 415,
    "last_update_line": null,
    "linked_csv_urls": null
   },
@@ -167,8 +167,8 @@
    "final_url": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
    "content_type": "text/csv",
    "charset": "utf-8",
-   "last_modified": "Wed, 18 Nov 2026 15:02:15 GMT",
-   "content_length": 39220,
+   "last_modified": "Fri, 27 Nov 2026 16:04:20 GMT",
+   "content_length": 39539,
    "csv_header": [
     "ae_competentAuthority",
     "ae_homeMemberState",
@@ -183,7 +183,7 @@
     "ae_comments",
     "ae_lastupdate"
    ],
-   "row_count": 217,
+   "row_count": 218,
    "last_update_line": null,
    "linked_csv_urls": null
   },
@@ -201,11 +201,11 @@
    "final_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
    "content_type": "text/html; charset=utf-8",
    "charset": "utf-8",
-   "last_modified": "Mon, 23 Nov 2026 18:12:06 GMT",
-   "content_length": 90294,
+   "last_modified": "Mon, 30 Nov 2026 19:08:39 GMT",
+   "content_length": 90174,
    "csv_header": null,
    "row_count": null,
-   "last_update_line": "Last update: 18 November 2026",
+   "last_update_line": "Last update: 27 November 2026",
    "linked_csv_urls": [
     "https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv",
     "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",

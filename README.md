@@ -9,21 +9,21 @@ This repository makes the register's weekly movement visible: what appeared, wha
 ## Dashboard
 
 <!-- dashboard:start -->
-**Register snapshot: 2026-11-23** (refreshed weekly from the public ESMA interim MiCAR register)
+**Register snapshot: 2026-11-30** (refreshed weekly from the public ESMA interim MiCAR register)
 
 ### Register totals
 
 | Register | Rows | Entities | Source status |
 | --- | ---: | ---: | --- |
-| [White papers — other crypto-assets (Title II)](https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv) | 1080 | 672 | ok (file modified 2026-11-18) |
-| [Issuers of e-money tokens (Title IV)](https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv) | 51 | 26 | ok (file modified 2026-11-18) |
+| [White papers — other crypto-assets (Title II)](https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv) | 1090 | 678 | ok (file modified 2026-11-27) |
+| [Issuers of e-money tokens (Title IV)](https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv) | 51 | 26 | ok (file modified 2026-11-27) |
 | [Issuers of asset-referenced tokens (Title III)](https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv) | 0 | 0 | ok (file modified 2025-02-14) |
-| [Authorised crypto-asset service providers (CASPs)](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv) | 409 | 406 | ok (file modified 2026-11-20) |
-| [Non-compliant entities flagged by NCAs](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv) | 217 | 214 | ok (file modified 2026-11-18) |
+| [Authorised crypto-asset service providers (CASPs)](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv) | 415 | 412 | ok (file modified 2026-11-27) |
+| [Non-compliant entities flagged by NCAs](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv) | 218 | 215 | ok (file modified 2026-11-27) |
 
 Rows are lines of the register export; entities are distinct LEIs, or names where a row has none. One entity can have several rows: several white papers, or a second CASP authorisation.
 
-CASP register: 406 firms in 409 rows, 2 of them with a withdrawal date (`ac_authorisationEndDate`).
+CASP register: 412 firms in 415 rows, 2 of them with a withdrawal date (`ac_authorisationEndDate`).
 
 ### White paper format coverage
 
@@ -31,18 +31,18 @@ Classified by link shape only; a format is a deep-lint candidate, not a verified
 
 | Linked format | Count | Deep-lint candidate |
 | --- | ---: | --- |
-| No recognised file extension (bare domain, landing page or other page) | 677 | no |
-| PDF | 265 | no |
-| XHTML / HTML | 185 | yes |
+| No recognised file extension (bare domain, landing page or other page) | 683 | no |
+| PDF | 266 | no |
+| XHTML / HTML | 188 | yes |
 | No link in register | 4 | no |
 
 ### Home Member States (white papers)
 
 | Member State | White papers |
 | --- | ---: |
-| IE | 408 |
+| IE | 415 |
 | DE | 180 |
-| MT | 176 |
+| MT | 179 |
 | NL | 98 |
 | LI | 74 |
 | LU | 60 |
@@ -52,29 +52,36 @@ Classified by link shape only; a format is a deep-lint candidate, not a verified
 | FI | 10 |
 | ...and 15 more | |
 
-### Changes in this snapshot (2026-11-23)
+### Changes in this snapshot (2026-11-30)
 
 | Change | Register | Entity | MS | Link |
 | --- | --- | --- | --- | --- |
-| added | other-wp | Heldfor GmbH | DE | [https://www.heldfor.com/whitepaper](https://www.heldfor.com/whitepaper) |
-| added | other-wp | Crypto Risk Metrics GmbH | DE | [https://white-paper.crypto-risk-metrics.com/de/awe-networ...](https://white-paper.crypto-risk-metrics.com/de/awe-network-ffg-l305txrs8/index.html) |
-| added | other-wp | Crypto Risk Metrics GmbH | DE | [https://white-paper.crypto-risk-metrics.com/en/caldera-ff...](https://white-paper.crypto-risk-metrics.com/en/caldera-ffg-fbj51gpw2/index.html) |
-| changed | other-wp | infinifi Foundation | NL | [https://www.infinifi.micarwhitepapers.eu](https://www.infinifi.micarwhitepapers.eu) |
-| changed | other-wp | CANOPY NETWORK CORP. | NL | [https://canopy.micarwhitepapers.eu](https://canopy.micarwhitepapers.eu) |
-| changed | other-wp | Asimov Ltd | NL | [https://genlayer.micarwhitepapers.eu](https://genlayer.micarwhitepapers.eu) |
-| added | other-wp | Bright Signal Invest AS | NO | [https://disclosuretoken.com](https://disclosuretoken.com) |
-| missing | other-wp | Bright Signal Invest AS | NO | [https://disclosuretoken.com](https://disclosuretoken.com) |
-| removed | other-wp | Abloxx Token Ltd. | CY | [https://abloxx.com/en](https://abloxx.com/en) |
-| removed | other-wp | Planck Network ($PLANCK) | CY | [https://plancknetwork.com/whitepaper.pdf](https://plancknetwork.com/whitepaper.pdf) |
-| removed | other-wp | Punta Parana Foundation | FI | [https://doublezero.xyz/whitepaper-mica.pdf](https://doublezero.xyz/whitepaper-mica.pdf) |
-| removed | other-wp | InvestTWLGF Oy | FI | [https://twlgf.com/twlgf-kryptovaran-kuvaus-twlgf-crypto-a...](https://twlgf.com/twlgf-kryptovaran-kuvaus-twlgf-crypto-asset-description/) |
-| removed | other-wp | Bright Signal Invest AS | NO | [https://brightsignal.no](https://brightsignal.no) |
+| changed | other-wp | DGRX Sales GmbH | AT | [WWW.DESERTGREENER.IO](https://WWW.DESERTGREENER.IO) |
+| added | other-wp | K2 Digital Assets LLC | IE | [https://www.k2powerblock.com/whitepaper](https://www.k2powerblock.com/whitepaper) |
+| added | other-wp | Axis Robotics Limited | IE | [https://axisrobotics.ai/mica\_whitepaper/](https://axisrobotics.ai/mica_whitepaper/) |
+| added | other-wp | Reasoon Limited | IE | [https://dash.eunice.ai/mica\_whitepaper](https://dash.eunice.ai/mica_whitepaper) |
+| added | other-wp | MINI LABS CORP. | IE | [https://minicoin.xyz/whitepaper-mica](https://minicoin.xyz/whitepaper-mica) |
+| added | other-wp | Xsolla ZK, Inc. | IE | [https://xsolla.org/mica-whitepaper.html](https://xsolla.org/mica-whitepaper.html) |
+| added | other-wp | Metaco Intelligence Foundation | IE | [https://www.zoth.io/](https://www.zoth.io/) |
+| added | other-wp | Ultima Liquiditas JE Ltd. | IE | [https://jumper.xyz/it](https://jumper.xyz/it) |
+| added | other-wp | Aerodrome Foundation | MT | [https://aero.xyz/documents/legal-disclosures.pdf](https://aero.xyz/documents/legal-disclosures.pdf) |
+| added | other-wp | GLMall Marketplace Ltd | MT | [https://www.glbrain.com/download/WhitePaper-%7BToken%20id...](https://www.glbrain.com/download/WhitePaper-%7BToken%20id%7D-%7BEntity%20id%7D-%7BCountry%20code%7D-261117083250-en.xhtml) |
+| added | other-wp | Sei Foundation | MT | [https://my.okx.com/whitepaper/sei-sei.xhtml](https://my.okx.com/whitepaper/sei-sei.xhtml) |
+| removed | other-wp | Bright Signal Invest AS | NO | [https://disclosuretoken.com](https://disclosuretoken.com) |
+| changed | emt-wp | Circle Internet Financial Europe SAS | FR | [https://www.circle.com/fr/legal/mica-eurc-whitepaper](https://www.circle.com/fr/legal/mica-eurc-whitepaper) |
+| changed | emt-wp | Circle Internet Financial Europe SAS | FR | [https://www.circle.com/fr/legal/mica-usdc-whitepaper](https://www.circle.com/fr/legal/mica-usdc-whitepaper) |
+| changed | casps | Validvent Technology GmbH | AT |  |
 | changed | casps | WB-Shields Innovations GmbH | AT |  |
-| added | casps | Volksbank Magdeburg eG | DE |  |
-| changed | casps | Sparkasse Bank Malta Plc | MT |  |
-| changed | casps | Hidden Road Partners CIV NL B.V. | NL |  |
-| added | casps | Uphold Digital Assets Europe, Unipessoal Lda | PT |  |
-| added | ncasp | Swipelux OÜ | EE |  |
+| changed | casps | Krypto Knight Ltd | CY |  |
+| changed | casps | DLT Securities GmbH | DE |  |
+| added | casps | meine Volksbank Raiffeisenbank eG | DE |  |
+| added | casps | Volksbank Vechta eG | DE |  |
+| added | casps | Volksbank Plochingen eG | DE |  |
+| added | casps | VR-Bank Ismaning Hallbergmoos Neufahrn eG | DE |  |
+| changed | casps | PRAKMA MARKETS S.L. | ES |  |
+| added | casps | VENGA EUROPE, S.L. | ES |  |
+| changed | casps | Monflo B.V. | NL |  |
+| ...and 12 more (see `data/changelog.jsonl`) | | | | |
 
 `missing`: not in this export for the first time. `removed`: not in two consecutive exports. `restored`: listed again after an absence.
 <!-- dashboard:end -->
