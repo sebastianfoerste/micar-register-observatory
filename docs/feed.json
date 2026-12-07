@@ -6,16 +6,16 @@
  },
  "notice": "This document has been drafted using material downloaded from ESMA’s website. ESMA does not endorse this publication and in no way is liable for copyright or other intellectual property rights infringements nor for any damages caused to third parties through this publication.",
  "data_licence": "No licence is granted for the register data; ESMA's terms apply. Code: MIT. The observatory's own prose in editions and docs: CC BY 4.0 or MIT. See https://github.com/sebastianfoerste/micar-register-observatory/blob/main/DATA_NOTICE.md",
- "snapshot_date": "2026-11-30",
+ "snapshot_date": "2026-12-07",
  "quarantine": null,
  "registers": [
   {
    "slug": "other-wp",
    "title": "White papers — other crypto-assets (Title II)",
-   "entries": 1090,
-   "entities": 678,
+   "entries": 1102,
+   "entities": 687,
    "fetched": true,
-   "source_last_modified": "Fri, 27 Nov 2026 16:04:36 GMT",
+   "source_last_modified": "Thu, 03 Dec 2026 17:08:14 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv",
    "archived_at": ""
   },
@@ -25,7 +25,7 @@
    "entries": 51,
    "entities": 26,
    "fetched": true,
-   "source_last_modified": "Fri, 27 Nov 2026 16:04:01 GMT",
+   "source_last_modified": "Thu, 03 Dec 2026 17:07:32 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
    "archived_at": ""
   },
@@ -42,10 +42,10 @@
   {
    "slug": "casps",
    "title": "Authorised crypto-asset service providers (CASPs)",
-   "entries": 415,
-   "entities": 412,
+   "entries": 423,
+   "entities": 420,
    "fetched": true,
-   "source_last_modified": "Fri, 27 Nov 2026 16:03:45 GMT",
+   "source_last_modified": "Thu, 03 Dec 2026 17:07:16 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
    "archived_at": ""
   },
@@ -55,1183 +55,12 @@
    "entries": 218,
    "entities": 215,
    "fetched": true,
-   "source_last_modified": "Fri, 27 Nov 2026 16:04:20 GMT",
+   "source_last_modified": "Thu, 03 Dec 2026 17:07:49 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
    "archived_at": ""
   }
  ],
  "recent_changes": [
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "36e1da1a357c354e",
-   "entity_name": "PAYMIUM SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500D241WXU9J7MI33",
-   "row_key": "a056a37852d9e72c",
-   "row_hash": "018123dc9ad2f347",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "814a7683089088fc",
-   "entity_name": "LEONOD SARL",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500O878F3MGJCYV50",
-   "row_key": "8eb5ba9c68353a3d",
-   "row_hash": "66168e0d75aa47c6",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "149ea249c379742a",
-   "entity_name": "MERIA SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500UJSWU20FEXQ504",
-   "row_key": "7c86ea6ef46ebef8",
-   "row_hash": "14bf0452255cf81c",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "c845f9446f140185",
-   "entity_name": "ALPHACAP DIGITAL ASSETS SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500ULPB59U51BG334",
-   "row_key": "064426be2c6ad98a",
-   "row_hash": "a95c43266dd7b104",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "1994376ef3c38872",
-   "entity_name": "FLOWDESK EUROPE SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "984500AB011S3AEF6706",
-   "row_key": "89af1dd1eb654274",
-   "row_hash": "136349911748dc44",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "82e384db0edce39c",
-   "entity_name": "APLO SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500YKHZ31GZ7AAU02",
-   "row_key": "164a3b6957f8d2c5",
-   "row_hash": "8ebeea336773a526",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "3328fa5a3921c7b1",
-   "entity_name": "ICEBLOCK SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9695005CVRZDK63ZST85",
-   "row_key": "b918dbd1b65b8203",
-   "row_hash": "656d1cc07a48083f",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "86a4a2ad8e1f43b5",
-   "entity_name": "MEREAU FINANCE SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500USEY22T9ZZRQ98",
-   "row_key": "1337881782db9dda",
-   "row_hash": "94fc1c68430d4f0d",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "8e7f61d20893f5d6",
-   "entity_name": "FINARY SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500RQH18PU24DM081",
-   "row_key": "50d6d3745d7a5473",
-   "row_hash": "8c558b7b7045135d",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Both Article 60 & 63"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "d215da02405a3f42",
-   "entity_name": "WOORTON SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "213800RF9FDNJ92AE175",
-   "row_key": "4c14e34408f10916",
-   "row_hash": "402774702f695e06",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "b0e77ba733a62e12",
-   "entity_name": "BLOCKCHAIN PROCESS SECURITY (B.P.S.) SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9695000VFDEG5Z4JIY48",
-   "row_key": "1bfef60d25ce07e1",
-   "row_hash": "ce043eef48634f59",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "6eb5dbf6af8b77ee",
-   "entity_name": "SHARES FINANCIAL ASSETS SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9695001LQMTTVPIIQI05",
-   "row_key": "c9312fa2eb02dace",
-   "row_hash": "393dc0d6b4401308",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Both Article 60 & 63"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "f66f8e3810a9b912",
-   "entity_name": "REGULAR FINANCE SAS",
-   "member_state": "FR",
-   "wp_url": "",
-   "detail": "register row content changed (ac_authorisationEndDate, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "969500Y5SNO2WBYDB059",
-   "row_key": "18f2ab9dfa191515",
-   "row_hash": "8736e12d35de80fb",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ac_authorisationEndDate",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_comments",
-     "old": "0",
-     "new": ""
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "04d0a89a5b26263c",
-   "entity_name": "Sparkasse Bank Malta Plc",
-   "member_state": "MT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "21380099RT73NFBYS559",
-   "row_key": "038237cfb956a188",
-   "row_hash": "74ffe18d5f85e9f1",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "7dde7152f4d0d7f6",
-   "entity_name": "Amdax B.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "724500T7PFN30PF3ZQ87",
-   "row_key": "da5831b708cf0187",
-   "row_hash": "c6e4ca77cd06b737",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "Amdax B.V.|Amdax Group|Novelist",
-     "new": "Amdax B.V.|Amdax Group"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "30/06/2025",
-     "new": "02/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "8430682c646aa108",
-   "entity_name": "EU Internet Ventures B.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "69940000HAL9ODW3IMO22",
-   "row_key": "776b43467555cb47",
-   "row_hash": "aa7d0a67cc997f69",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "EU Internet Ventures |EUIV|BNXA | OSL Pay | WisPay",
-     "new": "EU Internet Ventures |OSL Pay | WisPay"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "17/07/2026",
-     "new": "02/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "cc01f7bca490b841",
-   "entity_name": "Monflo B.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "724500BUG93MDFGYQG03",
-   "row_key": "207bda3ce1429219",
-   "row_hash": "24baeaa03fdbd7ae",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "Monflo",
-     "new": "Monflo, Monflow B.V."
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "04/12/2025",
-     "new": "02/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "10902044231c3368",
-   "entity_name": "D2X Group N.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "7245002DD3GNFXPGPP93",
-   "row_key": "5ba4cb3e4ea5436d",
-   "row_hash": "5558d50c701220c3",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "D2X",
-     "new": "D2X Group N.V."
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "26/03/2026",
-     "new": "02/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "4c0fc79c4264e186",
-   "entity_name": "Change Securities B.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "7245009PUAT6U71IXZ51",
-   "row_key": "87f39c18c8d2d1fb",
-   "row_hash": "741507665d52ab97",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Westeinde 89 - 2211XS Noordwijkerhout - The Netherlands",
-     "new": "Barbara Strozzilaan 101 - 1083 HN Amsterdam - The Netherlands"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "20/04/2026",
-     "new": "02/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "7b0c17ad797de0df",
-   "entity_name": "Digital Currency Services B.V.",
-   "member_state": "NL",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name)",
-   "record_version": 2,
-   "lei": "724500QZRWKCU8D2L569",
-   "row_key": "639c46969b4d3946",
-   "row_hash": "bbaf35f21439f80b",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "DCS | HappyCoins",
-     "new": "Digital Currency Services | HappyCoins"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "1b596c716be8246a",
-   "entity_name": "Fintegence, s.r.o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "097900CAKA0000272448",
-   "row_key": "397f8527e92127e8",
-   "row_hash": "852835db0e038f24",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "70a282057b7c9a76",
-   "entity_name": "FINTECH SK s. r. o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "31570000GC0U68O6PA08",
-   "row_key": "9c9a87dbfc9a8099",
-   "row_hash": "63c0a285b36459b7",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "fb4c18164277f404",
-   "entity_name": "FUMBI, s.r.o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "097900CAKA0000269926",
-   "row_key": "ba1640f6de3d1472",
-   "row_hash": "b31367967b659a50",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "46c9e722a7b10e82",
-   "entity_name": "Madison Six j. s. a.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "097900CAKA0000249459",
-   "row_key": "b591f6d9068f3ca8",
-   "row_hash": "be9623f4d8bcefaf",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "58fc2993e778c2f6",
-   "entity_name": "Firefish Europe s.r.o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ae_lei_name, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9845004E55FCFA069549",
-   "row_key": "05aada5d5a904b5b",
-   "row_hash": "3284f87885c4a2d2",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_lei_name",
-     "old": "Firefish Europe s.r.o",
-     "new": "Firefish Europe s.r.o."
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "a67c6c4aa8e15ddc",
-   "entity_name": "Okazio s.r.o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "097900CAKA0000233454",
-   "row_key": "c8d14b466c39632e",
-   "row_hash": "ef818b5bff333927",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "8b9a6902958433da",
-   "entity_name": "Tatra banka, a.s.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "3157002JBFAI478MD587",
-   "row_key": "75577fa47eaabb4c",
-   "row_hash": "2079419b73fdba24",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "7a3f0a389fa601ba",
-   "entity_name": "Renditanzia",
-   "member_state": "IT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "dbd0f93c8ac65973",
-   "row_hash": "0db936204be7e357",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "7540f882c433b4a9",
-   "entity_name": "Teroxx Rewards Ltd",
-   "member_state": "CY",
-   "wp_url": "https://abloxx.com/en",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "15a231a8d0b2f6fc",
-   "row_hash": "07adbc24bc5d7384",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "changed",
-   "entry_id": "632df9e998b648eb",
-   "entity_name": "Number Go Up Technologies",
-   "member_state": "FI",
-   "wp_url": "https://www.ngut.eu/whitepapers/SWAN.html",
-   "detail": "register row content changed (ae_offerCode_cou)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "994cca1b54823142",
-   "row_hash": "31db8591f69dbdaf",
-   "subtypes": [
-    "offer_countries_added"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_offerCode_cou",
-     "old": "",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LT|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "c216ce2275f10b5f",
-   "entity_name": "IBRL BVI Ltd",
-   "member_state": "FI",
-   "wp_url": "https://doublezero.xyz/whitepaper-mica.pdfac",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "5fc51250d0ca3266",
-   "row_hash": "c859e308ada9593b",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "changed",
-   "entry_id": "1d0bb4e23b3cee53",
-   "entity_name": "Gevulot Oy",
-   "member_state": "FI",
-   "wp_url": "https://zkcloud.com/whitepaper",
-   "detail": "register row content changed (ae_offerCode_cou)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "43698641310cda6f",
-   "row_hash": "c106546d423ad0e1",
-   "subtypes": [
-    "offer_countries_added"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_offerCode_cou",
-     "old": "",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LT|LU|LV|MT|NL|NO|PL |PT|RO|SE|SI|SK"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "f2ac109b2b3049fe",
-   "entity_name": "InvestTWLGF Oy",
-   "member_state": "FI",
-   "wp_url": "https://twlgf.com/twlgf-crypto-asset-description/",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "7b88f0b4233a629c",
-   "row_hash": "e8984ada1a791daf",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "changed",
-   "entry_id": "c103fe867a9339a1",
-   "entity_name": "Investlitiumlic Oy",
-   "member_state": "FI",
-   "wp_url": "https://www.litiumlic.com/litiumlic-kryptovaran-kuvaus-litiumlic-crypto-asset-description/",
-   "detail": "register row content changed (ae_offerCode_cou)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "191e9e41e40294cc",
-   "row_hash": "4e6648b9e681a8f6",
-   "subtypes": [
-    "offer_countries_added"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_offerCode_cou",
-     "old": "",
-     "new": "AT|BE|BG|HR|CY|CZ|DK|EE|FI|FR|DE|GR|HU|IE|IT|LV|LT|LU|MT|NL|PL|PT|RO|SK|SI|ES|SE"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "d4b13ccf66b686e6",
-   "entity_name": "Knowledge Process SA",
-   "member_state": "FR",
-   "wp_url": "https://kno.academy/whitepaper",
-   "detail": "",
-   "record_version": 2,
-   "lei": "984500483FC4701CH604",
-   "row_key": "8c109558612d8bbb",
-   "row_hash": "d9230761bccfd134",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "e86f8111151d6191",
-   "entity_name": "SELF Technology Limited",
-   "member_state": "IE",
-   "wp_url": "https://docs.self.app/micawhitepaper",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "68ccaa0e883265f4",
-   "row_hash": "bb90032288413cf1",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "3844702dca63e94a",
-   "entity_name": "BitUtility S.A.",
-   "member_state": "IE",
-   "wp_url": "bitutility.micarwhitepapers.eu",
-   "detail": "",
-   "record_version": 2,
-   "lei": "9845004BE14DFCFB9516",
-   "row_key": "629edd1fbfc2b88f",
-   "row_hash": "24f4798855df5b45",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "99637b2e59d6e6d1",
-   "entity_name": "Strato Foundation",
-   "member_state": "IE",
-   "wp_url": "https://strato.nexus/mica",
-   "detail": "",
-   "record_version": 2,
-   "lei": "2549005ICRB8P6S7T350",
-   "row_key": "7acb038bee9c5eb7",
-   "row_hash": "9e7cf98bb097010a",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "2c926afef9696f66",
-   "entity_name": "Bera Chain Foundation",
-   "member_state": "MT",
-   "wp_url": "https://my.okx.com/whitepaper/berachain-bera.xhtml",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "73f683f152ae93cd",
-   "row_hash": "a2fdda196d9eea12",
-   "subtypes": [
-    "modification_noted"
-   ],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "2a0a51f12e976ed0",
-   "entity_name": "Layer 69 Inc.",
-   "member_state": "MT",
-   "wp_url": "https://docs.dogeos.com/token",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "adf59525711c6ef7",
-   "row_hash": "60dca7be830cf001",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "e639a537c172bb95",
-   "entity_name": "Kor Technologies Issuer Inc.",
-   "member_state": "MT",
-   "wp_url": "https://www.korprotocol.io/mica",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "767dd358090cee25",
-   "row_hash": "8b5ae0d8a1caa7eb",
-   "subtypes": [
-    "modification_noted"
-   ],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "added",
-   "entry_id": "1f1a15139a8618be",
-   "entity_name": "Bright Signal Invest AS",
-   "member_state": "NO",
-   "wp_url": "https://disclosuretoken.com",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "84f3e8fdf72659c8",
-   "row_hash": "817628549a5b4352",
-   "subtypes": [
-    "modification_noted"
-   ],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "missing",
-   "entry_id": "c85b607c3884a63b",
-   "entity_name": "Abloxx Token Ltd.",
-   "member_state": "CY",
-   "wp_url": "https://abloxx.com/en",
-   "detail": "not in this export; recorded as removed if the next export also lacks it",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "f9f7ac44a30f96c5",
-   "row_hash": "f72571b881a9c34f",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "missing",
-   "entry_id": "d88a123dbb827260",
-   "entity_name": "Planck Network ($PLANCK)",
-   "member_state": "CY",
-   "wp_url": "https://plancknetwork.com/whitepaper.pdf",
-   "detail": "not in this export; recorded as removed if the next export also lacks it",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "e56dc1ab346cf5b5",
-   "row_hash": "6ac54be17b8f90a9",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "missing",
-   "entry_id": "e83f33914834ea72",
-   "entity_name": "Punta Parana Foundation",
-   "member_state": "FI",
-   "wp_url": "https://doublezero.xyz/whitepaper-mica.pdf",
-   "detail": "not in this export; recorded as removed if the next export also lacks it",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "8da54201cd0bad9d",
-   "row_hash": "a9dd8bcb971eda24",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "missing",
-   "entry_id": "361111c5e2880825",
-   "entity_name": "InvestTWLGF Oy",
-   "member_state": "FI",
-   "wp_url": "https://twlgf.com/twlgf-kryptovaran-kuvaus-twlgf-crypto-asset-description/",
-   "detail": "not in this export; recorded as removed if the next export also lacks it",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "a6447b8f69ff1ae6",
-   "row_hash": "62b0c085efcaa2a7",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "missing",
-   "entry_id": "0de2ce0b7629adbb",
-   "entity_name": "Bright Signal Invest AS",
-   "member_state": "NO",
-   "wp_url": "https://brightsignal.no",
-   "detail": "not in this export; recorded as removed if the next export also lacks it",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "54d357f3384dd13a",
-   "row_hash": "5797730f5a0426d4",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "removed",
-   "entry_id": "e1f44a37dd78a040",
-   "entity_name": "Yellow Token",
-   "member_state": "IE",
-   "wp_url": "https://docs.yellow.org/assets/YELLOW_MiCA_White_Paper_v.1.2.pdf",
-   "detail": "not in two consecutive exports (missing since 2026-11-09)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "fb6769529fd46bab",
-   "row_hash": "389276802e82efa1",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "removed",
-   "entry_id": "6a6868a03f755e2a",
-   "entity_name": "FUN",
-   "member_state": "IE",
-   "wp_url": "https://docs.sport.fun/usdfun-token/mica-whitepaper",
-   "detail": "not in two consecutive exports (missing since 2026-11-09)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "12a972ad7872d202",
-   "row_hash": "0869f2fd45418d86",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "other-wp",
-   "change": "removed",
-   "entry_id": "269b7241d5b12e76",
-   "entity_name": "GOATED",
-   "member_state": "IE",
-   "wp_url": "https://www.goat.network/micar-white-paper",
-   "detail": "not in two consecutive exports (missing since 2026-11-09)",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "9daf9a12eb6cf8c4",
-   "row_hash": "447b9dd2aea7a063",
-   "subtypes": [],
-   "changed_fields": []
-  },
   {
    "snapshot_date": "2026-11-16",
    "register_slug": "other-wp",
@@ -4509,6 +3338,1005 @@
    "row_hash": "16db0ef79e036841",
    "subtypes": [],
    "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "4217c408414c0cfa",
+   "entity_name": "Teroxx Rewards Ltd",
+   "member_state": "CY",
+   "wp_url": "https://www.teroxx.com/xrt/token",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "1eb49d61252be626",
+   "row_hash": "14268e91fe1835d6",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "restored",
+   "entry_id": "d88a123dbb827260",
+   "entity_name": "Planck Network ($PLANCK)",
+   "member_state": "CY",
+   "wp_url": "https://plancknetwork.com/whitepaper.pdf",
+   "detail": "listed again (last recorded as removed on 2026-11-23)",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "e56dc1ab346cf5b5",
+   "row_hash": "6ac54be17b8f90a9",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "a34b192179279242",
+   "entity_name": "Extended Token (XTEN)",
+   "member_state": "CY",
+   "wp_url": "https://docs.extended.exchange/extended-resources/xten/issuer-and-white-paper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900J8L1AH6UY4R469",
+   "row_key": "09abbb2d987490cc",
+   "row_hash": "df07b023dfae1268",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "0664f61ab7a455d7",
+   "entity_name": "Gotchi Labs Ltd",
+   "member_state": "IE",
+   "wp_url": "https://whitepaper.sleepagotchi.com/",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845003BE0382D3E4484",
+   "row_key": "1811ad072e2d8330",
+   "row_hash": "fa540304b6b962ad",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "87a59ad6230bdd94",
+   "entity_name": "The Sweat Foundation Ltd",
+   "member_state": "IE",
+   "wp_url": "https://whitepaper.swe.at/mica-compliant-white-paper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "fcb6717344cf0d73",
+   "row_hash": "d290e801c89d531e",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "67bf5d903df1edff",
+   "entity_name": "Concrete Network, Ltd.",
+   "member_state": "IE",
+   "wp_url": "https://concretefoundation.xyz/",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900W7FT9E668PZ426",
+   "row_key": "1f8d05c33e8784a9",
+   "row_hash": "770c8f32884d1c51",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "58fea059ff037f44",
+   "entity_name": "TIME'S FRIENDS LTD",
+   "member_state": "IE",
+   "wp_url": "https://docs.xagt.ai/litepaper/X-Agent-Micar-Whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "2549006JC3GYNVQQJ981",
+   "row_key": "a4614c01d41b2241",
+   "row_hash": "dfe720db239bbedb",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "2911ed5afb3e6ef6",
+   "entity_name": "RWAI TECH INC.",
+   "member_state": "IE",
+   "wp_url": "rwai.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "984500BFBDC56BBDAA12",
+   "row_key": "f709b79cdc9db631",
+   "row_hash": "91eb5a39aba31f24",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "71731eb96c77fdfa",
+   "entity_name": "Somnia TokenCo. Ltd.",
+   "member_state": "IE",
+   "wp_url": "https://docs.somnia.network/concepts/miscellaneous/legal/micar-whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845005E6C97V1EE5C08",
+   "row_key": "ad09de7fb8cfcd6b",
+   "row_hash": "76d412d0a81c7198",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "9a86bde67eada318",
+   "entity_name": "XnY Foundation",
+   "member_state": "IE",
+   "wp_url": "https://xny.ai/mica",
+   "detail": "",
+   "record_version": 2,
+   "lei": "98450093EA468CD70S86",
+   "row_key": "314f01493a36889e",
+   "row_hash": "3d64da38b1a07dad",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "0647533785ebf916",
+   "entity_name": "Lofi The Yeti Corp.",
+   "member_state": "IE",
+   "wp_url": "https://lofitheyeti.com",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "55e740aca0615474",
+   "row_hash": "39b24a4a5dc85508",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "e6618c077ab9cf08",
+   "entity_name": "Not Multiverse Ltd",
+   "member_state": "LV",
+   "wp_url": "https://almanak.co/almanak-mica-wp-v3.pdf",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845003D98SCC2851458",
+   "row_key": "09ac95de7bb148be",
+   "row_hash": "4912fdbbfde45dd9",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "b9389d43261a4e66",
+   "entity_name": "Cancore Foundation",
+   "member_state": "NL",
+   "wp_url": "https://cancore.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "984500A987D4EABD9X19",
+   "row_key": "0b75497b5cb2256e",
+   "row_hash": "f5c3c8e9a18fc0d7",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "cc3cadd100a7e8b7",
+   "entity_name": "Variational Token Holding Limited",
+   "member_state": "NL",
+   "wp_url": "https://Variational.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "98450069A81A596HEC94",
+   "row_key": "f23a4fab0aa7db6c",
+   "row_hash": "ac36517067cf1b5d",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "7540f882c433b4a9",
+   "entity_name": "Teroxx Rewards Ltd",
+   "member_state": "CY",
+   "wp_url": "https://abloxx.com/en",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "15a231a8d0b2f6fc",
+   "row_hash": "07adbc24bc5d7384",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "2f647531df3522cc",
+   "entity_name": "Extended Ecosystem Limited",
+   "member_state": "CY",
+   "wp_url": "https://token.extended.exchange/whitepaper",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "254900J8L1AH6UY4R469",
+   "row_key": "284afd09d8ad3ff5",
+   "row_hash": "d866653805982018",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "56954a5a3c2b5111",
+   "entity_name": "Coinfinity GmbH",
+   "member_state": "AT",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "529900BSNR4XPZ6WBK17",
+   "row_key": "dc3785fc6dc1630c",
+   "row_hash": "488b06665085aed9",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "AT|DE|LI|LU",
+     "new": "AT|DE|LI|LU|IE"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "19/12/2025",
+     "new": "02/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "d49a4fe7668bcc66",
+   "entity_name": "FF Digital EOOD",
+   "member_state": "BG",
+   "wp_url": "",
+   "detail": "register row content changed (ae_address, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "648851FOKWX4PG639059",
+   "row_key": "46f9362a422e66a9",
+   "row_hash": "7897824ab83dd60c",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_address",
+     "old": "Bulgaria, 1164 Sofia,  Lozenets district, 55 Korab Planina Str.",
+     "new": "Sofia 1606, Bulgaria, 53 - 55 Gen. Totleben Blvd."
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "15/10/2026",
+     "new": "03/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "537e3ef3d0e74d3b",
+   "entity_name": "Bifinance EOOD",
+   "member_state": "BG",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "02902dd97f29fa03",
+   "row_hash": "358fc9b2d13937ac",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "b013e9fa22d0e62c",
+   "entity_name": "Raiffeisenbank Schwabmünchen-Stauden eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900WTMHHSYRG84I14",
+   "row_key": "dbd5f3da3ac134e3",
+   "row_hash": "3d03c1ae2caa48e9",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "e6063a2954fb2ffc",
+   "entity_name": "Volksbank Möckmühl eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "5299005E4SU83YHLHL56",
+   "row_key": "33106e82db848816",
+   "row_hash": "303862208692abeb",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "7cbf495bb75225d1",
+   "entity_name": "Volksbank Raiffeisenbank Nordoberpfalz eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900I6NFVCRTLD7B50",
+   "row_key": "aeb03d4ee1a93d24",
+   "row_hash": "5cdd933965de2804",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "00d6b8ecc4496f3e",
+   "entity_name": "Penning Financial Services ApS",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "9845000E4A7414709361",
+   "row_key": "38e38829ef948709",
+   "row_hash": "79d79aff4e927524",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "316ef4706a9838e9",
+   "entity_name": "Lunar Block A/S",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "984500DD714F66B77454",
+   "row_key": "99da7db8f6befe09",
+   "row_hash": "93b0f936e55b1aba",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "c13e272048b63fbe",
+   "entity_name": "GC Exchange A/S",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "254900TM3KOYH0SY8V19",
+   "row_key": "f6f5eebbba1e3750",
+   "row_hash": "fcb2935849be1d95",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "fe3d1df5df10783f",
+   "entity_name": "Northstake ApS",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "98450010C0CB6A4E8A79",
+   "row_key": "4dc57fe2c5cb0b8b",
+   "row_hash": "6fdc7c4658ef232e",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "7441d667835a314b",
+   "entity_name": "Coinify ApS",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "9845009Q9DDAE03FDE38",
+   "row_key": "33bc3d2ccf048ebd",
+   "row_hash": "49b21cf3d2369410",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "2f6e23cbbc0e94f6",
+   "entity_name": "Januar ApS",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "984500A43E7FFC73CR76",
+   "row_key": "991a845897b68f38",
+   "row_hash": "c445fe7617d240b0",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "88a178484186b0e7",
+   "entity_name": "SafeLynx Technologies ApS",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "9845003F777K7DFF4E96",
+   "row_key": "2b5efcbe63aeb089",
+   "row_hash": "88389f9919892f2a",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "0aadf62aad193d74",
+   "entity_name": "Pluto.markets Fondsmæglerselskab A/S",
+   "member_state": "DK",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "15952NXFLWB1QYSKWD83",
+   "row_key": "133d9ff3fb94621e",
+   "row_hash": "d4ec96828ebc3392",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "ce7e19855cda8871",
+   "entity_name": "VENGA EUROPE S.L.",
+   "member_state": "ES",
+   "wp_url": "",
+   "detail": "register row content changed (ae_lei_name)",
+   "record_version": 2,
+   "lei": "95980056YZ3H2T2ADP41",
+   "row_key": "506610254842e2a4",
+   "row_hash": "f6ffba02cb6c4764",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ae_lei_name",
+     "old": "VENGA EUROPE, S.L.",
+     "new": "VENGA EUROPE S.L."
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "f8d3bba243dd6934",
+   "entity_name": "BIT BASE S.L.",
+   "member_state": "ES",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "959800WLXH5KKCUFVT52",
+   "row_key": "2bdf25c5637e84b7",
+   "row_hash": "34dd2c95db387844",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "b3d15ed546b8034a",
+   "entity_name": "RELAI EU SASU",
+   "member_state": "FR",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou)",
+   "record_version": 2,
+   "lei": "9695003EKRFOMYXJQL11",
+   "row_key": "5ccc316b437122ae",
+   "row_hash": "60902090e3d02a32",
+   "subtypes": [
+    "service_countries_added"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "AT | BE | BG | CY | CZ | DE | DK | EE | EL | ES | FI | HR | HU | IE | IT  | LT | LU | LV | MT | NL | PL | PT | RO | SE | SI | SK",
+     "new": "AT | BE | BG | CY | CZ | DE | DK | EE | EL | ES | FI | HR | HU | IE | IS | IT  | LT | LU | LV | MT | NL | NO|PL | PT | RO | SE | SI | SK"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "50105d658a419cac",
+   "entity_name": "COINHOUSE SAS",
+   "member_state": "FR",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou)",
+   "record_version": 2,
+   "lei": "969500E5GFHK2RKF8251",
+   "row_key": "ae0028b4360c5075",
+   "row_hash": "2ee25e7afdc8bf97",
+   "subtypes": [
+    "service_countries_added"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "BE | ES | LU |",
+     "new": "AT | BE | CY | DE | ES | GR | IE | IT | LU | MT | NL |RO"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "0380562176c6368c",
+   "entity_name": "STACKINSAT SAS",
+   "member_state": "FR",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9695001QQ8Y9VMBBQP62",
+   "row_key": "540a80830f248797",
+   "row_hash": "e707cd4c7485040a",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "2ce648d684f3f04e",
+   "entity_name": "WHITE TECH Limited liability company for services",
+   "member_state": "HR",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "254900S52YR70F0BK713",
+   "row_key": "c214c2f118965064",
+   "row_hash": "df8d61e01d5ce7e1",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "HR | HU | SI",
+     "new": "HR | HU | ES| SI | IT"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "03/06/2026",
+     "new": "03/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "8a4c04fc44c623e0",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "e6929000f5c91887",
+   "row_hash": "f1041366c387f5cd",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "6266a674698f7690",
+   "entity_name": "Nexdesk SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "894500ISUYBQF9I7BE66",
+   "row_key": "6c6a6fe52931ebb3",
+   "row_hash": "7cc84b24e095fd3b",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "4f56ceb6c33ab8c6",
+   "entity_name": "SIA \"Paybis Europe\"",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "259400LUESNGU5XM2J49",
+   "row_key": "d35d3b5ceabc3bd6",
+   "row_hash": "55ce8d3f58414a1a",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "820c67101e1a8b64",
+   "entity_name": "Neverless SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "9845008O5EQ5A4B63R72",
+   "row_key": "e320c941d431f803",
+   "row_hash": "207e005252b07ad4",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "f0d2cec8507a2807",
+   "entity_name": "\"Trek Technologies\" SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "6488C2PNI17093U2YA18",
+   "row_key": "93cad5da7e0f1a7e",
+   "row_hash": "f0db6817237d9e1c",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "845219fc99789220",
+   "entity_name": "AS TWINO Investments",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "984500856AF4DF5FAT57",
+   "row_key": "e7e5d9b9746892cb",
+   "row_hash": "7321cebc56eee84c",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 60 - Notification"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "209c9272d805cc6b",
+   "entity_name": "SIA AlphaRoute",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "259400JCJJ78A4ZCXP93",
+   "row_key": "5674f425e129be34",
+   "row_hash": "2c4d904b8fcc42b4",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "5cfed2459cb077f8",
+   "entity_name": "Hodleris SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "648812ZREA1B126B8G06",
+   "row_key": "75aaacd5bd5a9850",
+   "row_hash": "e512e642654e0dfa",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "70b0f65ff073f81c",
+   "entity_name": "Bleap SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "2549005P20R5UTQWNB80",
+   "row_key": "2ae767bedd66392d",
+   "row_hash": "2c4dd089886331a2",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "c9a2411830993538",
+   "entity_name": "Nodu Digital, SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "98450065E59FDCD93R40",
+   "row_key": "931e6aebd46ee86c",
+   "row_hash": "2f3aadb2f41ddd34",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "70c994d6d673a5e5",
+   "entity_name": "Atrya Technologies SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "648800CZ0UN5M4WVZ402",
+   "row_key": "314a292824a6e33f",
+   "row_hash": "6896b23ecdb1b308",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "87bdef0dca2d2a3b",
+   "entity_name": "Noah LV SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_legal_basis)",
+   "record_version": 2,
+   "lei": "984500F4C47H19274320",
+   "row_key": "018835c681a81a72",
+   "row_hash": "833155e516e98005",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ac_legal_basis",
+     "old": "",
+     "new": "Article 63 - CASP authorisation"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "65b6d6253b8a5c7e",
+   "entity_name": "Depa LV SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "984500O2FC6A6ADE7B61",
+   "row_key": "fe920721b1f3cd00",
+   "row_hash": "c3287f369713efe0",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "3506132b439eb249",
+   "entity_name": "VAAC Technology B.V.",
+   "member_state": "NL",
+   "wp_url": "",
+   "detail": "register row content changed (ae_lei_name, ae_commercial_name, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "724500YJVIN0Q94ZZG58",
+   "row_key": "9fd5e387d9a0c0ad",
+   "row_hash": "2373b1916413ebbe",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_lei_name",
+     "old": "WEB3 Technology B.V.",
+     "new": "VAAC Technology B.V."
+    },
+    {
+     "field": "ae_commercial_name",
+     "old": "Ari10 | Ari10 NL |  WEB3 Technology B.V. | RGLTD\nCashify",
+     "new": "VAAC Technology B.V.| RGLTD |Cashify"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "10/08/2026",
+     "new": "03/12/2026"
+    }
+   ]
   }
  ]
 }

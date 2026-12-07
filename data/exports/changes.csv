@@ -2265,3 +2265,53 @@ Qivalis B.V.",NL,https://qivalis.eu/trust-center/white-paper,,,,2,004a824307908a
 2026-11-30,casps,changed,758c0ed7ea3eab7c,485100FKB79GMCXY4P55,GateHub Exchange družba za izvajanje storitev v zvezi s kriptosredstvi d.o.o.,SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,d4a56048c624a1ba,913b8ccf5bc50f27
 2026-11-30,casps,changed,8677d6046a89e30e,485100CIMEOMSMFT8G48,"ICONOMI EUROPE, borznoposredniška družba, d.o.o.",SI,,,ac_legal_basis,register row content changed (ac_legal_basis),2,770fa760e9bbe858,48b10ae236839def
 2026-11-30,ncasp,added,fdb098d9a4ef975c,,Maturesorio,IT,,,,,2,289757c2e8af4672,16db0ef79e036841
+2026-12-07,other-wp,added,4217c408414c0cfa,,Teroxx Rewards Ltd,CY,https://www.teroxx.com/xrt/token,,,,2,1eb49d61252be626,14268e91fe1835d6
+2026-12-07,other-wp,restored,d88a123dbb827260,,Planck Network ($PLANCK),CY,https://plancknetwork.com/whitepaper.pdf,,,listed again (last recorded as removed on 2026-11-23),2,e56dc1ab346cf5b5,6ac54be17b8f90a9
+2026-12-07,other-wp,added,a34b192179279242,254900J8L1AH6UY4R469,Extended Token (XTEN),CY,https://docs.extended.exchange/extended-resources/xten/issuer-and-white-paper,,,,2,09abbb2d987490cc,df07b023dfae1268
+2026-12-07,other-wp,added,0664f61ab7a455d7,9845003BE0382D3E4484,Gotchi Labs Ltd,IE,https://whitepaper.sleepagotchi.com/,,,,2,1811ad072e2d8330,fa540304b6b962ad
+2026-12-07,other-wp,added,87a59ad6230bdd94,,The Sweat Foundation Ltd,IE,https://whitepaper.swe.at/mica-compliant-white-paper,,,,2,fcb6717344cf0d73,d290e801c89d531e
+2026-12-07,other-wp,added,67bf5d903df1edff,254900W7FT9E668PZ426,"Concrete Network, Ltd.",IE,https://concretefoundation.xyz/,,,,2,1f8d05c33e8784a9,770c8f32884d1c51
+2026-12-07,other-wp,added,58fea059ff037f44,2549006JC3GYNVQQJ981,TIME'S FRIENDS LTD,IE,https://docs.xagt.ai/litepaper/X-Agent-Micar-Whitepaper,,,,2,a4614c01d41b2241,dfe720db239bbedb
+2026-12-07,other-wp,added,2911ed5afb3e6ef6,984500BFBDC56BBDAA12,RWAI TECH INC.,IE,rwai.micarwhitepapers.eu,,,,2,f709b79cdc9db631,91eb5a39aba31f24
+2026-12-07,other-wp,added,71731eb96c77fdfa,9845005E6C97V1EE5C08,Somnia TokenCo. Ltd.,IE,https://docs.somnia.network/concepts/miscellaneous/legal/micar-whitepaper,,,,2,ad09de7fb8cfcd6b,76d412d0a81c7198
+2026-12-07,other-wp,added,9a86bde67eada318,98450093EA468CD70S86,XnY Foundation,IE,https://xny.ai/mica,,,,2,314f01493a36889e,3d64da38b1a07dad
+2026-12-07,other-wp,added,0647533785ebf916,,Lofi The Yeti Corp.,IE,https://lofitheyeti.com,,,,2,55e740aca0615474,39b24a4a5dc85508
+2026-12-07,other-wp,added,e6618c077ab9cf08,9845003D98SCC2851458,Not Multiverse Ltd,LV,https://almanak.co/almanak-mica-wp-v3.pdf,,,,2,09ac95de7bb148be,4912fdbbfde45dd9
+2026-12-07,other-wp,added,b9389d43261a4e66,984500A987D4EABD9X19,Cancore Foundation,NL,https://cancore.micarwhitepapers.eu,modification_noted,,,2,0b75497b5cb2256e,f5c3c8e9a18fc0d7
+2026-12-07,other-wp,added,cc3cadd100a7e8b7,98450069A81A596HEC94,Variational Token Holding Limited,NL,https://Variational.micarwhitepapers.eu,modification_noted,,,2,f23a4fab0aa7db6c,ac36517067cf1b5d
+2026-12-07,other-wp,missing,7540f882c433b4a9,,Teroxx Rewards Ltd,CY,https://abloxx.com/en,,,not in this export; recorded as removed if the next export also lacks it,2,15a231a8d0b2f6fc,07adbc24bc5d7384
+2026-12-07,other-wp,missing,2f647531df3522cc,254900J8L1AH6UY4R469,Extended Ecosystem Limited,CY,https://token.extended.exchange/whitepaper,,,not in this export; recorded as removed if the next export also lacks it,2,284afd09d8ad3ff5,d866653805982018
+2026-12-07,casps,changed,56954a5a3c2b5111,529900BSNR4XPZ6WBK17,Coinfinity GmbH,AT,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,dc3785fc6dc1630c,488b06665085aed9
+2026-12-07,casps,changed,d49a4fe7668bcc66,648851FOKWX4PG639059,FF Digital EOOD,BG,,last_update_changed,ae_address|ac_lastupdate,"register row content changed (ae_address, ac_lastupdate)",2,46f9362a422e66a9,7897824ab83dd60c
+2026-12-07,casps,added,537e3ef3d0e74d3b,,Bifinance EOOD,BG,,,,,2,02902dd97f29fa03,358fc9b2d13937ac
+2026-12-07,casps,added,b013e9fa22d0e62c,529900WTMHHSYRG84I14,Raiffeisenbank Schwabmünchen-Stauden eG,DE,,,,,2,dbd5f3da3ac134e3,3d03c1ae2caa48e9
+2026-12-07,casps,added,e6063a2954fb2ffc,5299005E4SU83YHLHL56,Volksbank Möckmühl eG,DE,,,,,2,33106e82db848816,303862208692abeb
+2026-12-07,casps,added,7cbf495bb75225d1,529900I6NFVCRTLD7B50,Volksbank Raiffeisenbank Nordoberpfalz eG,DE,,,,,2,aeb03d4ee1a93d24,5cdd933965de2804
+2026-12-07,casps,changed,00d6b8ecc4496f3e,9845000E4A7414709361,Penning Financial Services ApS,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,38e38829ef948709,79d79aff4e927524
+2026-12-07,casps,changed,316ef4706a9838e9,984500DD714F66B77454,Lunar Block A/S,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,99da7db8f6befe09,93b0f936e55b1aba
+2026-12-07,casps,changed,c13e272048b63fbe,254900TM3KOYH0SY8V19,GC Exchange A/S,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,f6f5eebbba1e3750,fcb2935849be1d95
+2026-12-07,casps,changed,fe3d1df5df10783f,98450010C0CB6A4E8A79,Northstake ApS,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,4dc57fe2c5cb0b8b,6fdc7c4658ef232e
+2026-12-07,casps,changed,7441d667835a314b,9845009Q9DDAE03FDE38,Coinify ApS,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,33bc3d2ccf048ebd,49b21cf3d2369410
+2026-12-07,casps,changed,2f6e23cbbc0e94f6,984500A43E7FFC73CR76,Januar ApS,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,991a845897b68f38,c445fe7617d240b0
+2026-12-07,casps,changed,88a178484186b0e7,9845003F777K7DFF4E96,SafeLynx Technologies ApS,DK,,,ac_legal_basis,register row content changed (ac_legal_basis),2,2b5efcbe63aeb089,88389f9919892f2a
+2026-12-07,casps,added,0aadf62aad193d74,15952NXFLWB1QYSKWD83,Pluto.markets Fondsmæglerselskab A/S,DK,,,,,2,133d9ff3fb94621e,d4ec96828ebc3392
+2026-12-07,casps,changed,ce7e19855cda8871,95980056YZ3H2T2ADP41,VENGA EUROPE S.L.,ES,,,ae_lei_name,register row content changed (ae_lei_name),2,506610254842e2a4,f6ffba02cb6c4764
+2026-12-07,casps,added,f8d3bba243dd6934,959800WLXH5KKCUFVT52,BIT BASE S.L.,ES,,,,,2,2bdf25c5637e84b7,34dd2c95db387844
+2026-12-07,casps,changed,b3d15ed546b8034a,9695003EKRFOMYXJQL11,RELAI EU SASU,FR,,service_countries_added,ac_serviceCode_cou,register row content changed (ac_serviceCode_cou),2,5ccc316b437122ae,60902090e3d02a32
+2026-12-07,casps,changed,50105d658a419cac,969500E5GFHK2RKF8251,COINHOUSE SAS,FR,,service_countries_added,ac_serviceCode_cou,register row content changed (ac_serviceCode_cou),2,ae0028b4360c5075,2ee25e7afdc8bf97
+2026-12-07,casps,added,0380562176c6368c,9695001QQ8Y9VMBBQP62,STACKINSAT SAS,FR,,,,,2,540a80830f248797,e707cd4c7485040a
+2026-12-07,casps,changed,2ce648d684f3f04e,254900S52YR70F0BK713,WHITE TECH Limited liability company for services,HR,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,c214c2f118965064,df8d61e01d5ce7e1
+2026-12-07,casps,changed,8a4c04fc44c623e0,254900BBV7FA7LUG5913,BlockBen SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,e6929000f5c91887,f1041366c387f5cd
+2026-12-07,casps,changed,6266a674698f7690,894500ISUYBQF9I7BE66,Nexdesk SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,6c6a6fe52931ebb3,7cc84b24e095fd3b
+2026-12-07,casps,changed,4f56ceb6c33ab8c6,259400LUESNGU5XM2J49,"SIA ""Paybis Europe""",LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,d35d3b5ceabc3bd6,55ce8d3f58414a1a
+2026-12-07,casps,changed,820c67101e1a8b64,9845008O5EQ5A4B63R72,Neverless SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,e320c941d431f803,207e005252b07ad4
+2026-12-07,casps,changed,f0d2cec8507a2807,6488C2PNI17093U2YA18,"""Trek Technologies"" SIA",LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,93cad5da7e0f1a7e,f0db6817237d9e1c
+2026-12-07,casps,changed,845219fc99789220,984500856AF4DF5FAT57,AS TWINO Investments,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,e7e5d9b9746892cb,7321cebc56eee84c
+2026-12-07,casps,changed,209c9272d805cc6b,259400JCJJ78A4ZCXP93,SIA AlphaRoute,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,5674f425e129be34,2c4d904b8fcc42b4
+2026-12-07,casps,changed,5cfed2459cb077f8,648812ZREA1B126B8G06,Hodleris SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,75aaacd5bd5a9850,e512e642654e0dfa
+2026-12-07,casps,changed,70b0f65ff073f81c,2549005P20R5UTQWNB80,Bleap SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,2ae767bedd66392d,2c4dd089886331a2
+2026-12-07,casps,changed,c9a2411830993538,98450065E59FDCD93R40,"Nodu Digital, SIA",LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,931e6aebd46ee86c,2f3aadb2f41ddd34
+2026-12-07,casps,changed,70c994d6d673a5e5,648800CZ0UN5M4WVZ402,Atrya Technologies SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,314a292824a6e33f,6896b23ecdb1b308
+2026-12-07,casps,changed,87bdef0dca2d2a3b,984500F4C47H19274320,Noah LV SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,018835c681a81a72,833155e516e98005
+2026-12-07,casps,added,65b6d6253b8a5c7e,984500O2FC6A6ADE7B61,Depa LV SIA,LV,,,,,2,fe920721b1f3cd00,c3287f369713efe0
+2026-12-07,casps,changed,3506132b439eb249,724500YJVIN0Q94ZZG58,VAAC Technology B.V.,NL,,last_update_changed,ae_lei_name|ae_commercial_name|ac_lastupdate,"register row content changed (ae_lei_name, ae_commercial_name, ac_lastupdate)",2,9fd5e387d9a0c0ad,2373b1916413ebbe
