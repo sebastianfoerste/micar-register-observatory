@@ -2315,3 +2315,34 @@ Qivalis B.V.",NL,https://qivalis.eu/trust-center/white-paper,,,,2,004a824307908a
 2026-12-07,casps,changed,87bdef0dca2d2a3b,984500F4C47H19274320,Noah LV SIA,LV,,,ac_legal_basis,register row content changed (ac_legal_basis),2,018835c681a81a72,833155e516e98005
 2026-12-07,casps,added,65b6d6253b8a5c7e,984500O2FC6A6ADE7B61,Depa LV SIA,LV,,,,,2,fe920721b1f3cd00,c3287f369713efe0
 2026-12-07,casps,changed,3506132b439eb249,724500YJVIN0Q94ZZG58,VAAC Technology B.V.,NL,,last_update_changed,ae_lei_name|ae_commercial_name|ac_lastupdate,"register row content changed (ae_lei_name, ae_commercial_name, ac_lastupdate)",2,9fd5e387d9a0c0ad,2373b1916413ebbe
+2026-12-15,other-wp,added,1e71a9b447195ea9,,MiCA Crypto Alliance Opco Limited,MT,https://storage.googleapis.com/exponential-science-project1.appspot.com/IXBRL/PEARL%20-%2006-11-2026/PEARL-viewer.xhtml,,,,2,44a0fc6065650cff,47ceb0f9388c3741
+2026-12-15,other-wp,added,ffc6289d96f84ad9,98450048407A0AC0CJ80,Polymer (BVI) Ltd,NL,https://polymer.micarwhitepapers.eu,modification_noted,,,2,9b37bc860a0cdf73,f378d4281f8d7ba3
+2026-12-15,other-wp,removed,7540f882c433b4a9,,Teroxx Rewards Ltd,CY,https://abloxx.com/en,,,not in two consecutive exports (missing since 2026-12-07),2,15a231a8d0b2f6fc,07adbc24bc5d7384
+2026-12-15,other-wp,removed,2f647531df3522cc,254900J8L1AH6UY4R469,Extended Ecosystem Limited,CY,https://token.extended.exchange/whitepaper,,,not in two consecutive exports (missing since 2026-12-07),2,284afd09d8ad3ff5,d866653805982018
+2026-12-15,casps,changed,f12e839a7fcec894,894500FFZOA2AVGYOA88,Unlimit Crypto Ltd,CY,,services_removed|service_countries_added|last_update_changed,ac_serviceCode|ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode, ac_serviceCode_cou, ac_lastupdate)",2,7c35514dc1933c05,fe9e0d2bebd4dece
+2026-12-15,casps,added,d066454aec154ec6,549300Y04UGQVUFYP625,PEPPERSTONE EU LIMITED,CY,,,,,2,8caec647c3b5fb4c,c8caa33c77abc3d6
+2026-12-15,casps,added,c3b630b1aa50abee,529900GVT9FAV11P1I47,Raiffeisenbank Main-Spessart eG,DE,,,,,2,c6a3a6e638fbad57,e91f1c5f88a3e5e0
+2026-12-15,casps,added,ac0f7bffa0d7d2cc,851WYGNLUQLFZBSYGB56,Commerzbank Aktiengesellschaft,DE,,,,,2,137241627db3dd3c,b544dbcb5d120c9e
+2026-12-15,casps,added,a517f2f41bdbca85,529900306OMJF3XB1F61,Volksbank Rhein-Lippe eG,DE,,,,,2,08ebca77b4975e44,9b640db6a9a199e7
+2026-12-15,casps,added,2e26e78aeafa2e84,529900TN5F016CJ77P03,Volksbank Thüringen Mitte eG,DE,,,,,2,27b6a716ac667ded,032e961c74fcb24f
+2026-12-15,casps,changed,4c6eb5d09ec0a5df,894500IY99QLL9M0SR28,Nuvei Liquidity UAB,LT,,,ae_website,register row content changed (ae_website),2,4cdfd118ebfaa885,326ddc0b9071c332
+2026-12-15,casps,added,3eada65dd1d136dd,6488HYN2NH345I38G641,UAB Miqa,LT,,,,,2,0ef0a92973fa455b,431d7a0e3bb8bf4c
+2026-12-15,casps,changed,3fcdeaacc29fffa4,549300OL514RA0SXJJ44,Clearstream Banking S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,8fe835f6ebc08453,4474f22a821a6b9b
+2026-12-15,casps,changed,4acef58332d94120,549300XIBGTJ0PLIEO72,Bitstamp Europe S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,5d2bc28fbd27036f,43f42658e61fe09a
+2026-12-15,casps,changed,cf3ca883497d7bf0,984500F14CA4571AAC11,Coinbase Luxembourg S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,ac9d724818f9f1e4,3af0e8aada3175d5
+2026-12-15,casps,changed,da32c8c649361c4f,213800K35A9YPYDQKB81,Zodia Custody (Europe) S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,8e37255c63d3f4d1,7f5c505be846f566
+2026-12-15,casps,changed,9b7827a83476f965,213800W1NGBLERUS6M39,Banking Circle S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,4548db6542feeff7,a0ddf77da412d828
+2026-12-15,casps,changed,78771154637939d8,549300M2IHOB9P5WE714,Swissquote Bank Europe SA,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,bb5477184943a46c,33115af50b50c3ae
+2026-12-15,casps,changed,fb6de6c924a8475b,969500OA6NVZB5BXAB29,B2C2 Europe Sarl,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,8d18c92d516ca267,2c3606aa0bf86aa9
+2026-12-15,casps,changed,24c29304c601230a,984500BA521C5EMR1D63,STOKR S.A.,LU,,last_update_changed|comments_changed,ac_comments|ac_lastupdate|ac_legal_basis,"register row content changed (ac_comments, ac_lastupdate, ac_legal_basis)",2,8dd67cc241d09590,2d7d573fad474552
+2026-12-15,casps,changed,b97a0278e2bb589a,213800HAR45C9K18O294,Standard Chartered Luxembourg S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,0b385b7f85d917e4,3b9e24fb9a10ac94
+2026-12-15,casps,changed,251397d0e476f1f1,984500D4465EFA89EF38,bitFlyer EUROPE S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,c075a80a59849c9e,d788bb17b0629bfe
+2026-12-15,casps,changed,3867b5a21e2c778e,254900MVWQXMF77YZP65,Bridge Building S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,047227b3ae641893,b35a1a7be87b02ff
+2026-12-15,casps,changed,418cdc64b4198d28,984500CFB88366E9B834,CPS Europe S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,dd0631be3fa64935,1bc8fdef7deaf5d0
+2026-12-15,casps,changed,ad01a9b70cd8de80,2549000KEHDV2LWRRZ45,Ripple Payments Europe S.A.,LU,,,ac_legal_basis,register row content changed (ac_legal_basis),2,4705593c6c3a75b3,1c99e283884fe246
+2026-12-15,casps,added,f4689d189175bc56,984500457TAB0A3BZ224,Zap (Strike) Europe Limited,MT,,,,,2,9b9cba8137c8c911,485fb0b3499a5536
+2026-12-15,casps,added,24b73926ed312be4,98450007BXF8A6083F77,Hillgate Finance B.V.,NL,,,,,2,e9a4dbe8a3e9e936,2a7f8f77fdca0919
+2026-12-15,casps,missing,a811c4c524d34be8,984500457TABOA3BZ224,Zap (Strike) Europe Limited,MT,,,,not in this export; recorded as removed if the next export also lacks it,2,bc98bea7c57640e0,4e030a93caefa3dc
+2026-12-15,ncasp,added,a8acd6aaab9b390f,,Novaris Capital,IT,,,,,2,af78ad717477ff43,cf34711a03d6f998
+2026-12-15,ncasp,added,c76cd99661dcbc1a,,Xrunpelyx,IT,,,,,2,524e5f2bb757275b,8f8f6f5694a9a6b0
+2026-12-15,ncasp,added,a19beb5b4762fc70,,Flex Market Option,IT,,,,,2,91e5d4f26aa832c3,162a6f0a81233ff9
