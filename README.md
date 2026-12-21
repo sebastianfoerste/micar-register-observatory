@@ -9,7 +9,7 @@ This repository makes the register's weekly movement visible: what appeared, wha
 ## Dashboard
 
 <!-- dashboard:start -->
-**Register snapshot: 2026-12-15** (refreshed weekly from the public ESMA interim MiCAR register)
+**Register snapshot: 2026-12-21** (refreshed weekly from the public ESMA interim MiCAR register)
 
 ### Register totals
 
@@ -52,36 +52,11 @@ Classified by link shape only; a format is a deep-lint candidate, not a verified
 | FI | 10 |
 | ...and 15 more | |
 
-### Changes in this snapshot (2026-12-15)
+### Changes in this snapshot (2026-12-21)
 
 | Change | Register | Entity | MS | Link |
 | --- | --- | --- | --- | --- |
-| added | other-wp | MiCA Crypto Alliance Opco Limited | MT | [https://storage.googleapis.com/exponential-science-projec...](https://storage.googleapis.com/exponential-science-project1.appspot.com/IXBRL/PEARL%20-%2006-11-2026/PEARL-viewer.xhtml) |
-| added | other-wp | Polymer (BVI) Ltd | NL | [https://polymer.micarwhitepapers.eu](https://polymer.micarwhitepapers.eu) |
-| removed | other-wp | Teroxx Rewards Ltd | CY | [https://abloxx.com/en](https://abloxx.com/en) |
-| removed | other-wp | Extended Ecosystem Limited | CY | [https://token.extended.exchange/whitepaper](https://token.extended.exchange/whitepaper) |
-| changed | casps | Unlimit Crypto Ltd | CY |  |
-| added | casps | PEPPERSTONE EU LIMITED | CY |  |
-| added | casps | Raiffeisenbank Main-Spessart eG | DE |  |
-| added | casps | Commerzbank Aktiengesellschaft | DE |  |
-| added | casps | Volksbank Rhein-Lippe eG | DE |  |
-| added | casps | Volksbank Thüringen Mitte eG | DE |  |
-| changed | casps | Nuvei Liquidity UAB | LT |  |
-| added | casps | UAB Miqa | LT |  |
-| changed | casps | Clearstream Banking S.A. | LU |  |
-| changed | casps | Bitstamp Europe S.A. | LU |  |
-| changed | casps | Coinbase Luxembourg S.A. | LU |  |
-| changed | casps | Zodia Custody (Europe) S.A. | LU |  |
-| changed | casps | Banking Circle S.A. | LU |  |
-| changed | casps | Swissquote Bank Europe SA | LU |  |
-| changed | casps | B2C2 Europe Sarl | LU |  |
-| changed | casps | STOKR S.A. | LU |  |
-| changed | casps | Standard Chartered Luxembourg S.A. | LU |  |
-| changed | casps | bitFlyer EUROPE S.A. | LU |  |
-| changed | casps | Bridge Building S.A. | LU |  |
-| changed | casps | CPS Europe S.A. | LU |  |
-| changed | casps | Ripple Payments Europe S.A. | LU |  |
-| ...and 6 more (see `data/changelog.jsonl`) | | | | |
+| removed | casps | Zap (Strike) Europe Limited | MT |  |
 
 `missing`: not in this export for the first time. `removed`: not in two consecutive exports. `restored`: listed again after an absence.
 <!-- dashboard:end -->

@@ -6,7 +6,7 @@
  },
  "notice": "This document has been drafted using material downloaded from ESMA’s website. ESMA does not endorse this publication and in no way is liable for copyright or other intellectual property rights infringements nor for any damages caused to third parties through this publication.",
  "data_licence": "No licence is granted for the register data; ESMA's terms apply. Code: MIT. The observatory's own prose in editions and docs: CC BY 4.0 or MIT. See https://github.com/sebastianfoerste/micar-register-observatory/blob/main/DATA_NOTICE.md",
- "snapshot_date": "2026-12-15",
+ "snapshot_date": "2026-12-21",
  "quarantine": null,
  "registers": [
   {
@@ -61,28 +61,6 @@
   }
  ],
  "recent_changes": [
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "2f9fa20ab73f7de0",
-   "entity_name": "Krypto Knight Ltd",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "984500I2EA955E934537",
-   "row_key": "dd3ba70fc7daaf00",
-   "row_hash": "036b198b7dad5087",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
   {
    "snapshot_date": "2026-11-16",
    "register_slug": "casps",
@@ -4171,6 +4149,22 @@
    "lei": "",
    "row_key": "91e5d4f26aa832c3",
    "row_hash": "162a6f0a81233ff9",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "register_slug": "casps",
+   "change": "removed",
+   "entry_id": "a811c4c524d34be8",
+   "entity_name": "Zap (Strike) Europe Limited",
+   "member_state": "MT",
+   "wp_url": "",
+   "detail": "not in two consecutive exports (missing since 2026-12-15)",
+   "record_version": 2,
+   "lei": "984500457TABOA3BZ224",
+   "row_key": "bc98bea7c57640e0",
+   "row_hash": "4e030a93caefa3dc",
    "subtypes": [],
    "changed_fields": []
   }
