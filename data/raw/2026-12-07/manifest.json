@@ -1,0 +1,56 @@
+{
+ "snapshot_date": "2026-12-07",
+ "recorded_as": "snapshot",
+ "files": [
+  {
+   "slug": "other-wp",
+   "file": "other-wp.csv.gz",
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv",
+   "sha256": "762de9630931c3446bd3221094ba631cd0a1ae90202b79676a08d214b2fec9ba",
+   "bytes": 260389,
+   "last_modified": "Thu, 03 Dec 2026 17:08:14 GMT",
+   "retrieved_at": "2026-12-07T19:51:36Z",
+   "archived_at": ""
+  },
+  {
+   "slug": "emt-wp",
+   "file": "emt-wp.csv.gz",
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2",
+   "bytes": 18356,
+   "last_modified": "Thu, 03 Dec 2026 17:07:32 GMT",
+   "retrieved_at": "2026-12-07T19:51:36Z",
+   "archived_at": ""
+  },
+  {
+   "slug": "art-wp",
+   "file": "art-wp.csv.gz",
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67",
+   "bytes": 276,
+   "last_modified": "Fri, 14 Feb 2025 15:37:53 GMT",
+   "retrieved_at": "2026-12-07T19:51:36Z",
+   "archived_at": ""
+  },
+  {
+   "slug": "casps",
+   "file": "casps.csv.gz",
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+   "sha256": "8f98ee780134fb2f632fff2c4f9f7d8a7825c53e07e39f8e381718f6cb1218fd",
+   "bytes": 208028,
+   "last_modified": "Thu, 03 Dec 2026 17:07:16 GMT",
+   "retrieved_at": "2026-12-07T19:51:37Z",
+   "archived_at": ""
+  },
+  {
+   "slug": "ncasp",
+   "file": "ncasp.csv.gz",
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585",
+   "bytes": 39539,
+   "last_modified": "Thu, 03 Dec 2026 17:07:49 GMT",
+   "retrieved_at": "2026-12-07T19:51:37Z",
+   "archived_at": ""
+  }
+ ]
+}

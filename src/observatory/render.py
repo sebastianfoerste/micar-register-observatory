@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import email.utils
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -11,7 +12,9 @@ from pydantic import BaseModel
 
 from observatory.coverage import DEEP_LINT_CLASSES
 from observatory.diff import Shrink
+from observatory.digest import text
 from observatory.models import ChangeRecord, RegisterSnapshot, Snapshot
+from observatory.notice import DATA_NOTICE_URL, ESMA_DISCLAIMER, ESMA_PUBLISHER, feed_notice
 
 DASHBOARD_START = "<!-- dashboard:start -->"
 DASHBOARD_END = "<!-- dashboard:end -->"
@@ -22,13 +25,20 @@ DASHBOARD_NOTE = (
     "do not edit by hand. The README carries a summary of this page, and `digests/` "
     "lists every change in prose."
 )
+# The dashboard republishes the register in transformed form (DATA_NOTICE.md), so the
+# page carries the acknowledgement and the disclaimer itself, as each edition does.
+DASHBOARD_NOTICE = (
+    f"Source: {ESMA_PUBLISHER}, interim MiCA register. {ESMA_DISCLAIMER} "
+    f"No licence is granted for the register data; see the [data notice]({DATA_NOTICE_URL})."
+)
 
 CHANGE_KINDS = ("added", "changed", "missing", "removed", "restored")
 
+# Short forms of the titles in config.SOURCES, which follow ESMA's names.
 _SHORT_TITLES = {
     "other-wp": "Title II white papers",
-    "emt-wp": "EMT white papers",
-    "art-wp": "ART white papers",
+    "emt-wp": "e-money token issuers",
+    "art-wp": "asset-referenced token issuers",
     "casps": "CASPs",
     "ncasp": "non-compliant entities",
 }
@@ -42,7 +52,9 @@ _FORMAT_LABELS = {
     "json": "JSON",
     "docx": "DOCX",
     "pdf": "PDF",
-    "unspecified": "Unspecified (landing page or bare domain)",
+    "unspecified": (
+        "No recognised file extension (bare domain, landing page or other page)"
+    ),
     "none": "No link in register",
 }
 
@@ -54,13 +66,44 @@ class Quarantine(BaseModel):
     shrinks: list[Shrink]
 
 
+# A single URL: no whitespace and none of the characters that end a Markdown
+# link or a table cell. A bare host gets `https://` first (see _linkify).
+_LINK_URL = re.compile(r"https?://[^\s<>|]+")
+_BARE_HOST = re.compile(r"[^\s/?#<>|]+\.[^\s/?#<>|]+(?:[/?#][^\s<>|]*)?")
+MAX_LABEL = 60
+
+# Percent-encoded in the href because they would end the link or the table cell.
+# `*`, `_` and `~` stay as they are: encoding them can change the target.
+_HREF_ESCAPES = {
+    "(": "%28", ")": "%29", "[": "%5B", "]": "%5D", "<": "%3C", ">": "%3E",
+    "|": "%7C", "`": "%60", "\\": "%5C", " ": "%20",
+}
+
+
 def _linkify(wp_url: str) -> str:
-    url = wp_url.strip()
-    if not url:
+    """A register link as Markdown; every register value is untrusted text.
+
+    A value that is one URL (or one bare host and path, which gets `https://`)
+    becomes `[label](href)`: the label is the value cut at MAX_LABEL characters
+    and escaped like any register text; the href percent-encodes only the
+    characters that would end the link or the table cell (`_HREF_ESCAPES`).
+    Anything else (several URLs in one cell, a code such as `EMT_NO_WP`, text)
+    is rendered as escaped text without a link.
+    """
+    value = " ".join(wp_url.split())
+    if not value:
         return ""
-    href = url if "://" in url else f"https://{url}"
-    label = url if len(url) <= 60 else url[:57] + "..."
-    return f"[{label}]({href})"
+    if "://" in value:
+        href = value
+        linkable = _LINK_URL.fullmatch(value) is not None
+    else:
+        href = f"https://{value}"
+        linkable = _BARE_HOST.fullmatch(value) is not None
+    if not linkable:
+        return text(value)
+    label = value if len(value) <= MAX_LABEL else value[: MAX_LABEL - 3] + "..."
+    href = "".join(_HREF_ESCAPES.get(char, char) for char in href)
+    return f"[{text(label)}]({href})"
 
 
 def http_date(value: str) -> str:
@@ -73,9 +116,15 @@ def http_date(value: str) -> str:
 
 def _status(register: RegisterSnapshot) -> str:
     if not register.fetched:
-        return f"fetch failed: {register.fetch_error}"
+        return f"fetch failed: {text(register.fetch_error)}"
+    notes = []
     modified = http_date(register.source_last_modified)
-    return f"ok (file modified {modified})" if modified else "ok"
+    if modified:
+        notes.append(f"file modified {modified}")
+    if register.archived_at:
+        captured = http_date(register.archived_at) or text(register.archived_at)
+        notes.append(f"archived copy from the Wayback Machine, captured {captured}")
+    return f"ok ({'; '.join(notes)})" if notes else "ok"
 
 
 def _casp_line(casps: RegisterSnapshot) -> str:
@@ -154,7 +203,7 @@ def render_dashboard(
             entry.member_state or "?" for entry in wp_entries
         )
         for state, count in state_counts.most_common(10):
-            lines.append(f"| {state} | {count} |")
+            lines.append(f"| {text(state)} | {count} |")
         remainder = len(state_counts) - 10
         if remainder > 0:
             lines.append(f"| ...and {remainder} more | |")
@@ -180,7 +229,7 @@ def render_dashboard(
             for change in rows[:MAX_CHANGE_ROWS]:
                 lines.append(
                     f"| {change.change} | {change.register_slug} "
-                    f"| {change.entity_name} | {change.member_state} "
+                    f"| {text(change.entity_name)} | {text(change.member_state)} "
                     f"| {_linkify(change.wp_url)} |"
                 )
             if len(rows) > MAX_CHANGE_ROWS:
@@ -203,8 +252,9 @@ def render_dashboard_document(
     snapshot: Snapshot, changes: list[ChangeRecord], quarantine: Quarantine | None = None
 ) -> str:
     """DASHBOARD.md: the full dashboard as a generated document."""
+    dashboard = render_dashboard(snapshot, changes, quarantine)
     return "\n".join(
-        [DASHBOARD_TITLE, "", DASHBOARD_NOTE, "", render_dashboard(snapshot, changes, quarantine)]
+        [DASHBOARD_TITLE, "", DASHBOARD_NOTE, "", dashboard, DASHBOARD_NOTICE, ""]
     )
 
 
@@ -273,6 +323,9 @@ def write_feed(
 ) -> None:
     recent = [change.model_dump() for change in changes[-200:]]
     payload = {
+        # ESMA as the source, its prescribed disclaimer and the licence scope
+        # (DATA_NOTICE.md): the feed republishes the register in transformed form.
+        **feed_notice(),
         "snapshot_date": snapshot.snapshot_date,
         "quarantine": quarantine.model_dump() if quarantine else None,
         "registers": [
@@ -283,6 +336,8 @@ def write_feed(
                 "entities": register.entity_count(),
                 "fetched": register.fetched,
                 "source_last_modified": register.source_last_modified,
+                "fetched_from": register.fetched_from,
+                "archived_at": register.archived_at,
             }
             for register in snapshot.registers
         ],

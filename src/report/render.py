@@ -7,35 +7,54 @@ narrative around it is human-authored and never touched by the generator.
 from __future__ import annotations
 
 import html
+import re
 from pathlib import Path
+
+from observatory.config import SOURCES
+from observatory.notice import DATA_NOTICE_URL, ESMA_DISCLAIMER, ESMA_PUBLISHER
 
 DATA_START = "<!-- data:start -->"
 DATA_END = "<!-- data:end -->"
 
+# The first line of a generated data section names the snapshot it was built
+# from; render_data_section writes it and recorded_snapshot_date reads it back.
+_GENERATED_FROM = "_Generated from the MiCAR Register Observatory snapshot of **{date}**."
+_RECORDED_DATE = re.compile(
+    "^" + re.escape(_GENERATED_FROM).replace(re.escape("{date}"), r"(\d{4}-\d{2}-\d{2})"),
+    re.MULTILINE,
+)
+
 _FORMAT_LABELS = {
-    "xhtml/html": "XHTML / HTML (structured, machine-readable)",
-    "json": "JSON (structured, machine-readable)",
-    "docx": "DOCX (structured, machine-readable)",
+    "xhtml/html": "XHTML / HTML (by URL extension; iXBRL not verified)",
+    "json": "JSON (by URL extension)",
+    "docx": "DOCX (by URL extension)",
     "pdf": "PDF (human-readable, not structured)",
-    "unspecified": "Landing page or bare domain",
+    "unspecified": (
+        "No recognised file extension (bare domain, landing page or other page)"
+    ),
     "none": "No link in register",
 }
 
-_REGISTER_LABELS = {
-    "other-wp": "White papers — other crypto-assets (Title II)",
-    "emt-wp": "White papers — e-money tokens (Title IV)",
-    "art-wp": "White papers — asset-referenced tokens (Title III)",
-    "casps": "Authorised CASPs",
-    "ncasp": "Non-compliant entities flagged by NCAs",
-}
+# A register is labelled with the title its snapshot recorded, shortened where
+# the table needs it. Snapshots keep the title they were taken with, so the
+# 2026-Q3 edition keeps "White papers — e-money tokens (Title IV)" while
+# editions built from later snapshots read "Issuers of e-money tokens (Title IV)".
+_SHORT_TITLES = {"Authorised crypto-asset service providers (CASPs)": "Authorised CASPs"}
+
+
+def register_label(slug: str, metrics: dict) -> str:
+    title = metrics.get("register_titles", {}).get(slug)
+    if not title:
+        title = next((source.title for source in SOURCES if source.slug == slug), slug)
+    return _SHORT_TITLES.get(title, title)
 
 
 def render_data_section(metrics: dict) -> str:
     total = metrics["total_whitepapers"]
     lines: list[str] = []
     lines.append(
-        f"_Generated from the MiCAR Register Observatory snapshot of "
-        f"**{metrics['snapshot_date']}**. Figures are reproducible from that commit._"
+        _GENERATED_FROM.format(date=metrics["snapshot_date"])
+        + " Figures are reproducible from that commit._"
     )
     lines.append("")
 
@@ -45,13 +64,16 @@ def render_data_section(metrics: dict) -> str:
         f"- **{total}** crypto-asset white papers in the register."
     )
     lines.append(
-        f"- **{metrics['machine_readable']}** "
-        f"({metrics['machine_readable_pct']}%) are published in a structured, "
-        "machine-readable format."
+        f"- **{metrics['deep_lint_candidates']}** "
+        f"({metrics['deep_lint_candidate_pct']}%) link to an XHTML/HTML, JSON or "
+        "DOCX file, judged by the URL's file extension. This is a proxy: the "
+        "files were not fetched, so Inline XBRL (iXBRL) tagging is not verified."
     )
     lines.append(
-        f"- **{metrics['landing_page']}** "
-        f"({metrics['landing_page_pct']}%) link only a landing page or bare domain."
+        f"- **{metrics['no_recognised_extension']}** "
+        f"({metrics['no_recognised_extension_pct']}%) link a URL with no recognised "
+        "file extension: a bare domain, a landing page, or a document served "
+        "without one."
     )
     lines.append(
         f"- **{metrics['pdf']}** ({metrics['pdf_pct']}%) link a PDF — "
@@ -73,7 +95,7 @@ def render_data_section(metrics: dict) -> str:
     lines.append("| Register | Entries |")
     lines.append("| --- | ---: |")
     for slug, count in metrics["register_totals"].items():
-        lines.append(f"| {_REGISTER_LABELS.get(slug, slug)} | {count} |")
+        lines.append(f"| {register_label(slug, metrics)} | {count} |")
     lines.append("")
 
     lines.append("#### Home Member States (white papers)")
@@ -87,6 +109,14 @@ def render_data_section(metrics: dict) -> str:
     if remainder > 0:
         lines.append(f"| ...and {remainder} more | | |")
     lines.append("")
+
+    # The figures above republish ESMA's register in transformed form, so every
+    # edition carries ESMA's prescribed disclaimer word for word (DATA_NOTICE.md).
+    lines.append(
+        f"Source: {ESMA_PUBLISHER}, interim MiCA register. {ESMA_DISCLAIMER} "
+        f"No licence is granted for the register data; see the [data notice]({DATA_NOTICE_URL})."
+    )
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -97,6 +127,28 @@ def update_edition(edition_path: Path, data_section: str) -> None:
     edition_path.write_text(
         text[:start] + "\n" + data_section + "\n" + text[end:], encoding="utf-8"
     )
+
+
+def edition_data_block(edition_text: str) -> str:
+    """The text between DATA_START and DATA_END, as update_edition wrote it."""
+    start = edition_text.index(DATA_START) + len(DATA_START)
+    return edition_text[start : edition_text.index(DATA_END)]
+
+
+def recorded_snapshot_date(edition_text: str) -> str | None:
+    """The date of the snapshot an edition's data section was generated from, or
+    None when the edition has no generated data section yet."""
+    if DATA_START not in edition_text or DATA_END not in edition_text:
+        return None
+    match = _RECORDED_DATE.search(edition_data_block(edition_text))
+    return match.group(1) if match else None
+
+
+def edition_title(edition_path: Path) -> str:
+    for line in edition_path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            return line[2:].strip()
+    return edition_path.stem
 
 
 def _bar_svg(rows: list[tuple[str, int]], total: int, highlight: set[str]) -> str:
@@ -154,9 +206,11 @@ def render_html(metrics: dict, edition_title: str) -> str:
 <body>
 <h1>{html.escape(edition_title)}</h1>
 <p class="lede">Of {total} crypto-asset white papers on the ESMA MiCAR register,
-<span class="stat">{metrics['machine_readable_pct']}%</span> are published in a
-structured, machine-readable format. {metrics['landing_page_pct']}% link only a
-landing page.</p>
+<span class="stat">{metrics['deep_lint_candidate_pct']}%</span> link to an
+XHTML/HTML, JSON or DOCX file, judged by the URL's file extension. This is a
+proxy: the files were not fetched, so Inline XBRL (iXBRL) tagging is not
+verified. {metrics['no_recognised_extension_pct']}% link a URL with no recognised
+file extension, such as a bare domain or a landing page.</p>
 <p>Snapshot: {html.escape(str(metrics['snapshot_date']))}. Public data;
 reproducible from the observatory commit.</p>
 <h2>White paper format coverage</h2>
@@ -164,6 +218,9 @@ reproducible from the observatory commit.</p>
 <h2>Home Member States (top 10)</h2>
 {ms_svg}
 <footer>
+<p>Register data: {html.escape(ESMA_PUBLISHER)}, interim MiCA register.
+{html.escape(ESMA_DISCLAIMER)} No licence is granted for the register data; see the
+<a href="{DATA_NOTICE_URL}">data notice</a>.</p>
 Source: <a href="https://github.com/sebastianfoerste/micar-register-observatory">MiCAR
 Register Observatory</a>. Factual observations about a public register; not legal
 advice. Full report:
