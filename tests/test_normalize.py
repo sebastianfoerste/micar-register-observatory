@@ -13,6 +13,7 @@ from observatory.normalize import (
     parse_countries,
     parse_register,
     parse_services,
+    unplaced_service_labels,
 )
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -177,6 +178,23 @@ def test_services_are_read_from_the_text_not_the_letter() -> None:
         "exchange between crypto assets and fiat currency/ exchange between crypto assets/"
     ) == ["c", "d"]
     assert parse_services("") == []
+
+
+def test_service_labels_that_match_no_service_are_counted() -> None:
+    truncated = "d. exchange of crypto-assets"
+    full = "d. exchange of crypto-assets for other crypto-assets"
+    assert unplaced_service_labels(truncated) == 1
+    assert unplaced_service_labels(full) == 0
+    assert unplaced_service_labels(
+        "a. custody and administration | c. exchange of crypto-assets for funds,\n"
+        "e.\texecution of orders; f. placing of crypto-assets/ h. advice on crypto-assets |"
+    ) == 0
+    # Each separator alone splits the cell, so the full label does not hide the truncated one.
+    for separator in ("|", ",", "/", ";", "\n", "\r\n"):
+        assert unplaced_service_labels(f"{full}{separator}{truncated}") == 1, repr(separator)
+    assert unplaced_service_labels(f"{full}|{truncated}\r\n{truncated}") == 2
+    for empty in ("", "  ", "-", "n/a", "N/A", "| ;\n", "a. custody | -"):
+        assert unplaced_service_labels(empty) == 0, empty
 
 
 def test_countries_dates_and_placeholders() -> None:

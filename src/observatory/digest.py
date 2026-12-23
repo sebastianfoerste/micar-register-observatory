@@ -2,8 +2,9 @@
 snapshots (docs/changes.atom).
 
 Both are derived from the recorded snapshots and the changelog. A digest lists
-every change record of one snapshot in prose a person can read; the Atom feed has
-one entry per snapshot, newest first, linking to its digest. They state what the
+every change record of one snapshot in prose a person can read, and counts the
+register of non-compliant entities by reporting authority; the Atom feed has one
+entry per snapshot, newest first, linking to its digest. They state what the
 exports show and make no assessment of any named party.
 """
 
@@ -26,6 +27,15 @@ FEED_ID = "tag:github.com,2026:sebastianfoerste/micar-register-observatory/chang
 
 MAX_VALUE = 80
 
+# Art. 110(1) and (2) and Art. 59(1) MiCAR; docs/regulatory-claim-ledger.md has the
+# source check of both sentences.
+NCASP_AUTHORITY_HEADING = "Rows in the register of non-compliant entities, by reporting authority"
+NCASP_COVERAGE_NOTE = (
+    'Art. 110(1) MiCAR calls this register "non-exhaustive"; each row names the authority that '
+    "declared the entity. An entity's absence from the register says nothing about whether the "
+    "entity is authorised or otherwise allowed to provide crypto-asset services."
+)
+
 _MARKDOWN_SPECIAL = re.compile(r"([\\`*_\[\]<>|~])")
 _PLAIN_URL = re.compile(r"https?://[^\s<>]+")
 
@@ -47,6 +57,37 @@ def code(value: str) -> str:
     if len(value) > MAX_VALUE:
         value = value[: MAX_VALUE - 1] + "…"
     return f"`` {value} ``" if "`" in value else f"`{value}`"
+
+
+def by_count(counts: Counter[str]) -> list[tuple[str, int]]:
+    """Largest count first, ties in alphabetical order, whatever the export's row order."""
+    return sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+
+
+def authority_section(snapshot: Snapshot, level: str) -> list[str]:
+    """The non-compliant entity register's rows per reporting authority, as Markdown
+    lines under a heading of `level` ("##"); none when the snapshot has no such rows.
+
+    Counts only, taken from the rows on every render: the section names no entity,
+    and there is no list of authorities to keep up to date.
+    """
+    register = snapshot.register("ncasp")
+    rows = register.rows() if register is not None and register.fetched else []
+    if not rows:
+        return []
+    return [
+        f"{level} {NCASP_AUTHORITY_HEADING}",
+        "",
+        "| Reporting authority | Rows |",
+        "| --- | ---: |",
+        *(
+            f"| {text(authority)} | {count} |"
+            for authority, count in by_count(Counter(row.authority or "?" for row in rows))
+        ),
+        "",
+        NCASP_COVERAGE_NOTE,
+        "",
+    ]
 
 
 def digest_url(snapshot_date: str) -> str:
@@ -89,9 +130,9 @@ def render_digest(snapshot: Snapshot, previous_date: str, records: list[ChangeRe
         f"# MiCAR register changes recorded on {date}",
         "",
         f"The weekly snapshot of the ESMA interim MiCAR register recorded on {date}, {compared}. "
-        "It lists what the register exports show and makes no assessment of any issuer, offeror "
-        f"or crypto-asset service provider. Generated from `data/snapshots/{date}.json` and "
-        "`data/changelog.jsonl`.",
+        "It lists what the register exports show and makes no assessment of any named entity, "
+        "issuer, offeror or crypto-asset service provider. Generated from "
+        f"`data/snapshots/{date}.json` and `data/changelog.jsonl`.",
         "",
         "| Register | Rows | Entities | " + " | ".join(kind.capitalize() for kind in KINDS) + " |",
         "| --- | ---: | ---: | " + " | ".join("---:" for _ in KINDS) + " |",
@@ -142,6 +183,9 @@ def render_digest(snapshot: Snapshot, previous_date: str, records: list[ChangeRe
         "Every record, with old and new values: `data/changelog.jsonl`; as a table: "
         "`data/exports/changes.csv`."
     )
+    section = authority_section(snapshot, "##")
+    if section:
+        lines.extend(["", *section[:-1]])
     return "\n".join(lines) + "\n"
 
 

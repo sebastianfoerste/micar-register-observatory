@@ -16,7 +16,7 @@ ESMA's meaning of each source column is in its [field description file](https://
 | `docs/feed.json` | Current totals and the last 200 change records. | [feed v1](../contracts/feed.v1.schema.json) |
 | `data/exports/{casps,ncasp,whitepapers,changes}.csv` | From the 2026-10-19 snapshot: the latest snapshot's rows and every change record as flat CSV (below). | [exports v1](../contracts/exports.v1.schema.json) |
 | `docs/changes.atom` | From the 2026-10-19 snapshot: an Atom feed with one entry per recorded snapshot, newest first (the last 52), linking to its digest. | [Atom (RFC 4287)](https://www.rfc-editor.org/rfc/rfc4287) |
-| `digests/YYYY-MM-DD.md` | From the 2026-10-19 snapshot: a readable note of each recorded snapshot's changes; that refresh also wrote the digests of every earlier snapshot since 2026-07-07. A digest is written once; only the latest is rewritten. | |
+| `digests/YYYY-MM-DD.md` | From the 2026-10-19 snapshot: a readable note of each recorded snapshot's changes; that refresh also wrote the digests of every earlier snapshot since 2026-07-07. A digest is written once; only the latest is rewritten. From the digest of 2026-12-21 on, it also counts the rows of the register of non-compliant entities by reporting authority. | |
 
 Snapshots up to 2026-10-12 carry the v1 fields only; snapshots from 2026-10-19 on carry the v2 fields as well (`fetched_from` and `archived_at` from 2026-11-02 on), and remain valid v1 snapshots.
 
@@ -68,8 +68,8 @@ Typed fields are mechanical normalizations of the verbatim columns in `fields`. 
 | `withdrawal_date` | v2 | ISO date | Date of the withdrawal, where ESMA records one (CASPs; EMT and ART issuers). | `ac_authorisationEndDate` |
 | `offer_start_date` | v2 | ISO date | Starting date, or intended starting date, of the offer to the public or the admission to trading (EMT and ART white papers). | `wp_authorisationNotificationDate` |
 | `decision_date` | v2 | ISO date | The authority's decision date (non-compliant entities). | `ae_decision_date` |
-| `services` | v2 | list of letters | CASP services, as the letters of the [table below](#crypto-asset-services). Read from the service text, because some letter prefixes in the export contradict it. | `ac_serviceCode` |
-| `service_countries` | v2 | list of codes | Member States where the CASP intends to provide the services, sorted and unique. | `ac_serviceCode_cou` |
+| `services` | v2 | list of letters | CASP services, as the letters of the [table below](#crypto-asset-services). Read from the service text, because some letter prefixes in the export contradict it. A label that matches no service is left out; the refresh prints a warning with the number of such labels, and the verbatim cell stays in `fields`. | `ac_serviceCode` |
+| `service_countries` | v2 | list of codes | Member States where the CASP intends to provide the services, sorted and unique. Codes stay as exported: Greece appears as `EL` and as `GR`, and `IS`, `LI` and `NO` appear too. | `ac_serviceCode_cou` |
 | `offer_countries` | v2 | list of codes | Member States of the offer to the public or admission to trading (white papers), sorted and unique. | `ae_offerCode_cou` (Title II), `wp_url_cou` (ART) |
 | `dti_ffg` | v2 | string | Functionally fungible group DTI (ISO 24165), upper-case. | `ae_DTI_FFG` |
 | `dti` | v2 | list of strings | Digital Token Identifiers (ISO 24165), upper-case, sorted and unique. | `ae_DTI` |

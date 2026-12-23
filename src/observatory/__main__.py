@@ -26,7 +26,9 @@ and the feed say so (`fetched_from`, `archived_at`), as do the raw manifest
 (`url`, `archived_at`) and the dashboard. `--no-archive` fails instead of using
 an archived copy.
 `asof` prints what the last snapshot recorded on or before a date lists for a
-firm, and the firm's recorded changes up to then.
+firm, the firm's recorded changes up to then, and where the exports behind the
+answer came from (SHA-256, Last-Modified header, download time and, when the raw
+file is kept, a command that checks it).
 
 Every refresh that fetches runs the source monitor (observatory.monitor) on the
 bytes it used, from ESMA or from the archive, and on ESMA's MiCA page. It prints
@@ -69,7 +71,7 @@ from observatory.monitor import (
     run_monitor,
     save_state,
 )
-from observatory.normalize import column_drift, parse_register
+from observatory.normalize import column_drift, parse_register, unplaced_service_labels
 from observatory.render import (
     Quarantine,
     render_dashboard_document,
@@ -192,6 +194,24 @@ def report_column_drift(snapshot: Snapshot) -> list[str]:
             warnings.append(
                 f"::warning title=ESMA source change::{source.slug}: "
                 f"columns added {added}, dropped {dropped}"
+            )
+    for warning in warnings:
+        print(warning)
+    return warnings
+
+
+def report_unplaced_services(snapshot: Snapshot) -> list[str]:
+    """Warn when service labels match no service: the count, never register text."""
+    warnings = []
+    for register in snapshot.registers:
+        count = sum(
+            unplaced_service_labels(entry.fields.get("ac_serviceCode", ""))
+            for entry in register.rows()
+        )
+        if count:
+            warnings.append(
+                f"::warning title=Unplaced service labels::{register.slug}: "
+                f"{count} label(s) in ac_serviceCode match no service"
             )
     for warning in warnings:
         print(warning)
@@ -375,6 +395,7 @@ def cmd_refresh(args: argparse.Namespace, environ: Mapping[str, str] = os.enviro
         return 1
 
     report_column_drift(current)
+    report_unplaced_services(current)
     save_state(data_dir / STATE_FILE, report)
     previous = load_latest(data_dir)
     unconfirmed = [] if args.accept_shrink else unconfirmed_shrinks(data_dir, previous, current)

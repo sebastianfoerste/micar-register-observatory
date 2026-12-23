@@ -45,6 +45,54 @@ Classified by link shape only; a format is a deep-lint candidate, not a verified
 | FI | 10 |
 | ...and 15 more | |
 
+### Home Member States (CASPs)
+
+| Member State | Rows | Entities |
+| --- | ---: | ---: |
+| DE | 142 | 138 |
+| FR | 37 | 37 |
+| NL | 31 | 31 |
+| CY | 27 | 27 |
+| MT | 24 | 24 |
+| ES | 19 | 19 |
+| AT | 13 | 13 |
+| LU | 13 | 13 |
+| LV | 13 | 13 |
+| CZ | 12 | 12 |
+| ...and 18 more | | |
+
+### Member States named as service countries (CASPs)
+
+ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide the crypto-asset service the row refers to, the table counts what the column lists, and it makes no statement about where a CASP may lawfully operate. The column can include the CASP's own home Member State, so a count does not show how many CASPs intend to provide services across borders.
+
+| Country code | Rows |
+| --- | ---: |
+| DE | 348 |
+| ES | 228 |
+| IT | 223 |
+| NL | 222 |
+| BE | 212 |
+| PT | 206 |
+| IE | 205 |
+| LU | 205 |
+| AT | 204 |
+| CY | 201 |
+| ...and 21 more codes | |
+
+### Rows in the register of non-compliant entities, by reporting authority
+
+| Reporting authority | Rows |
+| --- | ---: |
+| Commissione Nazionale per le Societa e la Borsa (CONSOB) | 184 |
+| Bank of Lithuania (LSC) | 27 |
+| Financial Services and Markets Authority (FSMA) | 6 |
+| Czech National Bank | 1 |
+| Estonian Financial Supervision Authority (EFSA) | 1 |
+| National Bank of Slovakia (NBS) | 1 |
+| Netherlands Authority for the Financial Markets (AFM) | 1 |
+
+Art. 110(1) MiCAR calls this register "non-exhaustive"; each row names the authority that declared the entity. An entity's absence from the register says nothing about whether the entity is authorised or otherwise allowed to provide crypto-asset services.
+
 ### Changes in this snapshot (2026-12-21)
 
 | Change | Register | Entity | MS | Link |

@@ -160,6 +160,32 @@ def test_column_drift_is_reported_without_failing(tmp_path: Path, capsys) -> Non
     assert "'ae_reason_v2'" in out and "dropped ['ae_reason']" in out
 
 
+def test_unplaced_service_labels_are_reported_by_count_only(tmp_path: Path, capsys) -> None:
+    seed_readme(tmp_path)
+    (tmp_path / "data").mkdir()
+    truncated = tmp_path / "truncated"
+    shutil.copytree(FIXTURES, truncated)
+    casps = truncated / "casps.csv"
+    casps.write_text(
+        casps.read_text(encoding="utf-8").replace(
+            "d. exchange of crypto-assets for other", "d. synthetic truncated label"
+        ),
+        encoding="utf-8",
+    )
+
+    assert cmd_refresh(args_for(tmp_path, "2026-07-07", FIXTURES)) == 0
+    assert "Unplaced service labels" not in capsys.readouterr().out
+    assert cmd_refresh(args_for(tmp_path, "2026-07-14", truncated)) == 0
+    lines = [
+        line for line in capsys.readouterr().out.splitlines() if "Unplaced service labels" in line
+    ]
+    assert lines == [
+        "::warning title=Unplaced service labels::casps: 1 label(s) in ac_serviceCode match no "
+        "service"
+    ]
+    assert "synthetic" not in lines[0]
+
+
 def test_a_row_must_be_absent_twice_before_it_is_removed(tmp_path: Path) -> None:
     seed_readme(tmp_path)
     (tmp_path / "data").mkdir()
