@@ -70,7 +70,7 @@ Classified by link shape only; a format is a deep-lint candidate, not a verified
 
 ### Member States named as service countries (CASPs)
 
-ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide the crypto-asset service the row refers to, the table counts what the column lists, and it makes no statement about where a CASP may lawfully operate.
+ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide the crypto-asset service the row refers to, the table counts what the column lists, and it makes no statement about where a CASP may lawfully operate. The column can include the CASP's own home Member State, so a count does not show how many CASPs intend to provide services across borders.
 
 | Country code | Rows |
 | --- | ---: |
