@@ -49,7 +49,10 @@ def test_each_refresh_writes_a_digest(site: Path) -> None:
 
     digest = (site / "digests" / "2026-10-26.md").read_text(encoding="utf-8")
     assert "compared with the snapshot of 2026-10-19" in digest
-    assert "makes no assessment of any issuer" in digest
+    assert (
+        "makes no assessment of any named entity, issuer, offeror or crypto-asset service "
+        "provider." in digest
+    )
     assert (
         "| Authorised crypto-asset service providers (CASPs), `casps` | 4 | 3 "
         "| 0 | 1 | 0 | 0 | 0 |" in digest
@@ -86,6 +89,40 @@ def test_version_1_absences_are_explained_with_their_own_meaning(site: Path) -> 
     assert "written up to the 2026-10-12 snapshot (record version 1)" in digest
     assert "record version 1): `removed` means not in this export, for the first time" in digest
     assert "`removed`: not in two consecutive exports" not in digest
+
+
+NCASP_HEADING = "## Rows in the register of non-compliant entities, by reporting authority"
+
+
+def test_the_digest_counts_the_non_compliant_register_by_authority(site: Path) -> None:
+    snapshot = load_snapshot(site / "data", "2026-10-26")
+    ncasp = snapshot.register("ncasp")
+    assert ncasp is not None
+    row = ncasp.entries[0]
+    names = ["Authority B", "A|<b>", "Authority A", "Authority B"]
+    ncasp.entries = [row.model_copy(update={"authority": name}) for name in names]
+    digest = render_digest(snapshot, "2026-10-19", [])
+    assert digest.endswith(
+        f"\n{NCASP_HEADING}\n\n"
+        "| Reporting authority | Rows |\n"
+        "| --- | ---: |\n"
+        "| Authority B | 2 |\n"
+        "| Authority A | 1 |\n"
+        "| A\\|\\<b\\> | 1 |\n\n"
+        'Art. 110(1) MiCAR calls this register "non-exhaustive"; each row names the authority '
+        "that declared the entity. An entity's absence from the register says nothing about "
+        "whether the entity is authorised or otherwise allowed to provide crypto-asset services.\n"
+    )
+    # The changes come first, so the table cannot be read as part of them.
+    assert digest.index("No register changes") < digest.index(NCASP_HEADING)
+    assert "Unregistered Entity" not in digest
+
+    ncasp.fetched = False
+    assert NCASP_HEADING not in render_digest(snapshot, "2026-10-19", [])
+    ncasp.fetched = True
+    ncasp.entries = []
+    empty = render_digest(snapshot, "2026-10-19", [])
+    assert NCASP_HEADING not in empty and empty.endswith("`data/exports/changes.csv`.\n")
 
 
 def test_register_text_cannot_break_the_markdown() -> None:

@@ -167,6 +167,50 @@ def test_the_field_description_documents_the_placeholders_and_the_new_casp_field
     assert "ac_legal_basis" not in earlier["CASPS"]
 
 
+def test_the_dashboard_notes_say_what_their_sources_say():
+    from observatory.digest import NCASP_COVERAGE_NOTE
+    from observatory.render import SERVICE_COUNTRIES_NOTE
+
+    micar = _text("eu/32023R1114.xhtml")
+    assert (
+        "1. ESMA shall establish a non-exhaustive register of entities that provide crypto-asset "
+        "services in violation of Article 59 or 61." in micar
+    )
+    assert "the name of the competent authority that submitted the information." in micar
+    assert "authorised as crypto-asset service provider in accordance with Article 63; or" in micar
+    assert "allowed to provide crypto-asset services pursuant to Article 60." in micar
+    assert 'Art. 110(1) MiCAR calls this register "non-exhaustive"' in NCASP_COVERAGE_NOTE
+    assert "authorised or otherwise allowed to provide" in NCASP_COVERAGE_NOTE
+
+    raw = SOURCES / LATEST_ESMA / "Description_of_the_fields_in_the_interim_MiCA_register.csv"
+    rows = list(csv.reader(io.StringIO(raw.read_bytes().decode("utf-8-sig"))))
+    described = {(row[0], row[1]): row[3] for row in rows if len(row) > 3}
+    assert described["CASPS", "ac_serviceCode_cou"] == (
+        "Member States where CASP intends to provide crypto-asset service the record refers to"
+    )
+    assert described["NCASP", "ae_competentAuthority"] == (
+        "Full name of the Competent Authority that declared the non compliant entity"
+    )
+    assert "each row names the authority that declared the entity" in NCASP_COVERAGE_NOTE
+    # The note must not say that authorities reported every entry: Article 110(4) has other sources.
+    assert "any case of infringement of this Regulation identified on its own initiative" in micar
+    assert "submitted by the relevant supervisory authorities of third countries." in micar
+    assert described["NCASP", "ae_infrigment"].startswith(
+        "Case of infringement identified by ESMA in accordance with Article 17"
+    )
+    assert "Member States where the CASP intends to provide the crypto-asset service" in (
+        SERVICE_COUNTRIES_NOTE
+    )
+
+
+def test_the_disclaimer_names_every_kind_of_register_entry():
+    # The same words as in the digests (tests/test_digest.py): the register of
+    # non-compliant entities is published too, and its rows are not issuers.
+    wording = "no assessment of any named entity, issuer, offeror or crypto-asset service provider"
+    for path in (ROOT / "CONTRIBUTING.md", ROOT / "docs" / "using-the-data.md"):
+        assert wording in path.read_text(encoding="utf-8"), path.name
+
+
 def test_the_mica_page_links_every_configured_export():
     from observatory.config import SOURCES as CONFIGURED
 

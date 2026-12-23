@@ -18,7 +18,7 @@ All paths are relative to `https://raw.githubusercontent.com/sebastianfoerste/mi
 | `data/raw/YYYY-MM-DD/` | From the 2026-10-19 snapshot: ESMA's exports exactly as downloaded, gzipped, with a manifest of their SHA-256 and HTTP `Last-Modified` header. |
 | `docs/feed.json` | Current totals per register and the last 200 change records. |
 | `docs/changes.atom` | An Atom feed with one entry per weekly snapshot. |
-| `digests/YYYY-MM-DD.md` | A readable note of the changes since the previous recorded snapshot, usually the week before. |
+| `digests/YYYY-MM-DD.md` | A readable note of the changes since the previous recorded snapshot, usually the week before; from 2026-12-21 on also the number of rows per reporting authority in the register of non-compliant entities. |
 
 The CSV files are UTF-8 with a header line. Lists are joined with `|` (as in ESMA's own exports) and dates are ISO (`YYYY-MM-DD`); an empty cell means the register gives no value. The exports carry the typed fields only; ESMA's verbatim columns are in the snapshot JSON. Snapshots up to 2026-10-12 kept only the core columns, so dates, services and countries are filled from the first refresh after that.
 
@@ -103,6 +103,10 @@ uv run python -m observatory asof --name "<part of the name>" --register casps -
 
 The answer is the last snapshot recorded on or before the date, the registers that did not list the firm, and its change records up to then. It is the weekly export as the observatory fetched it, not ESMA's register on that exact day.
 
+The as-of answer names, per register, the SHA-256 of the export as downloaded, the `Last-Modified` header, the download time and a command to check the archived copy against the hash; snapshots up to 2026-10-12 recorded none of this. Run the command from the root of the clone and compare its output with the SHA-256.
+
+With `--json` the same values are in `provenance`, one object per register searched, including the registers that did not list the firm: `source_sha256`, `source_last_modified`, `fetched_from` and `archived_at` as in the snapshot, `retrieved_at` from the raw manifest (both in the [data dictionary](data-dictionary.md)), the path `raw_file` and the command `verify`. A value that was not recorded, or does not apply, is `null`; `archived_at` is set only when the export came from the Wayback Machine.
+
 ## Following the changes
 
 - Subscribe to `https://raw.githubusercontent.com/sebastianfoerste/micar-register-observatory/main/docs/changes.atom` in a feed reader: one entry per weekly snapshot, linking to its digest.
@@ -116,6 +120,6 @@ The answer is the last snapshot recorded on or before the date, the registers th
 - A `missing` row is not in one export; a `removed` row is not in two consecutive exports. Neither says why a row left: it can be a withdrawal, an upstream correction or a changed white paper link. ESMA's own withdrawal date is in `withdrawal_date`.
 - The typed fields are mechanical readings of ESMA's columns (see the [data dictionary](data-dictionary.md)); the verbatim values are in the snapshot JSON.
 - Values are verbatim. If you open a CSV in a spreadsheet, import every column as text so that codes, LEIs and dates keep their form.
-- The observatory makes no assessment of any named issuer, offeror or crypto-asset service provider.
+- The observatory makes no assessment of any named entity, issuer, offeror or crypto-asset service provider.
 
 To cite the dataset, see [CITATION.cff](../CITATION.cff).
