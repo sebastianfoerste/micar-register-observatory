@@ -56,6 +56,8 @@ _SERVICE_PATTERNS: dict[str, re.Pattern[str]] = {
     "j": re.compile(r"transfer services?"),
 }
 
+# What ESMA's export puts between the services of one cell.
+_SERVICE_SEPARATORS = re.compile(r"[|,/;\r\n]")
 
 _COMMENTS_COLUMN = {"casps": "ac_comments", "ncasp": "ae_comments"}
 
@@ -94,6 +96,20 @@ def parse_countries(value: str) -> list[str]:
 def parse_services(value: str) -> list[str]:
     text = " ".join(value.replace("\t", " ").split()).lower()
     return [code for code, pattern in _SERVICE_PATTERNS.items() if pattern.search(text)]
+
+
+def unplaced_service_labels(value: str) -> int:
+    """How many labels of a services cell match no service.
+
+    parse_services leaves such a label out without a sign of it; the refresh
+    reports the count. It is approximate: a label is what stands between two
+    separators, so an unmatched label that shares its segment with a matched one
+    is missed, and a label that itself holds a separator ("and/or") can count.
+    """
+    if not clean(value):
+        return 0
+    labels = [label for label in _SERVICE_SEPARATORS.split(value) if clean(label)]
+    return sum(1 for label in labels if not parse_services(label))
 
 
 def notes_modification(comment: str) -> bool:

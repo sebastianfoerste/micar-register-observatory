@@ -7,6 +7,7 @@ import hashlib
 import json
 from collections.abc import Mapping
 from pathlib import Path
+from typing import Any
 
 from observatory.fetch import Download
 from observatory.models import ChangeRecord, Snapshot
@@ -111,6 +112,15 @@ def load_raw(data_dir: Path, snapshot_date: str, slug: str) -> bytes:
     if hashlib.sha256(body).hexdigest() != record["sha256"]:
         raise ValueError(f"{folder / record['file']} does not match its manifest SHA-256")
     return body
+
+
+def raw_records(data_dir: Path, snapshot_date: str) -> dict[str, dict[str, Any]]:
+    """The raw manifest's records by slug; {} when no exports were kept for the date."""
+    path = data_dir / "raw" / snapshot_date / RAW_MANIFEST
+    if not path.exists():
+        return {}
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    return {record["slug"]: record for record in manifest["files"]}
 
 
 def append_changelog(data_dir: Path, changes: list[ChangeRecord]) -> None:

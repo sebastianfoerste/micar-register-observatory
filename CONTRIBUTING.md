@@ -4,7 +4,7 @@ Thanks for helping keep the register's memory accurate. The most useful contribu
 
 ## The review-gate rule
 
-This repository records facts about a public register. It makes **no assessment of any named issuer, offeror or crypto-asset service provider**, and contributions must keep it that way:
+This repository records facts about a public register. It makes **no assessment of any named entity, issuer, offeror or crypto-asset service provider**, and contributions must keep it that way:
 
 - Do not add statements that a named entity is non-compliant, deficient, unlawful or otherwise assessed: not in code, data, tests, fixtures, issues, pull request descriptions or commit messages.
 - Findings about named entities (for example, white paper lint results) are only published after a human legal review of each finding. That review-gated work lives in the [micar-whitepaper-linter](https://github.com/sebastianfoerste/micar-whitepaper-linter) repository, not here.

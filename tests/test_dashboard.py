@@ -142,3 +142,191 @@ def test_member_states_are_escaped_in_the_member_state_table():
         registers=[register("other-wp", [entry])],
     )
     assert "| D\\|E | 1 |" in render_dashboard(snapshot, [])
+
+
+def _section(markdown: str, heading: str) -> list[str]:
+    """The non-empty lines under one `###` heading, up to the next one; [] without it."""
+    lines = markdown.splitlines()
+    if f"### {heading}" not in lines:
+        return []
+    start = lines.index(f"### {heading}") + 1
+    end = next((i for i in range(start, len(lines)) if lines[i].startswith("### ")), len(lines))
+    return [line for line in lines[start:end] if line]
+
+
+def _casp(number: int, member_state: str, countries: list[str]) -> RegisterEntry:
+    """A synthetic CASP row; rows with the same number belong to the same firm."""
+    return fixture_register("casps").entries[0].model_copy(
+        update={
+            "entity_name": f"Synthetic CASP {number}",
+            "lei": f"529900SYNTHETIC{number:05d}",
+            "member_state": member_state,
+            "service_countries": countries,
+        }
+    )
+
+
+def _casp_dashboard(entries: list[RegisterEntry], date: str = "2026-12-21") -> str:
+    snapshot = Snapshot(snapshot_date=date, registers=[register("casps", entries)])
+    return render_dashboard(snapshot, [])
+
+
+HOME_STATES = "Home Member States (CASPs)"
+SERVICE_COUNTRIES = "Member States named as service countries (CASPs)"
+SERVICE_COUNTRIES_NOTE = (
+    "ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide "
+    "the crypto-asset service the row refers to, the table counts what the column lists, and it "
+    "makes no statement about where a CASP may lawfully operate."
+)
+
+
+def test_casps_by_home_member_state_count_rows_and_entities():
+    section = _section(
+        _casp_dashboard(
+            [
+                _casp(1, "DE", ["DE"]),
+                # The same firm's second row: one LEI, whatever the spelling of the name.
+                _casp(1, "DE", ["FR"]).model_copy(update={"entity_name": "SYNTHETIC CASP 1"}),
+                _casp(2, "FR", ["FR"]),
+                _casp(3, "DE", ["DE"]),
+                _casp(4, "", ["IE"]),
+            ]
+        ),
+        HOME_STATES,
+    )
+    assert section == [
+        "| Member State | Rows | Entities |",
+        "| --- | ---: | ---: |",
+        "| DE | 3 | 2 |",
+        "| ? | 1 | 1 |",
+        "| FR | 1 | 1 |",
+    ]
+
+
+def test_home_member_states_stop_at_ten_with_a_fixed_tie_break():
+    # Twelve states: one leads, eleven tie. The export's row order must not decide
+    # which of them make the cut.
+    states = ["SE", "PL", "NL", "MT", "LU", "IT", "IE", "FR", "FI", "ES", "DE"]
+    entries = [_casp(number, state, []) for number, state in enumerate(states)]
+    entries += [_casp(50, "SK", []), _casp(51, "SK", [])]
+    section = _section(_casp_dashboard(entries), HOME_STATES)
+    assert [row.split(" | ")[0].removeprefix("| ") for row in section[2:-1]] == [
+        "SK", "DE", "ES", "FI", "FR", "IE", "IT", "LU", "MT", "NL",
+    ]
+    assert section[-1] == "| ...and 2 more | | |"
+    assert _section(_casp_dashboard(entries[::-1]), HOME_STATES) == section
+
+
+def test_service_countries_are_counted_as_exported():
+    # Greece appears in the export under two codes; both are counted, neither is merged.
+    entries = [
+        _casp(1, "DE", ["DE", "EL", "GR"]),
+        _casp(2, "DE", ["DE", "GR"]),
+        _casp(3, "FR", ["NO"]),
+        _casp(4, "FR", []),
+    ]
+    assert _section(_casp_dashboard(entries), SERVICE_COUNTRIES) == [
+        SERVICE_COUNTRIES_NOTE,
+        "| Country code | Rows |",
+        "| --- | ---: |",
+        "| DE | 2 |",
+        "| GR | 2 |",
+        "| EL | 1 |",
+        "| NO | 1 |",
+    ]
+
+
+def test_the_service_country_remainder_claims_no_member_state_count():
+    codes = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "GR", "LI"]
+    section = _section(_casp_dashboard([_casp(1, "AT", codes)]), SERVICE_COUNTRIES)
+    assert section[-1] == "| ...and 2 more codes | |"
+    assert len(section) == 3 + 10 + 1
+
+
+def test_the_casp_tables_escape_register_values():
+    dashboard = _casp_dashboard([_casp(1, "D|E", ["<b>"])])
+    assert "| D\\|E | 1 | 1 |" in dashboard
+    assert "| \\<b\\> | 1 |" in dashboard
+    assert "<b>" not in dashboard
+
+
+def test_a_snapshot_without_service_countries_has_the_home_state_table_only():
+    v1 = [
+        entry.model_copy(update={"fields": {}, "service_countries": []})
+        for entry in fixture_register("casps").entries
+    ]
+    dashboard = _casp_dashboard(v1, date="2026-10-12")
+    assert _section(dashboard, HOME_STATES)[2:] == [
+        "| FR | 2 | 1 |", "| DE | 1 | 1 |", "| IE | 1 | 1 |",
+    ]
+    assert SERVICE_COUNTRIES not in dashboard and "ac_serviceCode_cou" not in dashboard
+
+
+def test_repeated_header_lines_are_not_counted_in_the_casp_tables():
+    echo = _casp(2, "ae_homeMemberState", ["XX"]).model_copy(
+        update={
+            "authority": "ae_competentAuthority", "entity_name": "ae_lei_name", "lei": "ae_lei",
+        }
+    )
+    dashboard = _casp_dashboard([_casp(1, "DE", ["DE"]), echo])
+    assert _section(dashboard, HOME_STATES)[2:] == ["| DE | 1 | 1 |"]
+    assert _section(dashboard, SERVICE_COUNTRIES)[3:] == ["| DE | 1 |"]
+
+
+def test_no_casp_table_without_casp_rows():
+    unfetched = register("casps", [_casp(1, "DE", ["DE"])])
+    unfetched.fetched = False
+    for casps in (unfetched, register("casps", [])):
+        dashboard = render_dashboard(Snapshot(snapshot_date="2026-12-21", registers=[casps]), [])
+        assert HOME_STATES not in dashboard and SERVICE_COUNTRIES not in dashboard
+
+
+NCASP_HEADING = "Rows in the register of non-compliant entities, by reporting authority"
+NCASP_NOTE = (
+    'Art. 110(1) MiCAR calls this register "non-exhaustive"; each row names the authority that '
+    "declared the entity. An entity's absence from the register says nothing about whether the "
+    "entity is authorised or otherwise allowed to provide crypto-asset services."
+)
+
+
+def _ncasp(*authorities: str) -> RegisterSnapshot:
+    row = fixture_register("ncasp").entries[0]
+    return register("ncasp", [row.model_copy(update={"authority": a}) for a in authorities])
+
+
+def test_the_non_compliant_register_is_counted_by_reporting_authority():
+    ncasp = _ncasp("Authority B", "Authority C", "Authority A", "Authority C", "A|<b>", "")
+    snapshot = Snapshot(snapshot_date="2026-12-21", registers=[ncasp])
+    dashboard = render_dashboard(snapshot, [])
+    assert _section(dashboard, NCASP_HEADING) == [
+        "| Reporting authority | Rows |",
+        "| --- | ---: |",
+        "| Authority C | 2 |",
+        "| ? | 1 |",
+        "| Authority A | 1 |",
+        "| Authority B | 1 |",
+        "| A\\|\\<b\\> | 1 |",
+        NCASP_NOTE,
+    ]
+    # Counts only: no entity of the register is named in the dashboard.
+    assert "Unregistered Entity" not in dashboard
+
+
+def test_header_lines_of_older_snapshots_are_not_an_authority():
+    ncasp = _ncasp("Authority A", "ae_competentAuthority")
+    ncasp.entries[1] = ncasp.entries[1].model_copy(
+        update={"entity_name": "ae_lei_name", "lei": "ae_lei"}
+    )
+    snapshot = Snapshot(snapshot_date="2026-10-12", registers=[ncasp])
+    assert _section(render_dashboard(snapshot, []), NCASP_HEADING)[2:] == [
+        "| Authority A | 1 |", NCASP_NOTE,
+    ]
+
+
+def test_no_authority_table_without_rows():
+    unfetched = _ncasp("Authority A")
+    unfetched.fetched = False
+    other = fixture_register("other-wp")
+    for registers in ([unfetched], [_ncasp()], [other]):
+        dashboard = render_dashboard(Snapshot(snapshot_date="2026-12-21", registers=registers), [])
+        assert NCASP_HEADING not in dashboard and "non-exhaustive" not in dashboard

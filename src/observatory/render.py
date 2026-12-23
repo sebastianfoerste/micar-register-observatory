@@ -5,21 +5,29 @@ from __future__ import annotations
 import email.utils
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from pydantic import BaseModel
 
 from observatory.coverage import DEEP_LINT_CLASSES
 from observatory.diff import Shrink
-from observatory.digest import text
-from observatory.models import ChangeRecord, RegisterSnapshot, Snapshot
+from observatory.digest import authority_section, by_count, text
+from observatory.models import ChangeRecord, RegisterEntry, RegisterSnapshot, Snapshot
 from observatory.notice import feed_notice
 
 DASHBOARD_START = "<!-- dashboard:start -->"
 DASHBOARD_END = "<!-- dashboard:end -->"
 
 MAX_CHANGE_ROWS = 25
+MAX_COUNTRY_ROWS = 10
+
+# ESMA's description of the column (docs/regulatory-claim-ledger.md has the source check).
+SERVICE_COUNTRIES_NOTE = (
+    "ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide "
+    "the crypto-asset service the row refers to, the table counts what the column lists, and it "
+    "makes no statement about where a CASP may lawfully operate."
+)
 
 ABSENCE_KINDS = {"missing", "removed", "restored"}
 
@@ -111,6 +119,51 @@ def _casp_line(casps: RegisterSnapshot) -> str:
     return line + "."
 
 
+def _casp_home_states(rows: list[RegisterEntry]) -> list[str]:
+    """CASP rows and entities (RegisterEntry.entity_key) per home Member State."""
+    if not rows:
+        return []
+    states = by_count(Counter(row.member_state or "?" for row in rows))
+    entities: dict[str, set[str]] = defaultdict(set)
+    for row in rows:
+        entities[row.member_state or "?"].add(row.entity_key())
+    lines = [
+        "### Home Member States (CASPs)",
+        "",
+        "| Member State | Rows | Entities |",
+        "| --- | ---: | ---: |",
+    ]
+    for state, count in states[:MAX_COUNTRY_ROWS]:
+        lines.append(f"| {text(state)} | {count} | {len(entities[state])} |")
+    if len(states) > MAX_COUNTRY_ROWS:
+        lines.append(f"| ...and {len(states) - MAX_COUNTRY_ROWS} more | | |")
+    return [*lines, ""]
+
+
+def _casp_service_countries(rows: list[RegisterEntry]) -> list[str]:
+    """CASP rows per country code in `ac_serviceCode_cou`; none for snapshots up to
+    2026-10-12, which did not keep the column.
+
+    Codes are counted as exported. The remainder line speaks of codes: the column
+    holds two for Greece (EL and GR) and also names IS, LI and NO.
+    """
+    codes = by_count(Counter(code for row in rows for code in row.service_countries))
+    if not codes:
+        return []
+    lines = [
+        "### Member States named as service countries (CASPs)",
+        "",
+        SERVICE_COUNTRIES_NOTE,
+        "",
+        "| Country code | Rows |",
+        "| --- | ---: |",
+    ]
+    lines.extend(f"| {text(code)} | {count} |" for code, count in codes[:MAX_COUNTRY_ROWS])
+    if len(codes) > MAX_COUNTRY_ROWS:
+        lines.append(f"| ...and {len(codes) - MAX_COUNTRY_ROWS} more codes | |")
+    return [*lines, ""]
+
+
 def render_dashboard(
     snapshot: Snapshot, changes: list[ChangeRecord], quarantine: Quarantine | None = None
 ) -> str:
@@ -184,6 +237,11 @@ def render_dashboard(
         if remainder > 0:
             lines.append(f"| ...and {remainder} more | |")
         lines.append("")
+
+    if casps is not None and casps.fetched:
+        lines.extend(_casp_home_states(casps.rows()))
+        lines.extend(_casp_service_countries(casps.rows()))
+    lines.extend(authority_section(snapshot, "###"))
 
     lines.append(f"### Changes in this snapshot ({snapshot.snapshot_date})")
     lines.append("")
