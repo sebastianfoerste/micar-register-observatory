@@ -1,6 +1,6 @@
 # MiCAR Register Observatory
 
-A living dashboard of the **ESMA interim MiCAR register**. Every Monday a scheduled job pulls the public register exports (crypto-asset white papers under Titles II–IV, authorised CASPs, non-compliant entities), diffs them against the last snapshot, and rewrites the dashboard below: new filings, changed entries, entries no longer listed (in records after the 2026-10-12 snapshot, counted as removed only after two consecutive absences), and which file formats the white-paper links point to, judged by the URL alone.
+A living dashboard of the **ESMA interim MiCAR register**. Every Monday a scheduled job pulls the public register exports (crypto-asset white papers under Titles II–IV, authorised CASPs, non-compliant entities), diffs them against the last snapshot, and rewrites the dashboard in [DASHBOARD.md](DASHBOARD.md) and its summary below: new filings, changed entries, entries no longer listed (in records after the 2026-10-12 snapshot, counted as removed only after two consecutive absences), and which file formats the white-paper links point to, judged by the URL alone.
 
 The register is public by law. Art. 109(1) of Regulation (EU) 2023/1114 (MiCAR) requires ESMA to establish a register of crypto-asset white papers, of issuers of asset-referenced tokens and e-money tokens, and of crypto-asset service providers; the register must be publicly available on ESMA's website and updated on a regular basis. Art. 110 MiCAR adds a register of entities that provide crypto-asset services in violation of Art. 59 or 61 (the non-compliant entities), publicly available on ESMA's website in a machine-readable format. Within Art. 109, machine-readability enters through the regulatory technical standards under Art. 109(8): Commission Delegated Regulation (EU) 2025/421, which applies from 23 December 2025, specifies the data for classifying white papers in the register and the arrangements that make this data machine-readable. The duty to make each white paper itself available in a machine-readable format sits in the white-paper provisions, Art. 6(10), 19(9) and 51(9) MiCAR, with the forms, formats and templates set by Commission Implementing Regulation (EU) 2024/2984, which also applies from 23 December 2025. From 10 January 2030, Art. 110a(4) MiCAR, inserted by Regulation (EU) 2023/2869, makes the information in both registers accessible on the European single access point (ESAP), in a machine-readable format and with ESMA as the collection body. The [regulatory claim ledger](docs/regulatory-claim-ledger.md) records each pinpoint, checked against the [source snapshots](sources/README.md).
 
@@ -9,104 +9,11 @@ This repository makes the register's weekly movement visible: what appeared, wha
 ## Dashboard
 
 <!-- dashboard:start -->
-**Register snapshot: 2026-12-21** (refreshed weekly from the public ESMA interim MiCAR register)
+**Register snapshot: 2026-12-21** (weekly, from the public ESMA interim MiCAR register). Rows/entities: Title II white papers 1104/688, e-money token issuers 51/26, asset-referenced token issuers 0/0, CASPs 430/426, non-compliant entities 221/218.
 
-### Register totals
+Changes: 1 removed.
 
-| Register | Rows | Entities | Source status |
-| --- | ---: | ---: | --- |
-| [White papers — other crypto-assets (Title II)](https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv) | 1104 | 688 | ok (file modified 2026-12-10) |
-| [Issuers of e-money tokens (Title IV)](https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv) | 51 | 26 | ok (file modified 2026-12-10) |
-| [Issuers of asset-referenced tokens (Title III)](https://www.esma.europa.eu/sites/default/files/2024-12/ARTZZ.csv) | 0 | 0 | ok (file modified 2025-02-14) |
-| [Authorised crypto-asset service providers (CASPs)](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv) | 430 | 426 | ok (file modified 2026-12-10) |
-| [Non-compliant entities flagged by NCAs](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv) | 221 | 218 | ok (file modified 2026-12-10) |
-
-Rows are lines of the register export; entities are distinct LEIs, or names where a row has none. One entity can have several rows: several white papers, or a second CASP authorisation.
-
-CASP register: 426 firms in 430 rows, 2 of them with a withdrawal date (`ac_authorisationEndDate`).
-
-### White paper format coverage
-
-Classified by link shape only; a format is a deep-lint candidate, not a verified fact, until the document is fetched.
-
-| Linked format | Count | Deep-lint candidate |
-| --- | ---: | --- |
-| No recognised file extension (bare domain, landing page or other page) | 694 | no |
-| PDF | 268 | no |
-| XHTML / HTML | 189 | yes |
-| No link in register | 4 | no |
-
-### Home Member States (white papers)
-
-| Member State | White papers |
-| --- | ---: |
-| IE | 423 |
-| DE | 180 |
-| MT | 180 |
-| NL | 101 |
-| LI | 74 |
-| LU | 60 |
-| FR | 40 |
-| LV | 16 |
-| AT | 10 |
-| FI | 10 |
-| ...and 15 more | |
-
-### Home Member States (CASPs)
-
-| Member State | Rows | Entities |
-| --- | ---: | ---: |
-| DE | 142 | 138 |
-| FR | 37 | 37 |
-| NL | 31 | 31 |
-| CY | 27 | 27 |
-| MT | 24 | 24 |
-| ES | 19 | 19 |
-| AT | 13 | 13 |
-| LU | 13 | 13 |
-| LV | 13 | 13 |
-| CZ | 12 | 12 |
-| ...and 18 more | | |
-
-### Member States named as service countries (CASPs)
-
-ESMA describes `ac_serviceCode_cou` as the Member States where the CASP intends to provide the crypto-asset service the row refers to, the table counts what the column lists, and it makes no statement about where a CASP may lawfully operate. The column can include the CASP's own home Member State, so a count does not show how many CASPs intend to provide services across borders.
-
-| Country code | Rows |
-| --- | ---: |
-| DE | 348 |
-| ES | 228 |
-| IT | 223 |
-| NL | 222 |
-| BE | 212 |
-| PT | 206 |
-| IE | 205 |
-| LU | 205 |
-| AT | 204 |
-| CY | 201 |
-| ...and 21 more codes | |
-
-### Rows in the register of non-compliant entities, by reporting authority
-
-| Reporting authority | Rows |
-| --- | ---: |
-| Commissione Nazionale per le Societa e la Borsa (CONSOB) | 184 |
-| Bank of Lithuania (LSC) | 27 |
-| Financial Services and Markets Authority (FSMA) | 6 |
-| Czech National Bank | 1 |
-| Estonian Financial Supervision Authority (EFSA) | 1 |
-| National Bank of Slovakia (NBS) | 1 |
-| Netherlands Authority for the Financial Markets (AFM) | 1 |
-
-Art. 110(1) MiCAR calls this register "non-exhaustive"; each row names the authority that declared the entity. An entity's absence from the register says nothing about whether the entity is authorised or otherwise allowed to provide crypto-asset services.
-
-### Changes in this snapshot (2026-12-21)
-
-| Change | Register | Entity | MS | Link |
-| --- | --- | --- | --- | --- |
-| removed | casps | Zap (Strike) Europe Limited | MT |  |
-
-`missing`: not in this export for the first time. `removed`: not in two consecutive exports. `restored`: listed again after an absence.
+Full tables: [DASHBOARD.md](DASHBOARD.md); every change in prose: [digests/](digests/).
 <!-- dashboard:end -->
 
 ## Quarterly report: The State of the MiCAR Register
@@ -128,9 +35,14 @@ git clone https://github.com/sebastianfoerste/micar-register-observatory
 cd micar-register-observatory
 make install && make test
 make refresh
+uv run python -m observatory asof --lei <LEI> --date 2026-09-01
 ```
 
-`make refresh` fetches the five register CSVs from esma.europa.eu, writes a dated snapshot under `data/snapshots/`, appends changes to `data/changelog.jsonl`, and regenerates this README and `docs/feed.json`. `make report` fills a new quarter's edition (the newest file in `editions/`) from `data/latest.json`, and rebuilds an edition that already records a snapshot from that snapshot. `make freshness` fails closed when `data/latest.json` is missing a register partition, records a failed fetch, or is older than 14 days; the snapshot contract is `contracts/micar-register.snapshot.v1.schema.json`. The test suite runs offline against committed fixtures.
+`make refresh` fetches the five register CSVs from esma.europa.eu, writes a dated snapshot under `data/snapshots/`, appends changes to `data/changelog.jsonl`, and regenerates `DASHBOARD.md`, the summary block in this README and `docs/feed.json`. `make report` fills a new quarter's edition (the newest file in `editions/`) from `data/latest.json`, and rebuilds an edition that already records a snapshot from that snapshot. `make freshness` fails closed when `data/latest.json` is missing a register partition, records a failed fetch, or is older than 14 days; the snapshot contract is `contracts/micar-register.snapshot.v1.schema.json`. The test suite runs offline against committed fixtures.
+
+## Use the data
+
+Everything is a plain file on `main`: `data/exports/*.csv`, `data/latest.json`, `data/changelog.jsonl`, `docs/feed.json`, `docs/changes.atom` and `digests/`. See [docs/using-the-data.md](docs/using-the-data.md), the [data dictionary](docs/data-dictionary.md), the [methodology](docs/methodology.md) and [CITATION.cff](CITATION.cff). `asof` prints what the last snapshot recorded on or before a date lists for one firm.
 
 ## What this tracks
 

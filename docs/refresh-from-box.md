@@ -43,7 +43,7 @@ In a clone of this repository on `main`, `scripts/refresh_from_box.sh`:
 - when the refresh recorded something, runs the same gates as the workflow
   (`scripts/check_snapshot_freshness.py`, `pytest tests/test_contract.py`) and
   commits the same files the workflow commits (`data`, `README.md`,
-  `docs/feed.json`, `docs/changes.atom`, `digests`) as
+  `DASHBOARD.md`, `docs/feed.json`, `docs/changes.atom`, `digests`) as
   `chore: weekly register refresh`;
 - pushes, with a plain `git push`, whatever the branch has that origin lacks,
   so a commit whose push failed last week goes out this week.
@@ -113,7 +113,7 @@ harmless: the refresh records nothing within five days of the last export.
 ## Checking that it worked
 
 `git log --format='%h %ad %s' --date=short -3 origin/main` shows the refresh
-commits; the dashboard's "Register snapshot" date and the source status column
-in the README say which export each register came from. The workflow keeps
+commits; the "Register snapshot" date and the source status column in
+`DASHBOARD.md` say which export each register came from. The workflow keeps
 running on its schedule and succeeds whenever ESMA answers a runner again, in
 which case this routine simply finds nothing left to do.

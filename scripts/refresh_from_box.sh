@@ -108,7 +108,7 @@ if [[ -n "$(git status --porcelain)" ]]; then
   "${python[@]}" scripts/check_snapshot_freshness.py
   "${python[@]}" -m pytest -q tests/test_contract.py
 
-  git add data README.md docs/feed.json docs/changes.atom digests
+  git add data README.md DASHBOARD.md docs/feed.json docs/changes.atom digests
   if git diff --cached --quiet; then
     say "no register changes"
   else

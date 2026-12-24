@@ -124,8 +124,11 @@ def test_edition_page_names_esma_and_carries_the_notice():
     assert DATA_NOTICE_URL in footer
 
 
-def test_committed_editions_and_page_carry_the_notice():
-    published = sorted((ROOT / "editions").glob("*.md")) + [ROOT / "docs" / "index.html"]
+def test_committed_editions_dashboard_and_page_carry_the_notice():
+    published = sorted((ROOT / "editions").glob("*.md")) + [
+        ROOT / "DASHBOARD.md",
+        ROOT / "docs" / "index.html",
+    ]
     for path in published:
         text = html.unescape(path.read_text(encoding="utf-8"))
         assert ESMA_SOURCE_SENTENCE in text, path.name

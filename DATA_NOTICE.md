@@ -2,7 +2,7 @@
 
 ## Source
 
-The register data in this repository comes from the interim MiCA register of the European Securities and Markets Authority (ESMA), published as five CSV files on [ESMA's MiCA page](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica). The observatory republishes it in transformed form: as normalised weekly snapshots, a changelog, raw copies of the exports and CSV exports under `data/`, as the dashboard in the README, as `docs/feed.json`, `docs/changes.atom` and the digests under `digests/`, and as the figures in `editions/` and on the editions' HTML page (`docs/index.html`).
+The register data in this repository comes from the interim MiCA register of the European Securities and Markets Authority (ESMA), published as five CSV files on [ESMA's MiCA page](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica). The observatory republishes it in transformed form: as normalised weekly snapshots, a changelog, raw copies of the exports and CSV exports under `data/`, as the dashboard in `DASHBOARD.md` and its summary in the README, as `docs/feed.json`, `docs/changes.atom` and the digests under `digests/`, and as the figures in `editions/` and on the editions' HTML page (`docs/index.html`).
 
 Source: ESMA, interim MiCA register.
 
@@ -23,7 +23,7 @@ The observatory normalises, compares and counts the register rows and republishe
 
 **This document has been drafted using material downloaded from ESMA’s website. ESMA does not endorse this publication and in no way is liable for copyright or other intellectual property rights infringements nor for any damages caused to third parties through this publication.**
 
-The disclaimer is stated in the README, in `docs/feed.json` (`notice`), in the generated data section of each edition and in the footer of the editions' HTML page. The files under `data/`, the digests and `docs/changes.atom` do not repeat it; this notice and the README cover them.
+The disclaimer is stated in the README, in `DASHBOARD.md`, in `docs/feed.json` (`notice`), in the generated data section of each edition and in the footer of the editions' HTML page. The files under `data/`, the digests and `docs/changes.atom` do not repeat it; this notice and the README cover them.
 
 The legal notice sets further conditions. This repository is free of charge. It names ESMA as the source, with the disclaimer, in the places listed above, and each snapshot records the ESMA URL of every file it was built from. It marks the register data apart from its own analysis. It does not use ESMA's logo and implies no endorsement by ESMA of any firm, publication, product or service.
 
