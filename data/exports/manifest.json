@@ -1,0 +1,370 @@
+{
+ "manifest_version": 1,
+ "snapshot_date": "2026-12-21",
+ "base_url": "https://raw.githubusercontent.com/sebastianfoerste/micar-register-observatory/main/",
+ "data_notice": "https://github.com/sebastianfoerste/micar-register-observatory/blob/main/DATA_NOTICE.md",
+ "exports": [
+  {
+   "file": "data/exports/casps.csv",
+   "sha256": "3a56c33727b3fb97a59d62b3073d687d984a1db427cd3544c84f0903d5ce4e2a",
+   "bytes": 113028,
+   "rows": 430
+  },
+  {
+   "file": "data/exports/ncasp.csv",
+   "sha256": "17553ef3c4662dca3199e08c4fb0b149720a2aba666ff73289c3006d0edd9e60",
+   "bytes": 49301,
+   "rows": 221
+  },
+  {
+   "file": "data/exports/whitepapers.csv",
+   "sha256": "21d2a8e741fc94719b39ef300a5e518bfa304fa0dba763f5d5627b0f27ed457a",
+   "bytes": 341388,
+   "rows": 1155
+  },
+  {
+   "file": "data/exports/changes.csv",
+   "sha256": "5c95353a46ac122beb4588a7bb1e936ffc50aaa88c3b258f699641575aeac77b",
+   "bytes": 368659,
+   "rows": 2318
+  }
+ ],
+ "snapshots": [
+  {
+   "snapshot_date": "2026-07-07",
+   "file": "data/snapshots/2026-07-07.json",
+   "sha256": "57242301cda798e6f14f4ba68bcd8fa7e2a5405c6f0db745b26685dafa2c2bd9",
+   "bytes": 573228,
+   "rows": 1398,
+   "registers": {
+    "other-wp": 912,
+    "emt-wp": 41,
+    "art-wp": 0,
+    "casps": 283,
+    "ncasp": 162
+   }
+  },
+  {
+   "snapshot_date": "2026-07-13",
+   "file": "data/snapshots/2026-07-13.json",
+   "sha256": "e438a0988356237587db73e9594ca88754bb7270ff8966913d0446883053e500",
+   "bytes": 573228,
+   "rows": 1398,
+   "registers": {
+    "other-wp": 912,
+    "emt-wp": 41,
+    "art-wp": 0,
+    "casps": 283,
+    "ncasp": 162
+   }
+  },
+  {
+   "snapshot_date": "2026-07-20",
+   "file": "data/snapshots/2026-07-20.json",
+   "sha256": "8e8a4509079bce11186b2d098cc56cc7853a64ffa64da813e17f6a89f9de975f",
+   "bytes": 584669,
+   "rows": 1428,
+   "registers": {
+    "other-wp": 926,
+    "emt-wp": 41,
+    "art-wp": 0,
+    "casps": 297,
+    "ncasp": 164
+   }
+  },
+  {
+   "snapshot_date": "2026-07-27",
+   "file": "data/snapshots/2026-07-27.json",
+   "sha256": "4a06eb9bce9842bada29d4bbdc55da8935c8921df084f047fba44fa29455d62e",
+   "bytes": 596322,
+   "rows": 1458,
+   "registers": {
+    "other-wp": 941,
+    "emt-wp": 41,
+    "art-wp": 0,
+    "casps": 312,
+    "ncasp": 164
+   }
+  },
+  {
+   "snapshot_date": "2026-08-03",
+   "file": "data/snapshots/2026-08-03.json",
+   "sha256": "eec2842e46bb9e042b1bfb39692f4c788a2c523cb7768893ae0f180394094dbf",
+   "bytes": 534441,
+   "rows": 1314,
+   "registers": {
+    "other-wp": 783,
+    "emt-wp": 41,
+    "art-wp": 0,
+    "casps": 323,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-08-10",
+   "file": "data/snapshots/2026-08-10.json",
+   "sha256": "f278d5aa5e440f427c06010226f8615926d7c0aa02335f986596a424f9ec1e74",
+   "bytes": 573115,
+   "rows": 1410,
+   "registers": {
+    "other-wp": 872,
+    "emt-wp": 42,
+    "art-wp": 0,
+    "casps": 329,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-08-17",
+   "file": "data/snapshots/2026-08-17.json",
+   "sha256": "b276f187e403739f9a484d6083b117cdff378bb9700f1f23ffafe8ad5992d11d",
+   "bytes": 612281,
+   "rows": 1499,
+   "registers": {
+    "other-wp": 960,
+    "emt-wp": 43,
+    "art-wp": 0,
+    "casps": 329,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-08-24",
+   "file": "data/snapshots/2026-08-24.json",
+   "sha256": "5d58f023aed925ae281ce329b39d690a187363be05408d863419648c3a18faee",
+   "bytes": 620177,
+   "rows": 1518,
+   "registers": {
+    "other-wp": 973,
+    "emt-wp": 43,
+    "art-wp": 0,
+    "casps": 335,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-08-31",
+   "file": "data/snapshots/2026-08-31.json",
+   "sha256": "5e7e49c096e807c0b109ade77a8d67a49335c2c4554e7f44bbcbba9d44312941",
+   "bytes": 620177,
+   "rows": 1518,
+   "registers": {
+    "other-wp": 973,
+    "emt-wp": 43,
+    "art-wp": 0,
+    "casps": 335,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-09-07",
+   "file": "data/snapshots/2026-09-07.json",
+   "sha256": "e4221c770f6596fc56248bddeb33ebf5bb357e505f2eb075e7b214dc0b2803a5",
+   "bytes": 620177,
+   "rows": 1518,
+   "registers": {
+    "other-wp": 973,
+    "emt-wp": 43,
+    "art-wp": 0,
+    "casps": 335,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-09-14",
+   "file": "data/snapshots/2026-09-14.json",
+   "sha256": "29e1be94e701bd4410d9835f4fe84c6e9a59a71d5ef96609008ead285f496b20",
+   "bytes": 632045,
+   "rows": 1546,
+   "registers": {
+    "other-wp": 986,
+    "emt-wp": 47,
+    "art-wp": 0,
+    "casps": 346,
+    "ncasp": 167
+   }
+  },
+  {
+   "snapshot_date": "2026-09-21",
+   "file": "data/snapshots/2026-09-21.json",
+   "sha256": "4683e4bb3ad7df861c4ff38b891f5b2237c43d5f0fe17393dca9f7ff0ff72b37",
+   "bytes": 641739,
+   "rows": 1571,
+   "registers": {
+    "other-wp": 996,
+    "emt-wp": 49,
+    "art-wp": 0,
+    "casps": 352,
+    "ncasp": 174
+   }
+  },
+  {
+   "snapshot_date": "2026-09-28",
+   "file": "data/snapshots/2026-09-28.json",
+   "sha256": "78292695018c986dcda4c11c02341b195bbd10f2665bb056ebbcb260c68f7910",
+   "bytes": 651148,
+   "rows": 1594,
+   "registers": {
+    "other-wp": 1010,
+    "emt-wp": 49,
+    "art-wp": 0,
+    "casps": 362,
+    "ncasp": 173
+   }
+  },
+  {
+   "snapshot_date": "2026-10-05",
+   "file": "data/snapshots/2026-10-05.json",
+   "sha256": "f739bfb685b3ff97a1dba5c754074f15dc997081095b38688449c8987dde9989",
+   "bytes": 659147,
+   "rows": 1613,
+   "registers": {
+    "other-wp": 1026,
+    "emt-wp": 50,
+    "art-wp": 0,
+    "casps": 364,
+    "ncasp": 173
+   }
+  },
+  {
+   "snapshot_date": "2026-10-12",
+   "file": "data/snapshots/2026-10-12.json",
+   "sha256": "3e2a521f27025955918eebbc9727b4c40619210477185dccc9a1e503c24770b7",
+   "bytes": 666334,
+   "rows": 1631,
+   "registers": {
+    "other-wp": 1038,
+    "emt-wp": 50,
+    "art-wp": 0,
+    "casps": 370,
+    "ncasp": 173
+   }
+  },
+  {
+   "snapshot_date": "2026-10-19",
+   "file": "data/snapshots/2026-10-19.json",
+   "sha256": "9c16ac83f28270dccf0eda17823dccd06951f94dbe12dc8135b776075ffaa1ba",
+   "bytes": 2765558,
+   "rows": 1655,
+   "registers": {
+    "other-wp": 1049,
+    "emt-wp": 50,
+    "art-wp": 0,
+    "casps": 378,
+    "ncasp": 178
+   }
+  },
+  {
+   "snapshot_date": "2026-11-02",
+   "file": "data/snapshots/2026-11-02.json",
+   "sha256": "4400b67950904f9d9bb7e6acfd0618152ad55a67432300eb522134e9dd347662",
+   "bytes": 2831264,
+   "rows": 1692,
+   "registers": {
+    "other-wp": 1062,
+    "emt-wp": 50,
+    "art-wp": 0,
+    "casps": 392,
+    "ncasp": 188
+   }
+  },
+  {
+   "snapshot_date": "2026-11-09",
+   "file": "data/snapshots/2026-11-09.json",
+   "sha256": "45ed2eb7b230a0efabfef6b5f9ce9aeb0bbbe913ff7a54dd60b24f0110f43616",
+   "bytes": 2860480,
+   "rows": 1707,
+   "registers": {
+    "other-wp": 1071,
+    "emt-wp": 50,
+    "art-wp": 0,
+    "casps": 397,
+    "ncasp": 189
+   }
+  },
+  {
+   "snapshot_date": "2026-11-16",
+   "file": "data/snapshots/2026-11-16.json",
+   "sha256": "1afa1a7c0347ee0c711d1632ddca667cc7751dfb0a645ada59e73f0849a94879",
+   "bytes": 2940164,
+   "rows": 1751,
+   "registers": {
+    "other-wp": 1077,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 407,
+    "ncasp": 216
+   }
+  },
+  {
+   "snapshot_date": "2026-11-23",
+   "file": "data/snapshots/2026-11-23.json",
+   "sha256": "f4182ee551af52d01ae157323ceffa6a84f116eb3f074f27a227352d19f22c63",
+   "bytes": 2952084,
+   "rows": 1757,
+   "registers": {
+    "other-wp": 1080,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 409,
+    "ncasp": 217
+   }
+  },
+  {
+   "snapshot_date": "2026-11-30",
+   "file": "data/snapshots/2026-11-30.json",
+   "sha256": "08f0981ce6b09e391a27e3fa9546159ba357cc2717e6212ecce84b237faa6026",
+   "bytes": 2980379,
+   "rows": 1774,
+   "registers": {
+    "other-wp": 1090,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 415,
+    "ncasp": 218
+   }
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "file": "data/snapshots/2026-12-07.json",
+   "sha256": "b59c1f7a2dff0f01f6c9376f421243ff034ecc377a044ab27a0035eb2b9beb07",
+   "bytes": 3014449,
+   "rows": 1794,
+   "registers": {
+    "other-wp": 1102,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 423,
+    "ncasp": 218
+   }
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "file": "data/snapshots/2026-12-15.json",
+   "sha256": "20ee8abc37ef785a78488e23583ba16ef2d384bc4beb7e9fc56b59b29b5ca6ce",
+   "bytes": 3034708,
+   "rows": 1806,
+   "registers": {
+    "other-wp": 1104,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 430,
+    "ncasp": 221
+   }
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "file": "data/snapshots/2026-12-21.json",
+   "sha256": "4ca0789a65c4e3b384c66f2988cb19a0128b0c2f24fa58905ac45b3e00faba5a",
+   "bytes": 3034708,
+   "rows": 1806,
+   "registers": {
+    "other-wp": 1104,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 430,
+    "ncasp": 221
+   }
+  }
+ ]
+}

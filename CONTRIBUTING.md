@@ -9,7 +9,7 @@ This repository records facts about a public register. It makes **no assessment 
 - Do not add statements that a named entity is non-compliant, deficient, unlawful or otherwise assessed: not in code, data, tests, fixtures, issues, pull request descriptions or commit messages.
 - Findings about named entities (for example, white paper lint results) are only published after a human legal review of each finding. That review-gated work lives in the [micar-whitepaper-linter](https://github.com/sebastianfoerste/micar-whitepaper-linter) repository, not here.
 - New test fixtures use synthetic names and LEIs.
-- Changes to public claims (the README text, `editions/`, `docs/methodology.md`, `docs/regulatory-claim-ledger.md`) need the maintainer's legal review before merge. Say so in the pull request.
+- Changes to public claims (the README text, `docs/readme-details.md`, `editions/`, `docs/methodology.md`, `docs/regulatory-claim-ledger.md`) need the maintainer's legal review before merge. Say so in the pull request.
 
 ## Reporting a data error
 

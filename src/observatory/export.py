@@ -6,17 +6,32 @@ column is a typed field of the snapshot (see docs/data-dictionary.md); the
 verbatim ESMA columns stay in the snapshot's `fields`. Lists are joined with
 "|", as ESMA's own exports do, and dates are ISO. The files are rewritten from
 the recorded data by every refresh and by `render`.
+
+Next to them, manifest.json lists what can be downloaded: the CSV files of the
+latest snapshot and every dated snapshot, each with its SHA-256, size and number
+of rows (contracts/download-manifest.v1.schema.json). It is computed from the
+recorded data alone, so the same data gives the same bytes.
 """
 
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
+import json
 from collections.abc import Iterable
 from pathlib import Path
+from typing import Any
 
+from observatory.config import RAW_URL
 from observatory.models import ChangeRecord, RegisterEntry, Snapshot
 from observatory.normalize import iso_date
+from observatory.notice import DATA_NOTICE_URL
+from observatory.store import load_snapshot, snapshot_dates
+
+DOWNLOAD_MANIFEST = "manifest.json"
+# The manifest's format; a new number only when a field changes its meaning.
+DOWNLOAD_MANIFEST_VERSION = 1
 
 ENTRY_COLUMNS = (
     "snapshot_date",
@@ -133,26 +148,80 @@ def to_csv(columns: tuple[str, ...], rows: Iterable[dict[str, str]]) -> str:
     return buffer.getvalue()
 
 
-def export_tables(snapshot: Snapshot, changes: list[ChangeRecord]) -> dict[str, str]:
-    """The CSV text of every export, by name."""
-    tables: dict[str, str] = {}
-    for name, slugs in EXPORT_REGISTERS.items():
-        rows = [
+def export_rows(
+    snapshot: Snapshot, changes: list[ChangeRecord]
+) -> dict[str, list[dict[str, str]]]:
+    """The rows of every export as cells, by export name."""
+    exports = {
+        name: [
             entry_row(snapshot.snapshot_date, entry)
             for slug in slugs
             if (register := snapshot.register(slug)) is not None and register.fetched
             for entry in register.rows()
         ]
-        tables[name] = to_csv(EXPORT_COLUMNS[name], rows)
-    tables["changes"] = to_csv(EXPORT_COLUMNS["changes"], map(change_row, changes))
-    return tables
+        for name, slugs in EXPORT_REGISTERS.items()
+    }
+    exports["changes"] = [change_row(record) for record in changes]
+    return exports
 
 
-def write_exports(folder: Path, snapshot: Snapshot, changes: list[ChangeRecord]) -> list[Path]:
+def export_tables(snapshot: Snapshot, changes: list[ChangeRecord]) -> dict[str, str]:
+    """The CSV text of every export, by name."""
+    return {
+        name: to_csv(EXPORT_COLUMNS[name], rows)
+        for name, rows in export_rows(snapshot, changes).items()
+    }
+
+
+def _file_record(file: str, body: bytes, rows: int) -> dict[str, Any]:
+    """One download: its path in the repository, SHA-256, size and number of rows."""
+    return {
+        "file": file,
+        "sha256": hashlib.sha256(body).hexdigest(),
+        "bytes": len(body),
+        "rows": rows,
+    }
+
+
+def download_manifest(
+    data_dir: Path, snapshot: Snapshot, changes: list[ChangeRecord]
+) -> dict[str, Any]:
+    """The download listing: the CSV exports of `snapshot`, then every recorded
+    snapshot under data/snapshots/, oldest first, with its rows per register."""
+    exports = []
+    for name, rows in export_rows(snapshot, changes).items():
+        body = to_csv(EXPORT_COLUMNS[name], rows).encode("utf-8")
+        exports.append(_file_record(f"data/exports/{name}.csv", body, len(rows)))
+    snapshots = []
+    for date in snapshot_dates(data_dir):
+        registers = {
+            register.slug: len(register.rows())
+            for register in load_snapshot(data_dir, date).registers
+        }
+        body = (data_dir / "snapshots" / f"{date}.json").read_bytes()
+        record = _file_record(f"data/snapshots/{date}.json", body, sum(registers.values()))
+        snapshots.append({"snapshot_date": date, **record, "registers": registers})
+    return {
+        "manifest_version": DOWNLOAD_MANIFEST_VERSION,
+        "snapshot_date": snapshot.snapshot_date,
+        "base_url": f"{RAW_URL}/",
+        "data_notice": DATA_NOTICE_URL,
+        "exports": exports,
+        "snapshots": snapshots,
+    }
+
+
+def write_exports(data_dir: Path, snapshot: Snapshot, changes: list[ChangeRecord]) -> list[Path]:
+    """Write data/exports/: one CSV file per export, then the manifest."""
+    folder = data_dir / "exports"
     folder.mkdir(parents=True, exist_ok=True)
     paths = []
     for name, text in export_tables(snapshot, changes).items():
         path = folder / f"{name}.csv"
-        path.write_text(text, encoding="utf-8")
+        # Bytes, not text: the manifest's SHA-256 must hold on every platform.
+        path.write_bytes(text.encode("utf-8"))
         paths.append(path)
-    return paths
+    manifest = download_manifest(data_dir, snapshot, changes)
+    path = folder / DOWNLOAD_MANIFEST
+    path.write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    return [*paths, path]

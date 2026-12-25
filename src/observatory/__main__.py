@@ -8,6 +8,7 @@ Usage:
     python -m observatory monitor [--state PATH] [--report PATH] [--save] [--no-archive]
     python -m observatory asof    (--lei LEI | --name TEXT) [--date YYYY-MM-DD]
                                   [--register SLUG] [--json]
+    python -m observatory parquet --out DIR [--data-dir data]
 
 `refresh` and `render` rewrite DASHBOARD.md, the README summary block,
 docs/feed.json, docs/changes.atom, data/exports/ and the latest digest under
@@ -40,6 +41,8 @@ Actions, appends it to the job summary and sets the step outputs `monitor`
 `report`. `monitor` runs the same checks on a fresh download without recording
 anything; it compares with `--state` (default `<data-dir>/source-monitor.json`),
 saves only with `--save`, and exits 1 unless the outcome is ok.
+`parquet` writes the rows of data/exports/*.csv as typed Parquet files to a folder
+of your choice; it needs the `parquet` extra (`uv sync --extra parquet`).
 """
 
 from __future__ import annotations
@@ -72,6 +75,7 @@ from observatory.monitor import (
     save_state,
 )
 from observatory.normalize import column_drift, parse_register, unplaced_service_labels
+from observatory.parquet import ParquetUnavailable, write_parquet
 from observatory.render import (
     Quarantine,
     render_dashboard_document,
@@ -261,7 +265,7 @@ def publish(
     write_dashboard(Path(args.dashboard), render_dashboard_document(snapshot, changelog, note))
     update_readme(Path(args.readme), render_summary(snapshot, changelog, note))
     write_feed(Path(args.feed), snapshot, changelog, note)
-    write_exports(data_dir / "exports", snapshot, changelog)
+    write_exports(data_dir, snapshot, changelog)
     write_digests(Path(args.digests), data_dir, changelog)
     write_atom(Path(args.atom), data_dir, changelog)
 
@@ -473,6 +477,21 @@ def cmd_asof(args: argparse.Namespace) -> int:
     return 0 if answer.snapshot_date else 1
 
 
+def cmd_parquet(args: argparse.Namespace) -> int:
+    data_dir = Path(args.data_dir)
+    snapshot = load_latest(data_dir)
+    if snapshot is None:
+        print("no snapshot found; run refresh first", file=sys.stderr)
+        return 1
+    try:
+        paths = write_parquet(Path(args.out), snapshot, read_changelog(data_dir))
+    except ParquetUnavailable as error:
+        print(error, file=sys.stderr)
+        return 1
+    print(f"snapshot {snapshot.snapshot_date}: wrote {', '.join(map(str, paths))}")
+    return 0
+
+
 def iso_day(value: str) -> str:
     return datetime.date.fromisoformat(value).isoformat()
 
@@ -529,6 +548,12 @@ def main() -> int:
     asof.add_argument("--register", choices=[source.slug for source in SOURCES], default=None)
     asof.add_argument("--json", action="store_true")
     asof.set_defaults(func=cmd_asof)
+
+    parquet = subparsers.add_parser(
+        "parquet", help="write the exports as typed Parquet files (needs the parquet extra)"
+    )
+    parquet.add_argument("--out", required=True, help="folder for the .parquet files")
+    parquet.set_defaults(func=cmd_parquet)
 
     args = parser.parse_args()
     return int(args.func(args))

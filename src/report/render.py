@@ -11,7 +11,9 @@ import re
 from pathlib import Path
 
 from observatory.config import SOURCES
+from observatory.models import Snapshot
 from observatory.notice import DATA_NOTICE_URL, ESMA_DISCLAIMER, ESMA_PUBLISHER
+from report import search
 
 DATA_START = "<!-- data:start -->"
 DATA_END = "<!-- data:end -->"
@@ -177,7 +179,17 @@ def _bar_svg(rows: list[tuple[str, int]], total: int, highlight: set[str]) -> st
     )
 
 
-def render_html(metrics: dict, edition_title: str) -> str:
+def render_html(metrics: dict, edition_title: str, search_snapshot: dict | None = None) -> str:
+    """The shareable page: the edition's figures and, given a snapshot to search, the
+    register search over that snapshot's rows (report.search)."""
+    register_search, search_style = "", "\n"
+    if search_snapshot is not None:
+        search_style = search.STYLE
+        register_search = search.render_search(
+            Snapshot.model_validate(search_snapshot),
+            metrics["snapshot_date"],
+            {fmt: label.split(" (")[0] for fmt, label in _FORMAT_LABELS.items()},
+        )
     fmt_rows = [
         (_FORMAT_LABELS.get(fmt, fmt).split(" (")[0], count)
         for fmt, count in metrics["format_counts"].items()
@@ -200,8 +212,7 @@ def render_html(metrics: dict, edition_title: str) -> str:
  .stat {{ font-size: 2.4rem; font-weight: 700; color: #c026d3; }}
  svg {{ max-width: 100%; height: auto; }}
  footer {{ margin-top: 2.5rem; font-size: .85rem; color: #64748b; }}
- a {{ color: #7c3aed; }}
-</style>
+ a {{ color: #7c3aed; }}{search_style}</style>
 </head>
 <body>
 <h1>{html.escape(edition_title)}</h1>
@@ -217,7 +228,7 @@ reproducible from the observatory commit.</p>
 {fmt_svg}
 <h2>Home Member States (top 10)</h2>
 {ms_svg}
-<footer>
+{register_search}<footer>
 <p>Register data: {html.escape(ESMA_PUBLISHER)}, interim MiCA register.
 {html.escape(ESMA_DISCLAIMER)} No licence is granted for the register data; see the
 <a href="{DATA_NOTICE_URL}">data notice</a>.</p>

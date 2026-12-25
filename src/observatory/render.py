@@ -90,26 +90,29 @@ _HREF_ESCAPES = {
 }
 
 
+def link_target(value: str) -> str:
+    """The URL a register value stands for, or "" when it is not a link.
+
+    A value that is one URL is its own target; one bare host and path gets
+    `https://`. Anything else (several URLs in one cell, a code such as
+    `EMT_NO_WP`, text) has none. Expects whitespace already collapsed.
+    """
+    if "://" in value:
+        return value if _LINK_URL.fullmatch(value) else ""
+    return f"https://{value}" if _BARE_HOST.fullmatch(value) else ""
+
+
 def _linkify(wp_url: str) -> str:
     """A register link as Markdown; every register value is untrusted text.
 
-    A value that is one URL (or one bare host and path, which gets `https://`)
-    becomes `[label](href)`: the label is the value cut at MAX_LABEL characters
-    and escaped like any register text; the href percent-encodes only the
-    characters that would end the link or the table cell (`_HREF_ESCAPES`).
-    Anything else (several URLs in one cell, a code such as `EMT_NO_WP`, text)
-    is rendered as escaped text without a link.
+    A value with a link_target becomes `[label](href)`: the label is the value cut
+    at MAX_LABEL characters and escaped like any register text; the href
+    percent-encodes only the characters that would end the link or the table cell
+    (`_HREF_ESCAPES`). Anything else is rendered as escaped text without a link.
     """
     value = " ".join(wp_url.split())
-    if not value:
-        return ""
-    if "://" in value:
-        href = value
-        linkable = _LINK_URL.fullmatch(value) is not None
-    else:
-        href = f"https://{value}"
-        linkable = _BARE_HOST.fullmatch(value) is not None
-    if not linkable:
+    href = link_target(value)
+    if not href:
         return text(value)
     label = value if len(value) <= MAX_LABEL else value[: MAX_LABEL - 3] + "..."
     href = "".join(_HREF_ESCAPES.get(char, char) for char in href)

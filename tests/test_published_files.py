@@ -19,6 +19,7 @@ GENERATED = (
     "docs/changes.atom",
     "data/exports/casps.csv",
     "data/exports/changes.csv",
+    "data/exports/manifest.json",
     "data/exports/ncasp.csv",
     "data/exports/whitepapers.csv",
 )

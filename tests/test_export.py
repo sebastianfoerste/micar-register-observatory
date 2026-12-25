@@ -1,13 +1,14 @@
 import csv
 import io
+import json
 import shutil
 from pathlib import Path
 
 import pytest
 
 from observatory.__main__ import cmd_refresh
-from observatory.export import EXPORT_COLUMNS, export_tables, to_csv
-from observatory.store import load_latest, read_changelog
+from observatory.export import EXPORT_COLUMNS, download_manifest, export_tables, to_csv
+from observatory.store import load_latest, load_snapshot, read_changelog
 from test_pipeline import FIXTURES, args_for, seed_readme
 
 
@@ -96,6 +97,31 @@ def test_the_change_export_has_one_row_per_changelog_record(data: Path) -> None:
     assert changed["record_version"] == "2"
     missing = next(row for row in rows if row["change"] == "missing")
     assert missing["entity_name"] == "SKYGATE Network GmbH"
+
+
+def test_the_download_manifest_lists_the_exports_and_every_snapshot(data: Path) -> None:
+    manifest = json.loads((data / "exports" / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["manifest_version"] == 1
+    assert manifest["snapshot_date"] == "2026-10-26"
+    assert {item["file"]: item["rows"] for item in manifest["exports"]} == {
+        "data/exports/casps.csv": 4,
+        "data/exports/ncasp.csv": 2,
+        "data/exports/whitepapers.csv": 2,
+        "data/exports/changes.csv": len(read_changelog(data)),
+    }
+    first, second = manifest["snapshots"]
+    assert (first["snapshot_date"], second["snapshot_date"]) == ("2026-10-19", "2026-10-26")
+    assert first["registers"]["other-wp"] == second["registers"]["other-wp"] + 1  # SKYGATE left
+
+
+def test_the_download_manifest_depends_on_the_recorded_data_alone(data: Path) -> None:
+    snapshot = load_latest(data)
+    assert snapshot is not None
+    written = json.loads((data / "exports" / "manifest.json").read_text(encoding="utf-8"))
+    assert download_manifest(data, snapshot, read_changelog(data)) == written
+    # An older snapshot's row in the listing does not move when a newer one is recorded.
+    earlier = download_manifest(data, load_snapshot(data, "2026-10-19"), [])
+    assert earlier["snapshots"][0] == written["snapshots"][0]
 
 
 def test_cells_with_separators_survive_a_round_trip() -> None:

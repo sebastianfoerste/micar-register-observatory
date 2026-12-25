@@ -12,6 +12,7 @@ All paths are relative to `https://raw.githubusercontent.com/sebastianfoerste/mi
 | `data/exports/ncasp.csv` | The register of non-compliant entities in the latest snapshot, with the authority's decision date and stated reason. |
 | `data/exports/whitepapers.csv` | The three white paper registers (Title II, e-money tokens, asset-referenced tokens) in the latest snapshot, with DTIs, offer countries and the white paper link. |
 | `data/exports/changes.csv` | Every change record since 7 July 2026, one per line: added, changed, missing, removed, restored. |
+| `data/exports/manifest.json` | The download listing: the four CSV files and every dated snapshot, each with its SHA-256, size and number of rows (see [below](#checking-a-download)). |
 | `data/changelog.jsonl` | The same records as JSON lines, with the old and new value of every changed column. |
 | `data/latest.json` | The latest snapshot of all five registers, with every ESMA column of every row (`fields`). |
 | `data/snapshots/YYYY-MM-DD.json` | Every recorded snapshot since 7 July 2026, in the same format: one a week, except the week of 26 October 2026, when the refresh could not download the exports. |
@@ -29,6 +30,33 @@ BASE=https://raw.githubusercontent.com/sebastianfoerste/micar-register-observato
 curl -sSO "$BASE/data/exports/casps.csv"
 curl -sS "$BASE/docs/feed.json" | python3 -m json.tool | head -40
 ```
+
+## Checking a download
+
+`data/exports/manifest.json` is rewritten with the CSV files by every refresh. `snapshot_date` names the snapshot the CSV files were written from; `exports` lists them and `snapshots` lists every recorded snapshot, oldest first, with its rows per register. Each entry has the path (`file`, to be appended to `base_url`), the SHA-256 and size of the file and its number of rows. The same recorded data always gives the same manifest, and `manifest_version` changes only if a field changes its meaning.
+
+In a clone, this checks every listed file:
+
+```bash
+jq -r '(.exports + .snapshots)[] | "\(.sha256)  \(.file)"' data/exports/manifest.json | sha256sum -c
+```
+
+The dated snapshots stay at their path. The CSV files are overwritten every week: to cite or fetch an earlier version, use the commit whose manifest names its `snapshot_date` (`git log -- data/exports/manifest.json`; the CSV files themselves go back to the 2026-10-19 snapshot).
+
+## Searching in a browser
+
+`docs/index.html`, the page of the newest [quarterly edition](../editions/), has a search over the white-paper and CASP rows: by name, LEI or link, and by token type, home Member State and crypto-asset service. Save the file and open it in a browser; the rows are inside it, so it works offline and loads nothing. The search names the snapshot its rows come from: the latest one when `make report` last built the page, not necessarily this week's. The register of non-compliant entities is not in the search; it is in `data/exports/ncasp.csv`.
+
+## Parquet
+
+Parquet files are not published, but a clone can write them, with real dates and lists instead of text:
+
+```bash
+uv sync --extra parquet
+uv run python -m observatory parquet --out parquet
+```
+
+This writes `casps.parquet`, `ncasp.parquet`, `whitepapers.parquet` and `changes.parquet` with the rows and columns of the CSV files; the types are in the [data dictionary](data-dictionary.md#parquet-files). The extra installs pyarrow, which nothing else here needs.
 
 ## pandas
 
