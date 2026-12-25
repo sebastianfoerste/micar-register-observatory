@@ -2,6 +2,7 @@
 consumers read them from main, so schema changes only ever add fields."""
 
 import csv
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -32,6 +33,7 @@ CHANGELOG = "changelog.v1.schema.json"
 FEED = "feed.v1.schema.json"
 RAW_MANIFEST = "raw-manifest.v1.schema.json"
 EXPORTS = "exports.v1.schema.json"
+DOWNLOAD_MANIFEST = "download-manifest.v1.schema.json"
 
 
 def errors(schema_name: str, instance: object, definition: str = "") -> list[str]:
@@ -103,6 +105,38 @@ def check_exports(folder: Path) -> int:
 
 def test_the_committed_exports_match_the_contract() -> None:
     check_exports(ROOT / "data" / "exports")
+
+
+def check_download_manifest(root: Path) -> dict:
+    """Check data/exports/manifest.json under `root` against its contract and every
+    file it lists: path, size, SHA-256 and number of rows."""
+    manifest = read_json(root / "data" / "exports" / "manifest.json")
+    assert errors(DOWNLOAD_MANIFEST, manifest) == []
+    for item in manifest["exports"] + manifest["snapshots"]:
+        body = (root / item["file"]).read_bytes()
+        assert len(body) == item["bytes"], item["file"]
+        assert hashlib.sha256(body).hexdigest() == item["sha256"], item["file"]
+    for item in manifest["exports"]:
+        with (root / item["file"]).open(encoding="utf-8", newline="") as handle:
+            assert sum(1 for _ in csv.DictReader(handle)) == item["rows"], item["file"]
+    for item in manifest["snapshots"]:
+        assert item["file"] == f"data/snapshots/{item['snapshot_date']}.json"
+        assert sum(item["registers"].values()) == item["rows"]
+    csv_files = {f"data/exports/{path.name}" for path in (root / "data/exports").glob("*.csv")}
+    assert {item["file"] for item in manifest["exports"]} == csv_files
+    dates = sorted(path.stem for path in (root / "data" / "snapshots").glob("*.json"))
+    assert [item["snapshot_date"] for item in manifest["snapshots"]] == dates
+    assert manifest["snapshot_date"] == dates[-1]
+    return manifest
+
+
+def test_the_committed_download_manifest_lists_the_files_as_they_are() -> None:
+    manifest = check_download_manifest(ROOT)
+    schema = SCHEMAS[DOWNLOAD_MANIFEST]
+    assert set(manifest) == set(schema["properties"])
+    for part in ("exports", "snapshots"):
+        described = set(schema["properties"][part]["items"]["properties"])
+        assert all(set(item) == described for item in manifest[part]), part
 
 
 def test_the_raw_manifest_contract_describes_what_save_raw_writes(tmp_path: Path) -> None:
@@ -187,3 +221,5 @@ def test_pipeline_output_matches_v1_and_v2(tmp_path: Path) -> None:
     assert errors(FEED, read_json(tmp_path / "docs" / "feed.json")) == []
     assert check_raw_archives(tmp_path / "data") == 2
     assert check_exports(tmp_path / "data" / "exports") == len(EXPORT_COLUMNS)
+    manifest = check_download_manifest(tmp_path)
+    assert manifest["snapshot_date"] == "2026-10-26"

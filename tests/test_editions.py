@@ -1,10 +1,11 @@
 """Every committed edition's data section is what the generator writes for the
-snapshot that edition records, and docs/index.html is the newest edition's page.
+snapshot that edition records, and docs/index.html is the newest edition's page,
+with a register search built from the recorded snapshot the page names.
 
 The generator rewrites the recorded date on every build, so that date is pinned
 to text the generator never writes: the edition's row in the README editions
 table, and every `--edition NAME --fixture data/snapshots/DATE.json` command in
-the README or an edition. A failure here means a generated block was
+the README, docs/readme-details.md or an edition. A failure here means a generated block was
 hand-edited, an edition was rebuilt from a snapshot other than the one its README
 row names, or the generator changed without rebuilding the editions.
 """
@@ -22,10 +23,12 @@ from report.render import (
     render_data_section,
     render_html,
 )
+from report.search import recorded_search_date
 from report.sources import dated_snapshot, load_latest
 
 REPO = Path(__file__).resolve().parents[1]
 README = (REPO / "README.md").read_text(encoding="utf-8")
+README_DETAILS = REPO / "docs" / "readme-details.md"
 EDITIONS = sorted((REPO / "editions").glob("*.md"))
 # Editions whose data section has been generated; a new quarter's file is
 # skipped until `make report` fills it.
@@ -72,7 +75,9 @@ def test_edition_records_the_snapshot_its_readme_row_names(edition: Path) -> Non
     assert rows[edition.stem] == _recorded(edition)
 
 
-@pytest.mark.parametrize("document", [REPO / "README.md", *EDITIONS], ids=lambda path: path.name)
+@pytest.mark.parametrize(
+    "document", [REPO / "README.md", README_DETAILS, *EDITIONS], ids=lambda path: path.name
+)
 def test_rebuild_commands_name_the_recorded_snapshot(document: Path) -> None:
     built = {edition.stem: _recorded(edition) for edition in BUILT}
     for match in _REBUILD_COMMAND.finditer(document.read_text(encoding="utf-8")):
@@ -80,9 +85,19 @@ def test_rebuild_commands_name_the_recorded_snapshot(document: Path) -> None:
         assert match["snapshot"] == built[match["edition"]], match[0]
 
 
+def test_the_readme_details_keep_a_rebuild_command() -> None:
+    # The command moved there from the README; the check above must still find it.
+    assert _REBUILD_COMMAND.search(README_DETAILS.read_text(encoding="utf-8"))
+
+
 def test_index_html_is_the_newest_editions_page() -> None:
     newest = EDITIONS[-1]
     if newest not in BUILT:
         pytest.skip(f"{newest.name} has no generated data section yet")
     html = (REPO / "docs" / "index.html").read_text(encoding="utf-8")
-    assert html == render_html(_metrics(newest), edition_title(newest))
+    # The search holds the latest snapshot of the day the page was built, so a weekly
+    # refresh does not make the committed page stale; it must be a recorded one.
+    searched = recorded_search_date(html)
+    assert searched is not None and searched >= _recorded(newest)
+    snapshot = load_latest(dated_snapshot(searched, REPO / "data"))
+    assert html == render_html(_metrics(newest), edition_title(newest), snapshot)

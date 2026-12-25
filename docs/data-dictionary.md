@@ -15,6 +15,7 @@ ESMA's meaning of each source column is in its [field description file](https://
 | `data/changelog.jsonl` | One change record per line, oldest first. | [changelog v1](../contracts/changelog.v1.schema.json), one record per line |
 | `docs/feed.json` | Current totals and the last 200 change records. | [feed v1](../contracts/feed.v1.schema.json) |
 | `data/exports/{casps,ncasp,whitepapers,changes}.csv` | From the 2026-10-19 snapshot: the latest snapshot's rows and every change record as flat CSV (below). | [exports v1](../contracts/exports.v1.schema.json) |
+| `data/exports/manifest.json` | The download listing: the CSV exports and every recorded snapshot with SHA-256, size and row counts (below). First written for the 2026-12-21 snapshot. | [download manifest v1](../contracts/download-manifest.v1.schema.json) |
 | `docs/changes.atom` | From the 2026-10-19 snapshot: an Atom feed with one entry per recorded snapshot, newest first (the last 52), linking to its digest. | [Atom (RFC 4287)](https://www.rfc-editor.org/rfc/rfc4287) |
 | `digests/YYYY-MM-DD.md` | From the 2026-10-19 snapshot: a readable note of each recorded snapshot's changes; that refresh also wrote the digests of every earlier snapshot since 2026-07-07. A digest is written once; only the latest is rewritten. From the digest of 2026-12-21 on, it also counts the rows of the register of non-compliant entities by reporting authority. | |
 
@@ -180,6 +181,33 @@ UTF-8, comma-separated, with a header line; columns are only ever added at the e
 | `ncasp.csv` | The rows of the register of non-compliant entities. | `snapshot_date`, `register`, `entry_id`, `row_key`, `lei`, `entity_name`, `commercial_name`, `authority`, `member_state`, `decision_date`, `reason`, `website`, `comments`, `last_update` |
 | `whitepapers.csv` | The rows of the three white paper registers, in the order other-wp, emt-wp, art-wp. | `snapshot_date`, `register`, `entry_id`, `row_key`, `lei`, `entity_name`, `commercial_name`, `authority`, `member_state`, `wp_url`, `format_class`, `dti_ffg`, `dti`, `offer_countries`, `offer_start_date`, `authorisation_date`, `withdrawal_date`, `casp_name`, `casp_lei`, `modification_noted`, `comments`, `last_update` |
 | `changes.csv` | Every line of `data/changelog.jsonl`, oldest first. | `snapshot_date`, `register`, `change`, `entry_id`, `lei`, `entity_name`, `member_state`, `wp_url`, `subtypes`, `changed_fields`, `detail`, `record_version`, `row_key`, `row_hash` |
+
+## Download manifest (`data/exports/manifest.json`)
+
+Rewritten with the CSV exports, from the recorded data alone: the same data gives the same bytes.
+
+| Field | Meaning |
+| --- | --- |
+| `manifest_version` | The format, `1`. Fields can be added without a new number. |
+| `snapshot_date` | The snapshot the CSV exports were written from. |
+| `base_url` | Prefix of every `file`: the repository's files on `main`. |
+| `data_notice` | Link to [DATA_NOTICE.md](../DATA_NOTICE.md): ESMA's terms and what each licence covers. |
+| `exports` | One object per CSV export: `file`, its path in the repository; `sha256` and `bytes`, of the file; `rows`, its data rows without the header line. |
+| `snapshots` | One object per recorded snapshot, oldest first: `snapshot_date`; `file`, `sha256` and `bytes` as above; `registers`, the rows per register `slug`; `rows`, their sum. Repeated header lines are left out, as in [Counting rows and entities](#counting-rows-and-entities). |
+
+## Parquet files
+
+Written locally by `python -m observatory parquet --out DIR` with the `parquet` extra, not published. Rows, column names and column order are those of the CSV exports, with these types:
+
+| Columns | Type | Blank cell |
+| --- | --- | --- |
+| `snapshot_date`, `authorisation_date`, `withdrawal_date`, `offer_start_date`, `decision_date`, `last_update` | date | null |
+| `services`, `service_countries`, `offer_countries`, `dti`, `subtypes`, `changed_fields` | list of strings | empty list |
+| `modification_noted` | boolean | null |
+| `record_version` | integer | does not occur |
+| all others | string | `""` |
+
+The file metadata holds the snapshot date, the source and ESMA's disclaimer.
 
 ## Raw export manifest (`data/raw/YYYY-MM-DD/manifest.json`)
 

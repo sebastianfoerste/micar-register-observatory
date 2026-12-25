@@ -16,6 +16,9 @@ dev = [
     "ruff>=0.6",
     "mypy>=1.11",
 ]
+# Only for `python -m observatory parquet`. 26.0.0 is the first release with wheels
+# for every Python that CI tests (3.12 to 3.15).
+parquet = ["pyarrow>=26.0.0"]
 
 [project.scripts]
 micar-observatory = "observatory.__main__:main"

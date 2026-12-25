@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sebastianfoerste/micar-register-observatory/contracts/download-manifest.v1.schema.json",
+  "title": "MiCAR Register Observatory Download Manifest v1",
+  "description": "data/exports/manifest.json: the files that can be downloaded, with SHA-256, size and number of rows. Rewritten with the CSV exports by every refresh, from the recorded data alone. Field meanings: docs/data-dictionary.md.",
+  "type": "object",
+  "required": ["manifest_version", "snapshot_date", "base_url", "data_notice", "exports", "snapshots"],
+  "properties": {
+    "manifest_version": {"description": "This format. Fields can be added without a new number.", "const": 1},
+    "snapshot_date": {"description": "The snapshot the CSV exports were written from.", "type": "string", "format": "date"},
+    "base_url": {"description": "Prefix of every `file`: the repository's files on main.", "type": "string", "pattern": "^https://.*/$"},
+    "data_notice": {"description": "ESMA's terms and what each licence covers.", "type": "string", "pattern": "^https://"},
+    "exports": {
+      "description": "The CSV files under data/exports/, which each refresh overwrites.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "sha256", "bytes", "rows"],
+        "properties": {
+          "file": {"type": "string", "pattern": "^data/exports/[a-z]+\\.csv$"},
+          "sha256": {"$ref": "#/$defs/sha256"},
+          "bytes": {"$ref": "#/$defs/count"},
+          "rows": {"description": "Data rows, without the header line.", "$ref": "#/$defs/count"}
+        }
+      }
+    },
+    "snapshots": {
+      "description": "Every recorded snapshot, oldest first. These files are not rewritten.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["snapshot_date", "file", "sha256", "bytes", "rows", "registers"],
+        "properties": {
+          "snapshot_date": {"type": "string", "format": "date"},
+          "file": {"type": "string", "pattern": "^data/snapshots/[0-9]{4}-[0-9]{2}-[0-9]{2}\\.json$"},
+          "sha256": {"$ref": "#/$defs/sha256"},
+          "bytes": {"$ref": "#/$defs/count"},
+          "rows": {"description": "Rows of all registers, without repeated header lines.", "$ref": "#/$defs/count"},
+          "registers": {
+            "description": "Rows per register, by slug.",
+            "type": "object",
+            "propertyNames": {"enum": ["other-wp", "emt-wp", "art-wp", "casps", "ncasp"]},
+            "additionalProperties": {"$ref": "#/$defs/count"}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "count": {"type": "integer", "minimum": 0}
+  }
+}

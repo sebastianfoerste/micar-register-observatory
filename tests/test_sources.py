@@ -69,8 +69,11 @@ def test_snapshots_contain_the_cited_wording():
 
 
 def test_readme_states_article_109_as_the_snapshots_do():
+    # The README names the provisions; docs/readme-details.md says what each one provides.
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    details = (ROOT / "docs" / "readme-details.md").read_text(encoding="utf-8")
     assert "machine-readable register" not in readme
+    assert "machine-readable register" not in details
     for pinpoint in (
         "Art. 109(1)",
         "Art. 109(8)",
@@ -82,8 +85,10 @@ def test_readme_states_article_109_as_the_snapshots_do():
         "Implementing Regulation (EU) 2024/2984",
     ):
         assert pinpoint in readme
+        assert pinpoint in details
     # The Art. 110a(4)(a) cross-reference defect is recorded in the ledger only.
     assert "point (3)" not in readme
+    assert "point (3)" not in details
     ledger = (ROOT / "docs" / "regulatory-claim-ledger.md").read_text(encoding="utf-8")
     assert "Article 2, point (3)" in ledger
 

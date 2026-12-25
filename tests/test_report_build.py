@@ -18,6 +18,7 @@ from report.render import (
     recorded_snapshot_date,
     render_data_section,
 )
+from report.search import recorded_search_date
 
 RECORDED = "2026-07-07"
 LATEST = "2026-07-14"
@@ -130,6 +131,27 @@ def test_an_edition_with_a_recorded_snapshot_is_rebuilt_from_it(tmp_path: Path) 
 
     assert edition.read_text(encoding="utf-8") == before
     assert f"Snapshot: {RECORDED}." in _html(tmp_path)
+
+
+def test_the_page_searches_the_latest_snapshot_and_keeps_the_editions_figures(
+    tmp_path: Path,
+) -> None:
+    _setup(tmp_path, render_data_section(analyze(RECORDED_SNAPSHOT)))
+    assert _build(tmp_path) == 0
+    page = _html(tmp_path)
+    assert "Of 40 crypto-asset white papers" in page  # the recorded snapshot's figures
+    assert recorded_search_date(page) == LATEST
+    assert "The 30 white-paper and CASP rows" in page
+    assert f"The figures above are from the edition's snapshot, {RECORDED}." in page
+
+
+def test_without_a_latest_snapshot_the_page_searches_the_editions_own(tmp_path: Path) -> None:
+    _setup(tmp_path, render_data_section(analyze(RECORDED_SNAPSHOT)))
+    (tmp_path / "data" / "latest.json").unlink()
+    assert _build(tmp_path) == 0
+    page = _html(tmp_path)
+    assert recorded_search_date(page) == RECORDED
+    assert "The figures above are from" not in page
 
 
 def test_an_edition_without_a_recorded_snapshot_is_filled_from_latest(tmp_path: Path) -> None:

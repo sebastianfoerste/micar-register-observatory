@@ -14,7 +14,10 @@ accident:
   that JSON file instead.
 
 docs/index.html is the newest edition's page, so it is only written when the
-edition built is the newest one.
+edition built is the newest one. Its figures come from the edition's snapshot; its
+register search holds the rows of data/latest.json as of the build (the edition's
+snapshot when there is no latest.json) and names that snapshot's date. A rebuild can
+therefore move the search to a newer snapshot, never the figures.
 """
 
 from __future__ import annotations
@@ -80,8 +83,12 @@ def cmd_build(args: argparse.Namespace) -> int:
     newest = _latest_edition(editions_dir)
     if newest is not None and edition_path.resolve() == newest.resolve():
         html_path.parent.mkdir(parents=True, exist_ok=True)
-        html_path.write_text(render_html(metrics, edition_title(edition_path)), encoding="utf-8")
-        page = f"; wrote {html_path}"
+        latest_path = Path(args.data_dir) / "latest.json"
+        searchable = load_latest(latest_path) if latest_path.exists() else snapshot
+        html_path.write_text(
+            render_html(metrics, edition_title(edition_path), searchable), encoding="utf-8"
+        )
+        page = f"; wrote {html_path}, register search from {searchable['snapshot_date']}"
     else:
         page = f"; {html_path} left alone, it is the page of the newest edition"
     print(
