@@ -5,9 +5,9 @@ A living dashboard of the **ESMA interim MiCAR register**, refreshed every Monda
 ## Dashboard
 
 <!-- dashboard:start -->
-**Register snapshot: 2026-12-21** (weekly, from the public ESMA interim MiCAR register). Rows/entities: Title II white papers 1104/688, e-money token issuers 51/26, asset-referenced token issuers 0/0, CASPs 430/426, non-compliant entities 221/218.
+**Register snapshot: 2026-12-28** (weekly, from the public ESMA interim MiCAR register). Rows/entities: Title II white papers 1120/693, e-money token issuers 51/26, asset-referenced token issuers 0/0, CASPs 441/437, non-compliant entities 221/218.
 
-Changes: 1 removed.
+Changes: 33 added, 16 changed, 6 missing.
 
 Full tables: [DASHBOARD.md](DASHBOARD.md); every change in prose: [digests/](digests/).
 <!-- dashboard:end -->

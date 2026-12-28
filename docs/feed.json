@@ -6,16 +6,16 @@
  },
  "notice": "This document has been drafted using material downloaded from ESMA’s website. ESMA does not endorse this publication and in no way is liable for copyright or other intellectual property rights infringements nor for any damages caused to third parties through this publication.",
  "data_licence": "No licence is granted for the register data; ESMA's terms apply. Code: MIT. The observatory's own prose in editions and docs: CC BY 4.0 or MIT. See https://github.com/sebastianfoerste/micar-register-observatory/blob/main/DATA_NOTICE.md",
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-28",
  "quarantine": null,
  "registers": [
   {
    "slug": "other-wp",
    "title": "White papers — other crypto-assets (Title II)",
-   "entries": 1104,
-   "entities": 688,
+   "entries": 1120,
+   "entities": 693,
    "fetched": true,
-   "source_last_modified": "Thu, 10 Dec 2026 16:58:19 GMT",
+   "source_last_modified": "Tue, 22 Dec 2026 17:19:20 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/OTHER.csv",
    "archived_at": ""
   },
@@ -25,7 +25,7 @@
    "entries": 51,
    "entities": 26,
    "fetched": true,
-   "source_last_modified": "Thu, 10 Dec 2026 16:57:41 GMT",
+   "source_last_modified": "Tue, 22 Dec 2026 17:18:19 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
    "archived_at": ""
   },
@@ -42,10 +42,10 @@
   {
    "slug": "casps",
    "title": "Authorised crypto-asset service providers (CASPs)",
-   "entries": 430,
-   "entities": 426,
+   "entries": 441,
+   "entities": 437,
    "fetched": true,
-   "source_last_modified": "Thu, 10 Dec 2026 16:57:26 GMT",
+   "source_last_modified": "Tue, 22 Dec 2026 17:17:50 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
    "archived_at": ""
   },
@@ -55,1181 +55,12 @@
    "entries": 221,
    "entities": 218,
    "fetched": true,
-   "source_last_modified": "Thu, 10 Dec 2026 16:58:01 GMT",
+   "source_last_modified": "Tue, 22 Dec 2026 17:18:41 GMT",
    "fetched_from": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
    "archived_at": ""
   }
  ],
  "recent_changes": [
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "1166792da848521e",
-   "entity_name": "TRIA BRIDGE LIMITED (ex Tokenomica Bridge Ltd)",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9845007E2C96JA7B8653",
-   "row_key": "a281d47f981c5286",
-   "row_hash": "f21af02434175f86",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "be29a231fe89312c",
-   "entity_name": "NOEMON TECH LTD",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "254900JFRZG8P67ZHI74",
-   "row_key": "2acaeca64083c5dc",
-   "row_hash": "8169fb30adae8ad1",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Both Article 60 & 63"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "f12e839a7fcec894",
-   "entity_name": "Unlimit Crypto Ltd",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "894500FFZOA2AVGYOA88",
-   "row_key": "7c35514dc1933c05",
-   "row_hash": "41789f5bcd7a1937",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "93c322f5300fbd85",
-   "entity_name": "COMPLYCRYPTO DEPOSITORY EU LIMITED",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "254900J8O1555O3B2T92",
-   "row_key": "d46d57be92f9e5fc",
-   "row_hash": "b4a6a15e34cf2fd8",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "d45bd7cdf16594bd",
-   "entity_name": "Brilliantscope Trading Limited",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "9845009846V10FGD4840",
-   "row_key": "90e6a873766e0f15",
-   "row_hash": "207a2dcfe8d612e7",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "dc577737b6271ffb",
-   "entity_name": "SG Digital Assets Limited",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "254900YI6BJ1QQQZIY62",
-   "row_key": "af82c3e87e1966a4",
-   "row_hash": "3f8a029e68b8fffe",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "7446c41217202ec4",
-   "entity_name": "PM MTF LTD",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "2138005EFA978Y43G944",
-   "row_key": "1c7a407da17dd301",
-   "row_hash": "460a694c16ff1369",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Both Article 60 & 63"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "4c0101b0ba3337f9",
-   "entity_name": "Aquilla Nummus Ltd",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "549300ZCGZNVDA6R3Y84",
-   "row_key": "f1ed88497acf1d3b",
-   "row_hash": "8eab6e246b761193",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 60 - Notification"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "0faad8b0a4ea16d5",
-   "entity_name": "Cloverum Finance (CY) Limited",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address, ac_lastupdate, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "213800IWLH982X74LO71",
-   "row_key": "a26cc4d07fdaa2ab",
-   "row_hash": "5f6ac8909442295d",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Kypranoros 13, Evi Building, Floor 2, Office 201, 1061 Nicosia, Cyprus",
-     "new": "Themistokli Dervi 48, Athienitis Centennial Building, Flat/Office 402, 1066 Nicosia, Cyprus"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "24/07/2026",
-     "new": "10/11/2026"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "40e129400285b083",
-   "entity_name": "VSMARKETS LTD",
-   "member_state": "CY",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "213800HP6KZ9XS1D1U57",
-   "row_key": "e1e2ff70c51c0353",
-   "row_hash": "aeb194f46d92107c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "b1da68ce8e4ad50d",
-   "entity_name": "Raiffeisenbank Landshuter Land eG",
-   "member_state": "DE",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "5299008B0QO7XEHUSF18",
-   "row_key": "0aab2950288b6e42",
-   "row_hash": "839d9273e9be4016",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "424e0241c97b8c5a",
-   "entity_name": "VR-Bank Passau eG",
-   "member_state": "DE",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "529900C850VGJ80C6E84",
-   "row_key": "c1da2dc75fb1e7cb",
-   "row_hash": "2a0836e06956bff4",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "b9c84101390cf128",
-   "entity_name": "Volksbank Erft eG",
-   "member_state": "DE",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "529900U7HFGPGXW9JB86",
-   "row_key": "dcb53f0e9295a0b0",
-   "row_hash": "329316b89d980ac6",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "a5c8df3d77dc9093",
-   "entity_name": "Volksbank Ettlingen eG",
-   "member_state": "DE",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "529900AOT7DX392W5U75",
-   "row_key": "480be2361d980939",
-   "row_hash": "004ba1e6c35e5c6c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "697f41cb996d8070",
-   "entity_name": "Raiffeisenbank Aresing-Gerolsbach eG",
-   "member_state": "DE",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "529900S90ZQ3HED40876",
-   "row_key": "708ba854cd0a72d9",
-   "row_hash": "36fb339194fb801b",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "285bb6aac273ed57",
-   "entity_name": "CAIXABANK S.A.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "7CUNS533WID6K7DGFI87",
-   "row_key": "1aefeb4459d90509",
-   "row_hash": "c5848e7417fa6fc4",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Pintor Sorolla 2-4. 46002 Valencia",
-     "new": "Pintor Sorolla 2-4. 46002 Valencia."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "bc97325847c24d22",
-   "entity_name": "DUE NETWORK S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "89450026TTLUZJV1XM36",
-   "row_key": "afdb29374697d282",
-   "row_hash": "fa9bbf5052ddafe6",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Paseo de la Castellana 257 Torre Sur 1.  28046  Madrid",
-     "new": "Paseo de la Castellana 257 Torre Sur 1.  28046  Madrid."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "4d7e3974706a1113",
-   "entity_name": "CROSSMINT EUROPE S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "959800B6XCG14MKLTJ51",
-   "row_key": "0d766b44e8f48614",
-   "row_hash": "506bec8c501cd625",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Calle Villalar 7. Bajo Izda 28001 Madrid",
-     "new": "Calle Villalar 7. Bajo Izda 28001 Madrid."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "22aa1e0f26344f27",
-   "entity_name": "CRIPTAN TRADE S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "959800AZN23P7F30C189",
-   "row_key": "553398736cd7fbd2",
-   "row_hash": "a85af048d35f4f18",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Calle Almirante Cadarso 26 46005 Valencia",
-     "new": "Calle Almirante Cadarso 26 46005 Valencia."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "273e1f670a1c8ec7",
-   "entity_name": "MINOS GLOBAL S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "959800U0R44NN5DJC930",
-   "row_key": "41a5974be854e14b",
-   "row_hash": "b33368095b455e78",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Calle Maudes 51 planta 8 28003 Madrid",
-     "new": "Calle Maudes 51 planta 8 28003 Madrid."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "279ec93f50b6bb59",
-   "entity_name": "PROSEGUR CUSTODIA DE ACTIVOS DIGITALES S.L.U.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "59800G0P3PV13KLX615",
-   "row_key": "973084850e048847",
-   "row_hash": "61517d80b066177d",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Calle Herberto Gut 12 Madrid 28007",
-     "new": "Calle Herberto Gut 12 Madrid 28007."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "c43f74e9c3983154",
-   "entity_name": "FINTECH PAYMENTS PSC S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "549300746K71T6YJCV41",
-   "row_key": "73aa4aff36424e2a",
-   "row_hash": "932fa844610631cf",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Calle San Juan de Ortega num. 10 esc 1 puerta B local Correoslabs. 28050 Madrid",
-     "new": "Calle San Juan de Ortega num. 10 esc 1 puerta B local Correoslabs. 28050 Madrid."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "6a7c809348f47711",
-   "entity_name": "PRAKMA MARKETS S.L.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address)",
-   "record_version": 2,
-   "lei": "959800BLRZ4Z36U5HK79",
-   "row_key": "118351083eef3c52",
-   "row_hash": "ef929360099a0ae7",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Carrer de Joan d Austria 126  5º 2ª. 08018 Barcelona",
-     "new": "Carrer de Joan d Austria 126  5º 2ª. 08018 Barcelona."
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "978354265c146f0a",
-   "entity_name": "ABANCA CORPORACION BANCARIA, S.A.",
-   "member_state": "ES",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "54930056IRBXK0Q1FP96",
-   "row_key": "00fcd806a3716a0b",
-   "row_hash": "333682cd14f8f6cd",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "69c07c3d12036396",
-   "entity_name": "Tiwala Solutions Korlátolt Felelősségű Társaság",
-   "member_state": "HU",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "984500B702FE8F637752",
-   "row_key": "04fd89a2536a2bec",
-   "row_hash": "47f597ac5f44d1b4",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "49152afec6e5fe49",
-   "entity_name": "Robinhood Europe, UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ae_lei_name, ae_address, ac_serviceCode, ac_serviceCode_cou, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "254900GTP4UXQO1UMI36",
-   "row_key": "f8ca766ad214cd9e",
-   "row_hash": "633b958f51ed5ac0",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_lei_name",
-     "old": "Robinhood Europe UAB",
-     "new": "Robinhood Europe, UAB"
-    },
-    {
-     "field": "ae_address",
-     "old": "Konstitucijos st. 21A, 08130, Vilnius, Lithuania",
-     "new": "Konstitucijos pr. 21A, 08130, Vilnius, Lithuania"
-    },
-    {
-     "field": "ac_serviceCode",
-     "old": "a. providing custody and administration of crypto-assets on behalf of clients | e. execution of orders for crypto-assets on behalf of clients | g. reception and transmission of orders for crypto-assets on behalf of clients | j. providing transfer services for crypto-assets on behalf of clients",
-     "new": "a. providing custody and administration of crypto-assets on behalf of clients|e. execution of orders for crypto-assets on behalf of clients|g. reception and transmission of orders for crypto-assets on behalf of clients|j. providing transfer services for crypto-assets on behalf of clients"
-    },
-    {
-     "field": "ac_serviceCode_cou",
-     "old": "AT | BE | BG | CY | CZ | DE | DK | EE | ES | FI | FR | GR | HR | HU | IE | IS | IT | LI | LU | LV | MT | NL | NO | PL | PT | RO | SE | SI | SK",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
-    },
-    {
-     "field": "ac_comments",
-     "old": "",
-     "new": "Entity has MiFID II, CASP and PSD2 licences (only for operations with EMTs)"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "19023d73f3e06d6a",
-   "entity_name": "UAB \"Decentralized\"",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ae_lei_name, ae_address, ac_serviceCode, ac_serviceCode_cou, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "6488907MV9XAA08E4E40",
-   "row_key": "027004bc832364e0",
-   "row_hash": "0d936e276219ffc1",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_lei_name",
-     "old": "UAB Decentralized",
-     "new": "UAB \"Decentralized\""
-    },
-    {
-     "field": "ae_address",
-     "old": "Lvivo g. 37, Vilnius, 09307, Lithuania",
-     "new": "Lvivo g. 37, 09307, Vilnius, Lithuania"
-    },
-    {
-     "field": "ac_serviceCode",
-     "old": "a. providing custody and administration of crypto-assets on behalf of clients | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets | j. providing transfer services for crypto-assets on behalf of clients",
-     "new": "a. providing custody and administration of crypto-assets on behalf of clients|c. exchange of crypto-assets for funds|d. exchange of crypto-assets for other crypto-assets|j. providing transfer services for crypto-assets on behalf of clients"
-    },
-    {
-     "field": "ac_serviceCode_cou",
-     "old": "AT | BE | BG | CY | CZ | DE | DK | EE | ES | FI | FR | GR | HR | HU | IE | IS | IT | LI | LU | LV | MT | NL | NO | PL | PT | RO | SE | SI | SK",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
-    },
-    {
-     "field": "ac_comments",
-     "old": "",
-     "new": "Entity has CASP and PSD2 licences (only for operations with EMTs)"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "4c6eb5d09ec0a5df",
-   "entity_name": "Nuvei Liquidity UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ae_address, ac_serviceCode, ac_serviceCode_cou, ac_comments, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "894500IY99QLL9M0SR28",
-   "row_key": "4cdfd118ebfaa885",
-   "row_hash": "a53406532ef4588f",
-   "subtypes": [
-    "comments_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "Simplex",
-     "new": "Simplex / Nuvei"
-    },
-    {
-     "field": "ae_address",
-     "old": "Lvivo g. 37, Vilnius, 09307, Lithuania",
-     "new": "Lvivo g. 37, 09307, Vilnius, Lithuania"
-    },
-    {
-     "field": "ac_serviceCode",
-     "old": "a. providing custody and administration of crypto-assets on behalf of clients | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets | j. providing transfer services for crypto-assets on behalf of clients",
-     "new": "a. providing custody and administration of crypto-assets on behalf of clients|c. exchange of crypto-assets for funds|d. exchange of crypto-assets for other crypto-assets|j. providing transfer services for crypto-assets on behalf of clients"
-    },
-    {
-     "field": "ac_serviceCode_cou",
-     "old": "AT | BE | BG | CY | CZ | DE | DK | EE | ES | FI | FR | GR | HR | HU | IE | IS | IT | LI | LU | LV | MT | NL | NO | PL | PT | RO | SE | SI | SK",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
-    },
-    {
-     "field": "ac_comments",
-     "old": "",
-     "new": "Entity has CASP and PSD2 licences (only for operations with EMTs)"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "fa7cc7ff437fa823",
-   "entity_name": "UAB Micar assets",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ae_address, ae_website, ac_serviceCode, ac_serviceCode_cou, ac_lastupdate, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "894500R6HJP62BZX4M89",
-   "row_key": "6227dfaeb4a0b1d5",
-   "row_hash": "2588e8edfd10b743",
-   "subtypes": [
-    "service_countries_added",
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "Myriad Capital",
-     "new": "Micar Assets"
-    },
-    {
-     "field": "ae_address",
-     "old": "J. Savickio g. 4-7, Vilnius, 01108, Lithuania",
-     "new": "J. Savickio g. 4-7,  01108, Vilnius, Lithuania"
-    },
-    {
-     "field": "ae_website",
-     "old": "https://myriadcapital.lt",
-     "new": "https://micarassets.com"
-    },
-    {
-     "field": "ac_serviceCode",
-     "old": "a. providing custody and administration of crypto-assets on behalf of clients | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets | e. execution of orders for crypto-assets on behalf of clients | g. reception and transmission of orders for crypto-assets on behalf of clients | j. providing transfer services for crypto-assets on behalf of clients",
-     "new": "a. providing custody and administration of crypto-assets on behalf of clients|c. exchange of crypto-assets for funds|d. exchange of crypto-assets for other crypto-assets|e. execution of orders for crypto-assets on behalf of clients|g. reception and transmission of orders for crypto-assets on behalf of clients|j. providing transfer services for crypto-assets on behalf of clients"
-    },
-    {
-     "field": "ac_serviceCode_cou",
-     "old": "",
-     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|ES|FI|FR|GR|HR|HU|IE|IS|IT|LI|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "",
-     "new": "10/11/2026"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 63 - CASP authorisation"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "db8987d0a6cfce76",
-   "entity_name": "Newrails, UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ac_legal_basis)",
-   "record_version": 2,
-   "lei": "875500ONK4E5XGIP7O24",
-   "row_key": "d7a3756cdd7f25e2",
-   "row_hash": "3789a52725add291",
-   "subtypes": [],
-   "changed_fields": [
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 60 - Notification"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "a9161f937b66d2e3",
-   "entity_name": "UAB BLUE EMI LT",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "register row content changed (ae_commercial_name, ac_lastupdate, ac_legal_basis)",
-   "record_version": 2,
-   "lei": "254900XFMACGD0L7AI73",
-   "row_key": "a314ec555b031503",
-   "row_hash": "e0014e403003a0f3",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_commercial_name",
-     "old": "BLUE EMI",
-     "new": "BLUE EMI / Checkout.com"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "26/03/2026",
-     "new": "10/11/2026"
-    },
-    {
-     "field": "ac_legal_basis",
-     "old": "",
-     "new": "Article 60 - Notification"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "added",
-   "entry_id": "7a902247c6be655d",
-   "entity_name": "UAB DriveWealth Europe",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "894500HTR904ROVYPH84",
-   "row_key": "6408145ae03821d1",
-   "row_hash": "ed65f6802d9de587",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "casps",
-   "change": "changed",
-   "entry_id": "70a282057b7c9a76",
-   "entity_name": "FINTECH SK s. r. o.",
-   "member_state": "SK",
-   "wp_url": "",
-   "detail": "register row content changed (ae_address, ac_lastupdate)",
-   "record_version": 2,
-   "lei": "31570000GC0U68O6PA08",
-   "row_key": "9c9a87dbfc9a8099",
-   "row_hash": "f162bbad77af7620",
-   "subtypes": [
-    "last_update_changed"
-   ],
-   "changed_fields": [
-    {
-     "field": "ae_address",
-     "old": "Gen. Svobodu 1, 911 08 Trenčín, Slovakia",
-     "new": "Cez ohrady 738/33 911 05 Trenčín, Slovakia"
-    },
-    {
-     "field": "ac_lastupdate",
-     "old": "19/12/2025",
-     "new": "09/11/2026"
-    }
-   ]
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "15e37a0a8cf7e04c",
-   "entity_name": "TONWEX UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "894500P8WM0P9VCBYI09",
-   "row_key": "2fabe0cb85f76668",
-   "row_hash": "1c19d9d15538b1d7",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "025fdaaad803ae60",
-   "entity_name": "Blocknet Finance UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "6aad675982a1ff95",
-   "row_hash": "efedd6c5a9149c60",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "98079013e5761f86",
-   "entity_name": "UAB SwiftHorizon",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "894500NEDIAHQSAMPI59",
-   "row_key": "f55ebaac07c234f2",
-   "row_hash": "7e495a57b83cb197",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "71819bb03a2a75b7",
-   "entity_name": "Flipchain UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "9845009DC2IB0EV1D425",
-   "row_key": "5771b5aa6442e588",
-   "row_hash": "dbcd407eb7f2e46c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "a74e972f7c308e13",
-   "entity_name": "UAB \"E-gates\"",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "12e656dc0593b763",
-   "row_hash": "25ec046983997e1c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "c13805febf76dce2",
-   "entity_name": "Coailray UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "efa78bc903685a7a",
-   "row_hash": "aaf6c68b28e94d34",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "9036d75eddb44cd0",
-   "entity_name": "Bitstore Europe UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "afc04eaaa3794740",
-   "row_hash": "36ac4d38732f47f2",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "a3d0f8d80a6f4a6a",
-   "entity_name": "UAB Veetrblox",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "f16eb9ceb0863ae9",
-   "row_hash": "919110c3ccfb3a6c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "a9155f53e0d77f3f",
-   "entity_name": "MultiExchange UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "987e44ee79d5ba2f",
-   "row_hash": "fe70bc4940b8e173",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "a3b6a2849b878195",
-   "entity_name": "UAB \"Sapion Solution\"",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "24cb27474b2a626d",
-   "row_hash": "175b2322f922c0ef",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "239eda9991aecb5a",
-   "entity_name": "UAB \"Coincierge holdings\"",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "d1222d1bd9c8b9b4",
-   "row_hash": "5c7b9050cab43e38",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "79748c786f568611",
-   "entity_name": "Liq Finance UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "0ff7cf31e4354d41",
-   "row_hash": "2b48729e9a3670fe",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "7d25246f816d35da",
-   "entity_name": "UAB IO Ready",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "3887f1e10991a618",
-   "row_hash": "7a4e35f28554a2fe",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "b7fddfdcbcc48630",
-   "entity_name": "Orange stream UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "06e80507835d4050",
-   "row_hash": "19f3108d339b6b4c",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "473617ab4dbaeb3a",
-   "entity_name": "FundFy Investment Club UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "8945004KA01ECR292U16",
-   "row_key": "e321f70a79a13e6a",
-   "row_hash": "f4e00bb19cbaaa15",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "45fc225c925ce22d",
-   "entity_name": "UAB \"Unich Global\"",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "d6dc0c05348a6c2b",
-   "row_hash": "dc2b0412d8178d00",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "4e9a0b66e816bf45",
-   "entity_name": "HUMB UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "984500DI4B9F1D0E0446",
-   "row_key": "6a0202f32f3b68b8",
-   "row_hash": "23f8c13fe316fa50",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "505a9036c65083e9",
-   "entity_name": "Cvetpay UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "6699745c9465b116",
-   "row_hash": "ca754cacd1ee0d3a",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "5cead46ff68dce97",
-   "entity_name": "Wct pay UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "fec79e7ee2855384",
-   "row_hash": "d8670388b2d0e0c3",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "a894c4f8cc632eaf",
-   "entity_name": "GoFin Technology UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "cde12545387ecc99",
-   "row_hash": "9c07f22c0828f0c2",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "0023d8634945300c",
-   "entity_name": "Euchanges UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "901b2d2afe7a1400",
-   "row_hash": "490534a31e33d958",
-   "subtypes": [],
-   "changed_fields": []
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "register_slug": "ncasp",
-   "change": "added",
-   "entry_id": "cb92e1c037a76cb4",
-   "entity_name": "Beaver Dealer UAB",
-   "member_state": "LT",
-   "wp_url": "",
-   "detail": "",
-   "record_version": 2,
-   "lei": "",
-   "row_key": "3dc074422c35a88c",
-   "row_hash": "72234ed39d845306",
-   "subtypes": [],
-   "changed_fields": []
-  },
   {
    "snapshot_date": "2026-11-16",
    "register_slug": "ncasp",
@@ -4167,6 +2998,1109 @@
    "row_hash": "4e030a93caefa3dc",
    "subtypes": [],
    "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "changed",
+   "entry_id": "0de43159d5886697",
+   "entity_name": "Biogena GmbH & Co KG",
+   "member_state": "AT",
+   "wp_url": "www.biogena.com/biox",
+   "detail": "register row content changed (wp_lastupdate)",
+   "record_version": 2,
+   "lei": "52990050KC7YUM8VD941",
+   "row_key": "89aaf6c6d74d10fc",
+   "row_hash": "fcefe27f57cb59dd",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "wp_lastupdate",
+     "old": "27/10/2026",
+     "new": "22/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "106d39b02b197b15",
+   "entity_name": "Crypto Risk Metrics GmbH",
+   "member_state": "DE",
+   "wp_url": "https://white-paper.crypto-risk-metrics.com/en/redstone-ffg-7m4589pkm/index.html",
+   "detail": "",
+   "record_version": 2,
+   "lei": "39120077M9TG0O1FE242",
+   "row_key": "bec6a893410d3aec",
+   "row_hash": "7b1ff49925f100e7",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "changed",
+   "entry_id": "d42becdae9c86f6d",
+   "entity_name": "Leondra GmbH",
+   "member_state": "DE",
+   "wp_url": "https://www.leondrino.com/xleopre-de/",
+   "detail": "register row content changed (wp_lastupdate)",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "7d99902fa6765944",
+   "row_hash": "667723de4d71afba",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "wp_lastupdate",
+     "old": "07/09/2026",
+     "new": "21/11/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "e41683b892ab34fe",
+   "entity_name": "Polygreen UG",
+   "member_state": "DE",
+   "wp_url": "https://polygreen.io/documents",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900ZI9XU1D7ZGV497",
+   "row_key": "7b30d27f9e0ec9b7",
+   "row_hash": "7a38a20146471f04",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "5bb44ff1df20b28f",
+   "entity_name": "TCG-VAULT",
+   "member_state": "FR",
+   "wp_url": "https://www.tcg-vault.io/livre-blanc-mica",
+   "detail": "",
+   "record_version": 2,
+   "lei": "969500KK0TSBYUUU4J76",
+   "row_key": "8fc565b945872a5d",
+   "row_hash": "db4cb0cb2a2b1329",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "23957fd5e46207b6",
+   "entity_name": "Ultima Liquiditas JE Ltd.",
+   "member_state": "IE",
+   "wp_url": "https://docs.jumper.xyz/jump-crypto-asset-white-paper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "984500E0LJ1003E4C014",
+   "row_key": "41ccad4e1cbb81a7",
+   "row_hash": "115106044f9fbb64",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "f53fc3aecda30945",
+   "entity_name": "ELOOP Foundation",
+   "member_state": "IE",
+   "wp_url": "https://teneo-protocol.ai/mica",
+   "detail": "",
+   "record_version": 2,
+   "lei": "5067001BCEA379JX0923",
+   "row_key": "c183c5e0b94d0fb6",
+   "row_hash": "ee13a005754a8e76",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "7c278aa806a185b6",
+   "entity_name": "XINFIN FINTECH PTE. LTD.",
+   "member_state": "IE",
+   "wp_url": "https://xinfin.org/docs/xdc-mica-whitepaper-v2/XDC-viewer.xhtml",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "469e126adb7fc903",
+   "row_hash": "3082e180e7d516a8",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "ffc0e729da1f892a",
+   "entity_name": "XINFIN FINTECH PTE. LTD.",
+   "member_state": "IE",
+   "wp_url": "https://drive.google.com/file/d/1PsKMEVPUssl2NpnrQSTAe2z0RIiGk1i5/view?usp=sharing",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "26134b753b7f4072",
+   "row_hash": "c3b2a5227f2a22f6",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "950862ec79442651",
+   "entity_name": "Polygon Labs Services (Switzerland) AG",
+   "member_state": "IE",
+   "wp_url": "https://polygon.technology/pol-micar-whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "f7116fd9ec2f5397",
+   "row_hash": "4e61e54e9d397ac0",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "d767139304d9a0a8",
+   "entity_name": "Fortune Labs Limited",
+   "member_state": "IE",
+   "wp_url": "https://docs.fortuneprotocol.io/MiCAR-Whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900U1W1CNJ00D8W81",
+   "row_key": "d6c129e00622b5e6",
+   "row_hash": "3da57bd2e5149625",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "7cb5937231795120",
+   "entity_name": "Reasoon Limited",
+   "member_state": "IE",
+   "wp_url": "https://zec.eunice.ai/mica_whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JZ7E8VPYLRTB37",
+   "row_key": "7c28dbc0f35babad",
+   "row_hash": "4d29e0086cb12cad",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "61f7ebaabc03bd13",
+   "entity_name": "Reasoon Limited",
+   "member_state": "IE",
+   "wp_url": "https://pyth.eunice.ai/mica_whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JZ7E8VPYLRTB37",
+   "row_key": "f8eb0fc98174fbbf",
+   "row_hash": "66e50af8f47d9954",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "e668999b80dd9e12",
+   "entity_name": "Reasoon Limited",
+   "member_state": "IE",
+   "wp_url": "https://fet.eunice.ai/mica_whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JZ7E8VPYLRTB37",
+   "row_key": "1e8df037ee49984f",
+   "row_hash": "37151e7e921376ba",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "8eee8132993a7d10",
+   "entity_name": "Reasoon Limited",
+   "member_state": "IE",
+   "wp_url": "https://xcn.eunice.ai/mica_whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JZ7E8VPYLRTB37",
+   "row_key": "f87ace3d9d952dd9",
+   "row_hash": "cd453b20b1009609",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "45f9489a72a4279e",
+   "entity_name": "Reasoon Limited",
+   "member_state": "IE",
+   "wp_url": "https://gno.eunice.ai/mica_whitepaper",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JZ7E8VPYLRTB37",
+   "row_key": "4b963724919be8d1",
+   "row_hash": "09433fcff2eb2799",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "eede90befec4977a",
+   "entity_name": "Bitstamp Europe S.A.",
+   "member_state": "LU",
+   "wp_url": "https://assets.bitstamp.net/docs/whitepaper/CRO.xhtml",
+   "detail": "",
+   "record_version": 2,
+   "lei": "549300XIBGTJ0PLIEO72",
+   "row_key": "063d6d4977474641",
+   "row_hash": "8f5e0d0309dcbd16",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "changed",
+   "entry_id": "e6618c077ab9cf08",
+   "entity_name": "Not Multiverse Ltd",
+   "member_state": "LV",
+   "wp_url": "https://almanak.co/almanak-mica-wp-v3.pdf",
+   "detail": "register row content changed (ae_lei_name_casp, ae_offerCode_cou, ae_DTI_FFG, ae_DTI, wp_comments)",
+   "record_version": 2,
+   "lei": "9845003D98SCC2851458",
+   "row_key": "dc3a32f072e85440",
+   "row_hash": "22275e3d6ac0eb91",
+   "subtypes": [
+    "offer_countries_added",
+    "comments_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_lei_name_casp",
+     "old": "Not Multiverse Ltd",
+     "new": "Payward Europe Solutions Limited"
+    },
+    {
+     "field": "ae_offerCode_cou",
+     "old": "AT|BE|BG|HR|CY|CZ|DK|EE|FI|FR|DE|GR|HU|IE|IT|LV|LT|LU|MT|NL|PL|PT|RO|SK|SI|ES|SE",
+     "new": "AT|BE|BG|HR|CY|CZ|DK|EE|FI|FR|DE|GR|HU|IS|IE|IT|LV|LI|LT|LU|MT|NL|NO|PL|PT|RO|SK|SI|ES|SE"
+    },
+    {
+     "field": "ae_DTI_FFG",
+     "old": "GQ7CR80MW",
+     "new": ""
+    },
+    {
+     "field": "ae_DTI",
+     "old": "TF8CJD1Z5",
+     "new": ""
+    },
+    {
+     "field": "wp_comments",
+     "old": "The White Paper has been updated to remove certain planned token functionalities and roadmap features, clarify its language, align its format with applicable MiCA requirements, and disclose the issuer’s intended liquidation, the phased discontinuation of the project, and the potential impact on the token.",
+     "new": "V2: The White Paper has been updated to remove certain planned token functionalities and roadmap features, clarify its language, align its format with applicable MiCA requirements, and disclose the issuer’s intended liquidation, the phased discontinuation of the project, and the potential impact on the token."
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "8c0c602b681d7332",
+   "entity_name": "Zee World Association",
+   "member_state": "LV",
+   "wp_url": "https://cdn.forest.inc/docs/whitepaper.pdf",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845005F76AH62C50F11",
+   "row_key": "749fcd5e9716fe6c",
+   "row_hash": "3a9616ee1e134b77",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "7f945aa7ca2e3850",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "https://data.blockben.com/whitepaper/docs.html",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "8af73d61b1d314aa",
+   "row_hash": "d9c7246662add973",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "7f945aa7ca2e3850",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "https://data.blockben.com/whitepaper/docs.html",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "324ee6e829aabefd",
+   "row_hash": "373a53e4e3cf2eee",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "7f945aa7ca2e3850",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "https://data.blockben.com/whitepaper/docs.html",
+   "detail": "",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "5b711f6b05e0fcfc",
+   "row_hash": "704a65292a1d403c",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "6b27c9df3612c031",
+   "entity_name": "Veranta Foundation",
+   "member_state": "NL",
+   "wp_url": "https://veranta.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845000AB97DC4967D51",
+   "row_key": "e6f89c8956a5df15",
+   "row_hash": "bc01a784ccf897b4",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "3de95b7f8943ac35",
+   "entity_name": "JBOTICS S.A.",
+   "member_state": "NL",
+   "wp_url": "https://perptools.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845003AI62B0A808927",
+   "row_key": "c77fc2c5f252a6fd",
+   "row_hash": "ffd7999ec694d19e",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "added",
+   "entry_id": "dbe0b9bfb91a75f8",
+   "entity_name": "Debit AI Ltd",
+   "member_state": "NL",
+   "wp_url": "https://debit.micarwhitepapers.eu",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9845008EDA461C81G013",
+   "row_key": "1922271b1c99dcb7",
+   "row_hash": "b7ac9d527c4ccc1d",
+   "subtypes": [
+    "modification_noted"
+   ],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "629cab613aaab638",
+   "entity_name": "Ultima Liquiditas JE Ltd.",
+   "member_state": "IE",
+   "wp_url": "https://jumper.xyz/it",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "984500E0LJ1003E4C014",
+   "row_key": "4c2fca786a9e4035",
+   "row_hash": "126698df79e05bbc",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "3808e08916ca3106",
+   "entity_name": "Not Multiverse Ltd",
+   "member_state": "LV",
+   "wp_url": "https://almanak.co/almanak-mica-wp.pdf",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "300ecc1cbc9d1221",
+   "row_hash": "784222517d3c3884",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "495f4077ffa17acc",
+   "entity_name": "Zee World Association",
+   "member_state": "LV",
+   "wp_url": "https://cdn.forest.inc/docs/whitepaper.pdf",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "74c12f5210294439",
+   "row_hash": "8508c6d6dacf2fc8",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "e851c7ca7872135f",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "https://blockben.com/en/products/holoverz",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "84cd5243b3bb2661",
+   "row_hash": "9a4540863fb9a6e0",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "fe22a1aacf07f2a3",
+   "entity_name": "BlockBen SIA",
+   "member_state": "LV",
+   "wp_url": "https://vendomatiq.com/tico/whitepaper.pdf",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "254900BBV7FA7LUG5913",
+   "row_key": "75802990afe3b1f5",
+   "row_hash": "954b6f93436e1f3e",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "other-wp",
+   "change": "missing",
+   "entry_id": "d06854024b1f20e2",
+   "entity_name": "Avantis Foundation",
+   "member_state": "NL",
+   "wp_url": "https://www.avantisfi.com/static/micar-outline.pdf",
+   "detail": "not in this export; recorded as removed if the next export also lacks it",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "7034fe512d7c5d4b",
+   "row_hash": "9fad954d7a52eb27",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "emt-wp",
+   "change": "changed",
+   "entry_id": "d60ff00215189257",
+   "entity_name": "SALVUS",
+   "member_state": "FR",
+   "wp_url": "https://schuman.io/wp-content/uploads/EUROP-White-Paper.pdf",
+   "detail": "register row content changed (ae_commercial_name, ae_address, wp_lastupdate)",
+   "record_version": 2,
+   "lei": "969500SGAEBRXYUAJ739",
+   "row_key": "49241a89ababfda4",
+   "row_hash": "ee371d6fb06d4d8f",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_commercial_name",
+     "old": "",
+     "new": "Schuman Financial"
+    },
+    {
+     "field": "ae_address",
+     "old": "9 Rue du Quatre Septembre, 75002 PARIS",
+     "new": "69 boulevard Haussmann, 75008 Paris, France"
+    },
+    {
+     "field": "wp_lastupdate",
+     "old": "23/03/2026",
+     "new": "27/11/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "ebc7661487f81fec",
+   "entity_name": "MEGE zweite GmbH",
+   "member_state": "AT",
+   "wp_url": "",
+   "detail": "register row content changed (ae_website, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "984500G149054BADD925",
+   "row_key": "5575e8fb173a5993",
+   "row_hash": "5758bd2ca3a0a898",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_website",
+     "old": "https://www.bingx.eu",
+     "new": "https://www.bingx.eu (not yet operational)"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "23/10/2026",
+     "new": "21/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "c2539a0e57002880",
+   "entity_name": "Bitget EU GmbH",
+   "member_state": "AT",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900K171H9MPC51120",
+   "row_key": "c99ea47793a4be9d",
+   "row_hash": "88ba203fe21e5c6e",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "919894a9745b4666",
+   "entity_name": "Belayer ООD",
+   "member_state": "BG",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "64882N0ABXS71817AI18",
+   "row_key": "0dbb1399cff6bb15",
+   "row_hash": "57fee9b985c30d6b",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "BG",
+     "new": "AT | BE | BG | CY | CZ | DE | DK | EE | ES | FI | FR | GR | HR | HU | IE | IT | LT | LU | LV | MT | NL | PL | PT | RO | SE | SI | SK"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "28/04/2026",
+     "new": "22/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "7c4b76ffc3a89ec9",
+   "entity_name": "Revolut Digital Assets (Europe) Ltd",
+   "member_state": "CY",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "549300ET4IUR6RCZOL84",
+   "row_key": "c81d6c57e1228644",
+   "row_hash": "5e09c54734c84dcb",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "AT|BE|BG|CY|CZ|DE|DK|EE|EL|ES|FI|FR|HR|IE|IS|IT|LI|LT|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK",
+     "new": "AT|BE|BG|CY|CZ|DE|DK|EE|EL|ES|FI|FR|HR |HU |IE|IS|IT|LI|LT|LU|LV|MT|NL|NO|PL|PT|RO|SE|SI|SK"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "21/05/2026",
+     "new": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "93c322f5300fbd85",
+   "entity_name": "COMPLYCRYPTO DEPOSITORY EU LIMITED",
+   "member_state": "CY",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "254900J8O1555O3B2T92",
+   "row_key": "d46d57be92f9e5fc",
+   "row_hash": "2ec1d627ad221bd2",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "CY",
+     "new": "AT | BE | BG | CY | CZ | DE | DK | EE | EL | ES | FI | FR | GR | HR | HU | IE |IS | IT | LI | LT | LU | LV | MT | NL | NO | PL | PT | RO | SE | SI | SK"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "15/07/2026",
+     "new": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "8a0f25abd8c1ed41",
+   "entity_name": "HRK LUNIS AG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900TPGTVU8EHK2750",
+   "row_key": "0d240ef78c04a9bb",
+   "row_hash": "a7378fae47e04e08",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "5b2d62582aebb780",
+   "entity_name": "Volksbank Bad Salzuflen eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900AYWQ6YJFL4WK91",
+   "row_key": "d7400cb3989b4027",
+   "row_hash": "9869d316b9e2fa4b",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "1ccf4262ae965b2d",
+   "entity_name": "Sparkasse KölnBonn",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "5299001ADI8FLGT0GU28",
+   "row_key": "f827e2c05d78c84b",
+   "row_hash": "aa6151c67bfa4c21",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "f900f73f10e23a27",
+   "entity_name": "Raiffeisenbank eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "5299000AFYN2KIDKYP77",
+   "row_key": "2606d35ab300e1b2",
+   "row_hash": "e70b256fc2e7b9d1",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "fdc674d7660ee081",
+   "entity_name": "VR-Bank Mitte eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900Y1AW7UA055TW89",
+   "row_key": "23f8a2b74572b216",
+   "row_hash": "a112bfb3756a1538",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "3e5033b3d47812bc",
+   "entity_name": "Volksbank Schermbeck eG",
+   "member_state": "DE",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "529900ZCSB2NXEMMW107",
+   "row_key": "7385af87cc66f84c",
+   "row_hash": "ebb5209bc0868e31",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "459fda9c3d9ae8db",
+   "entity_name": "CECABANK S.A.",
+   "member_state": "ES",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou)",
+   "record_version": 2,
+   "lei": "549300CQ9NLEHMRCU505",
+   "row_key": "5324cf325de5a411",
+   "row_hash": "90f029602699cc30",
+   "subtypes": [
+    "service_countries_added"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "ES",
+     "new": "ES|IE|LU|PT"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "f8d3bba243dd6934",
+   "entity_name": "BIT BASE S.L.",
+   "member_state": "ES",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "959800WLXH5KKCUFVT52",
+   "row_key": "2bdf25c5637e84b7",
+   "row_hash": "4543a819b02b564b",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "ES",
+     "new": "ES|AT|DE|RO"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "30/11/2026",
+     "new": "18/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "584c895e4e2ea36f",
+   "entity_name": "BOURSORAMA SA",
+   "member_state": "FR",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "9695003SJ7Z9C9HIGV14",
+   "row_key": "5205636856eb6654",
+   "row_hash": "bde93cd3e5a74356",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "69e3e5cf145b035b",
+   "entity_name": "ARKEA DIRECT BANK SA",
+   "member_state": "FR",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "969500EYUH381IUM2589",
+   "row_key": "3ebcfeb964ec9df7",
+   "row_hash": "0873311ec9b139fc",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "b20b12f7f16387e4",
+   "entity_name": "Bitcoin Suisse (Europe) AG",
+   "member_state": "LI",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode_cou, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "5067009TZLDD94Q3W662",
+   "row_key": "3f9d9ac5e95989c7",
+   "row_hash": "d6962d6e3b136ffa",
+   "subtypes": [
+    "service_countries_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode_cou",
+     "old": "AT | BE | CY | CZ | DE | DK | ES | FI | FR | GR | HR | IE | IS | IT | LI | LU | NL | NO | PT | RO | SE | SI | SK",
+     "new": "AT | BE | BG | CY | CZ | DE | DK | EE | ES | FI | FR | GR | HR | HU | IE | IS | IT | LI | LT | LU | LV | MT | NL | NO | PL | PT | RO | SE | SI | SK"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "24/08/2026",
+     "new": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "209c9272d805cc6b",
+   "entity_name": "SIA AlphaRoute",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ac_serviceCode, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "259400JCJJ78A4ZCXP93",
+   "row_key": "5674f425e129be34",
+   "row_hash": "dd50b8d71d92d32a",
+   "subtypes": [
+    "services_added",
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ac_serviceCode",
+     "old": "a. providing custody and administration of crypto-assets on behalf of clients | b. operation of a trading platform for crypto-assets | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets | f. placing of crypto-assets | j. providing transfer services for crypto-assets on behalf of clients",
+     "new": "a. providing custody and administration of crypto-assets on behalf of clients | b. operation of a trading platform for crypto-assets | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets | e. execution of orders for crypto-assets on behalf of clients |f. placing of crypto-assets | j. providing transfer services for crypto-assets on behalf of clients"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "26/06/2026",
+     "new": "15/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "70c994d6d673a5e5",
+   "entity_name": "Atrya Technologies SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "register row content changed (ae_website_platform)",
+   "record_version": 2,
+   "lei": "648800CZ0UN5M4WVZ402",
+   "row_key": "314a292824a6e33f",
+   "row_hash": "bd0e89ed20d81b9c",
+   "subtypes": [],
+   "changed_fields": [
+    {
+     "field": "ae_website_platform",
+     "old": "www.hansepay.de",
+     "new": ""
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "0c7a6faea42dcbcd",
+   "entity_name": "Payset, SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "648800JPPMVG3GEZTM74",
+   "row_key": "246633090a801454",
+   "row_hash": "902f368ed7fc01aa",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "added",
+   "entry_id": "d52165aa0f89a9ec",
+   "entity_name": "Autopay Europe SIA",
+   "member_state": "LV",
+   "wp_url": "",
+   "detail": "",
+   "record_version": 2,
+   "lei": "259400ES9KZ2TPBKUX43",
+   "row_key": "31036ca9e1b92ec6",
+   "row_hash": "5303f2c0b93db643",
+   "subtypes": [],
+   "changed_fields": []
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "casps",
+   "change": "changed",
+   "entry_id": "7dde7152f4d0d7f6",
+   "entity_name": "Amdax B.V.",
+   "member_state": "NL",
+   "wp_url": "",
+   "detail": "register row content changed (ae_address, ac_lastupdate)",
+   "record_version": 2,
+   "lei": "724500T7PFN30PF3ZQ87",
+   "row_key": "da5831b708cf0187",
+   "row_hash": "47eef6eb99e0dd4b",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_address",
+     "old": "Gustav Mahlerplein 45 - 1082MS Amsterdam - The Netherlands",
+     "new": "Herikerbergweg 181 - Unit 4.3 -1101 CN Amsterdam - The Netherlands"
+    },
+    {
+     "field": "ac_lastupdate",
+     "old": "02/11/2026",
+     "new": "22/12/2026"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "ncasp",
+   "change": "changed",
+   "entry_id": "c175634a9d073f78",
+   "entity_name": "MEXC Global",
+   "member_state": "NL",
+   "wp_url": "",
+   "detail": "register row content changed (ae_decision_date, ae_lastupdate)",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "2ea9abada4b917b3",
+   "row_hash": "0d269e444714309b",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_decision_date",
+     "old": "45916",
+     "new": "16/09/2025"
+    },
+    {
+     "field": "ae_lastupdate",
+     "old": "45925",
+     "new": "25/09/2025"
+    }
+   ]
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "register_slug": "ncasp",
+   "change": "changed",
+   "entry_id": "9421b9467ff9448b",
+   "entity_name": "LWEX",
+   "member_state": "SK",
+   "wp_url": "",
+   "detail": "register row content changed (ae_decision_date, ae_lastupdate)",
+   "record_version": 2,
+   "lei": "",
+   "row_key": "bbf1948b9d2af165",
+   "row_hash": "0e627f2822d80453",
+   "subtypes": [
+    "last_update_changed"
+   ],
+   "changed_fields": [
+    {
+     "field": "ae_decision_date",
+     "old": "45698",
+     "new": "10/02/2025"
+    },
+    {
+     "field": "ae_lastupdate",
+     "old": "45807",
+     "new": "30/05/2025"
+    }
+   ]
   }
  ]
 }

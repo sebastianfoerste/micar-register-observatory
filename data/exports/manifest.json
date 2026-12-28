@@ -1,32 +1,32 @@
 {
  "manifest_version": 1,
- "snapshot_date": "2026-12-21",
+ "snapshot_date": "2026-12-28",
  "base_url": "https://raw.githubusercontent.com/sebastianfoerste/micar-register-observatory/main/",
  "data_notice": "https://github.com/sebastianfoerste/micar-register-observatory/blob/main/DATA_NOTICE.md",
  "exports": [
   {
    "file": "data/exports/casps.csv",
-   "sha256": "3a56c33727b3fb97a59d62b3073d687d984a1db427cd3544c84f0903d5ce4e2a",
-   "bytes": 113028,
-   "rows": 430
+   "sha256": "dc7ccab9383baa9cb13df3cfda3d29f5280b04d517240ff5c238b4e9a8b93f62",
+   "bytes": 115556,
+   "rows": 441
   },
   {
    "file": "data/exports/ncasp.csv",
-   "sha256": "17553ef3c4662dca3199e08c4fb0b149720a2aba666ff73289c3006d0edd9e60",
-   "bytes": 49301,
+   "sha256": "6771ae4af623e17079384fb723eca99bc81da1c640b830456f467ae0ca6485ae",
+   "bytes": 49341,
    "rows": 221
   },
   {
    "file": "data/exports/whitepapers.csv",
-   "sha256": "21d2a8e741fc94719b39ef300a5e518bfa304fa0dba763f5d5627b0f27ed457a",
-   "bytes": 341388,
-   "rows": 1155
+   "sha256": "ffa26f798574cbc8c5fcbcd9bc479c1922ef1bd65f8b79d2330f99f9fd4e988f",
+   "bytes": 348133,
+   "rows": 1171
   },
   {
    "file": "data/exports/changes.csv",
-   "sha256": "5c95353a46ac122beb4588a7bb1e936ffc50aaa88c3b258f699641575aeac77b",
-   "bytes": 368659,
-   "rows": 2318
+   "sha256": "412434ce9b36a117d6b50756a2f621253ec1859a00af2404b7534455d9d81f62",
+   "bytes": 379162,
+   "rows": 2373
   }
  ],
  "snapshots": [
@@ -363,6 +363,20 @@
     "emt-wp": 51,
     "art-wp": 0,
     "casps": 430,
+    "ncasp": 221
+   }
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "file": "data/snapshots/2026-12-28.json",
+   "sha256": "bd7f0d716e5164783417af517758d3f3958096dcb1352c723ccf6417eae3af92",
+   "bytes": 3085915,
+   "rows": 1833,
+   "registers": {
+    "other-wp": 1120,
+    "emt-wp": 51,
+    "art-wp": 0,
+    "casps": 441,
     "ncasp": 221
    }
   }

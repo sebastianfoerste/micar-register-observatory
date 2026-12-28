@@ -2347,3 +2347,58 @@ Qivalis B.V.",NL,https://qivalis.eu/trust-center/white-paper,,,,2,004a824307908a
 2026-12-15,ncasp,added,c76cd99661dcbc1a,,Xrunpelyx,IT,,,,,2,524e5f2bb757275b,8f8f6f5694a9a6b0
 2026-12-15,ncasp,added,a19beb5b4762fc70,,Flex Market Option,IT,,,,,2,91e5d4f26aa832c3,162a6f0a81233ff9
 2026-12-21,casps,removed,a811c4c524d34be8,984500457TABOA3BZ224,Zap (Strike) Europe Limited,MT,,,,not in two consecutive exports (missing since 2026-12-15),2,bc98bea7c57640e0,4e030a93caefa3dc
+2026-12-28,other-wp,changed,0de43159d5886697,52990050KC7YUM8VD941,Biogena GmbH & Co KG,AT,www.biogena.com/biox,last_update_changed,wp_lastupdate,register row content changed (wp_lastupdate),2,89aaf6c6d74d10fc,fcefe27f57cb59dd
+2026-12-28,other-wp,added,106d39b02b197b15,39120077M9TG0O1FE242,Crypto Risk Metrics GmbH,DE,https://white-paper.crypto-risk-metrics.com/en/redstone-ffg-7m4589pkm/index.html,,,,2,bec6a893410d3aec,7b1ff49925f100e7
+2026-12-28,other-wp,changed,d42becdae9c86f6d,,Leondra GmbH,DE,https://www.leondrino.com/xleopre-de/,last_update_changed,wp_lastupdate,register row content changed (wp_lastupdate),2,7d99902fa6765944,667723de4d71afba
+2026-12-28,other-wp,added,e41683b892ab34fe,529900ZI9XU1D7ZGV497,Polygreen UG,DE,https://polygreen.io/documents,,,,2,7b30d27f9e0ec9b7,7a38a20146471f04
+2026-12-28,other-wp,added,5bb44ff1df20b28f,969500KK0TSBYUUU4J76,TCG-VAULT,FR,https://www.tcg-vault.io/livre-blanc-mica,modification_noted,,,2,8fc565b945872a5d,db4cb0cb2a2b1329
+2026-12-28,other-wp,added,23957fd5e46207b6,984500E0LJ1003E4C014,Ultima Liquiditas JE Ltd.,IE,https://docs.jumper.xyz/jump-crypto-asset-white-paper,,,,2,41ccad4e1cbb81a7,115106044f9fbb64
+2026-12-28,other-wp,added,f53fc3aecda30945,5067001BCEA379JX0923,ELOOP Foundation,IE,https://teneo-protocol.ai/mica,,,,2,c183c5e0b94d0fb6,ee13a005754a8e76
+2026-12-28,other-wp,added,7c278aa806a185b6,,XINFIN FINTECH PTE. LTD.,IE,https://xinfin.org/docs/xdc-mica-whitepaper-v2/XDC-viewer.xhtml,,,,2,469e126adb7fc903,3082e180e7d516a8
+2026-12-28,other-wp,added,ffc0e729da1f892a,,XINFIN FINTECH PTE. LTD.,IE,https://drive.google.com/file/d/1PsKMEVPUssl2NpnrQSTAe2z0RIiGk1i5/view?usp=sharing,,,,2,26134b753b7f4072,c3b2a5227f2a22f6
+2026-12-28,other-wp,added,950862ec79442651,,Polygon Labs Services (Switzerland) AG,IE,https://polygon.technology/pol-micar-whitepaper,,,,2,f7116fd9ec2f5397,4e61e54e9d397ac0
+2026-12-28,other-wp,added,d767139304d9a0a8,254900U1W1CNJ00D8W81,Fortune Labs Limited,IE,https://docs.fortuneprotocol.io/MiCAR-Whitepaper,,,,2,d6c129e00622b5e6,3da57bd2e5149625
+2026-12-28,other-wp,added,7cb5937231795120,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://zec.eunice.ai/mica_whitepaper,,,,2,7c28dbc0f35babad,4d29e0086cb12cad
+2026-12-28,other-wp,added,61f7ebaabc03bd13,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://pyth.eunice.ai/mica_whitepaper,,,,2,f8eb0fc98174fbbf,66e50af8f47d9954
+2026-12-28,other-wp,added,e668999b80dd9e12,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://fet.eunice.ai/mica_whitepaper,,,,2,1e8df037ee49984f,37151e7e921376ba
+2026-12-28,other-wp,added,8eee8132993a7d10,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://xcn.eunice.ai/mica_whitepaper,,,,2,f87ace3d9d952dd9,cd453b20b1009609
+2026-12-28,other-wp,added,45f9489a72a4279e,648800JZ7E8VPYLRTB37,Reasoon Limited,IE,https://gno.eunice.ai/mica_whitepaper,,,,2,4b963724919be8d1,09433fcff2eb2799
+2026-12-28,other-wp,added,eede90befec4977a,549300XIBGTJ0PLIEO72,Bitstamp Europe S.A.,LU,https://assets.bitstamp.net/docs/whitepaper/CRO.xhtml,,,,2,063d6d4977474641,8f5e0d0309dcbd16
+2026-12-28,other-wp,changed,e6618c077ab9cf08,9845003D98SCC2851458,Not Multiverse Ltd,LV,https://almanak.co/almanak-mica-wp-v3.pdf,offer_countries_added|comments_changed,ae_lei_name_casp|ae_offerCode_cou|ae_DTI_FFG|ae_DTI|wp_comments,"register row content changed (ae_lei_name_casp, ae_offerCode_cou, ae_DTI_FFG, ae_DTI, wp_comments)",2,dc3a32f072e85440,22275e3d6ac0eb91
+2026-12-28,other-wp,added,8c0c602b681d7332,9845005F76AH62C50F11,Zee World Association,LV,https://cdn.forest.inc/docs/whitepaper.pdf,,,,2,749fcd5e9716fe6c,3a9616ee1e134b77
+2026-12-28,other-wp,added,7f945aa7ca2e3850,254900BBV7FA7LUG5913,BlockBen SIA,LV,https://data.blockben.com/whitepaper/docs.html,modification_noted,,,2,8af73d61b1d314aa,d9c7246662add973
+2026-12-28,other-wp,added,7f945aa7ca2e3850,254900BBV7FA7LUG5913,BlockBen SIA,LV,https://data.blockben.com/whitepaper/docs.html,,,,2,324ee6e829aabefd,373a53e4e3cf2eee
+2026-12-28,other-wp,added,7f945aa7ca2e3850,254900BBV7FA7LUG5913,BlockBen SIA,LV,https://data.blockben.com/whitepaper/docs.html,,,,2,5b711f6b05e0fcfc,704a65292a1d403c
+2026-12-28,other-wp,added,6b27c9df3612c031,9845000AB97DC4967D51,Veranta Foundation,NL,https://veranta.micarwhitepapers.eu,modification_noted,,,2,e6f89c8956a5df15,bc01a784ccf897b4
+2026-12-28,other-wp,added,3de95b7f8943ac35,9845003AI62B0A808927,JBOTICS S.A.,NL,https://perptools.micarwhitepapers.eu,modification_noted,,,2,c77fc2c5f252a6fd,ffd7999ec694d19e
+2026-12-28,other-wp,added,dbe0b9bfb91a75f8,9845008EDA461C81G013,Debit AI Ltd,NL,https://debit.micarwhitepapers.eu,modification_noted,,,2,1922271b1c99dcb7,b7ac9d527c4ccc1d
+2026-12-28,other-wp,missing,629cab613aaab638,984500E0LJ1003E4C014,Ultima Liquiditas JE Ltd.,IE,https://jumper.xyz/it,,,not in this export; recorded as removed if the next export also lacks it,2,4c2fca786a9e4035,126698df79e05bbc
+2026-12-28,other-wp,missing,3808e08916ca3106,,Not Multiverse Ltd,LV,https://almanak.co/almanak-mica-wp.pdf,,,not in this export; recorded as removed if the next export also lacks it,2,300ecc1cbc9d1221,784222517d3c3884
+2026-12-28,other-wp,missing,495f4077ffa17acc,,Zee World Association,LV,https://cdn.forest.inc/docs/whitepaper.pdf,,,not in this export; recorded as removed if the next export also lacks it,2,74c12f5210294439,8508c6d6dacf2fc8
+2026-12-28,other-wp,missing,e851c7ca7872135f,254900BBV7FA7LUG5913,BlockBen SIA,LV,https://blockben.com/en/products/holoverz,,,not in this export; recorded as removed if the next export also lacks it,2,84cd5243b3bb2661,9a4540863fb9a6e0
+2026-12-28,other-wp,missing,fe22a1aacf07f2a3,254900BBV7FA7LUG5913,BlockBen SIA,LV,https://vendomatiq.com/tico/whitepaper.pdf,,,not in this export; recorded as removed if the next export also lacks it,2,75802990afe3b1f5,954b6f93436e1f3e
+2026-12-28,other-wp,missing,d06854024b1f20e2,,Avantis Foundation,NL,https://www.avantisfi.com/static/micar-outline.pdf,,,not in this export; recorded as removed if the next export also lacks it,2,7034fe512d7c5d4b,9fad954d7a52eb27
+2026-12-28,emt-wp,changed,d60ff00215189257,969500SGAEBRXYUAJ739,SALVUS,FR,https://schuman.io/wp-content/uploads/EUROP-White-Paper.pdf,last_update_changed,ae_commercial_name|ae_address|wp_lastupdate,"register row content changed (ae_commercial_name, ae_address, wp_lastupdate)",2,49241a89ababfda4,ee371d6fb06d4d8f
+2026-12-28,casps,changed,ebc7661487f81fec,984500G149054BADD925,MEGE zweite GmbH,AT,,last_update_changed,ae_website|ac_lastupdate,"register row content changed (ae_website, ac_lastupdate)",2,5575e8fb173a5993,5758bd2ca3a0a898
+2026-12-28,casps,added,c2539a0e57002880,529900K171H9MPC51120,Bitget EU GmbH,AT,,,,,2,c99ea47793a4be9d,88ba203fe21e5c6e
+2026-12-28,casps,changed,919894a9745b4666,64882N0ABXS71817AI18,Belayer ООD,BG,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,0dbb1399cff6bb15,57fee9b985c30d6b
+2026-12-28,casps,changed,7c4b76ffc3a89ec9,549300ET4IUR6RCZOL84,Revolut Digital Assets (Europe) Ltd,CY,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,c81d6c57e1228644,5e09c54734c84dcb
+2026-12-28,casps,changed,93c322f5300fbd85,254900J8O1555O3B2T92,COMPLYCRYPTO DEPOSITORY EU LIMITED,CY,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,d46d57be92f9e5fc,2ec1d627ad221bd2
+2026-12-28,casps,added,8a0f25abd8c1ed41,529900TPGTVU8EHK2750,HRK LUNIS AG,DE,,,,,2,0d240ef78c04a9bb,a7378fae47e04e08
+2026-12-28,casps,added,5b2d62582aebb780,529900AYWQ6YJFL4WK91,Volksbank Bad Salzuflen eG,DE,,,,,2,d7400cb3989b4027,9869d316b9e2fa4b
+2026-12-28,casps,added,1ccf4262ae965b2d,5299001ADI8FLGT0GU28,Sparkasse KölnBonn,DE,,,,,2,f827e2c05d78c84b,aa6151c67bfa4c21
+2026-12-28,casps,added,f900f73f10e23a27,5299000AFYN2KIDKYP77,Raiffeisenbank eG,DE,,,,,2,2606d35ab300e1b2,e70b256fc2e7b9d1
+2026-12-28,casps,added,fdc674d7660ee081,529900Y1AW7UA055TW89,VR-Bank Mitte eG,DE,,,,,2,23f8a2b74572b216,a112bfb3756a1538
+2026-12-28,casps,added,3e5033b3d47812bc,529900ZCSB2NXEMMW107,Volksbank Schermbeck eG,DE,,,,,2,7385af87cc66f84c,ebb5209bc0868e31
+2026-12-28,casps,changed,459fda9c3d9ae8db,549300CQ9NLEHMRCU505,CECABANK S.A.,ES,,service_countries_added,ac_serviceCode_cou,register row content changed (ac_serviceCode_cou),2,5324cf325de5a411,90f029602699cc30
+2026-12-28,casps,changed,f8d3bba243dd6934,959800WLXH5KKCUFVT52,BIT BASE S.L.,ES,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,2bdf25c5637e84b7,4543a819b02b564b
+2026-12-28,casps,added,584c895e4e2ea36f,9695003SJ7Z9C9HIGV14,BOURSORAMA SA,FR,,,,,2,5205636856eb6654,bde93cd3e5a74356
+2026-12-28,casps,added,69e3e5cf145b035b,969500EYUH381IUM2589,ARKEA DIRECT BANK SA,FR,,,,,2,3ebcfeb964ec9df7,0873311ec9b139fc
+2026-12-28,casps,changed,b20b12f7f16387e4,5067009TZLDD94Q3W662,Bitcoin Suisse (Europe) AG,LI,,service_countries_added|last_update_changed,ac_serviceCode_cou|ac_lastupdate,"register row content changed (ac_serviceCode_cou, ac_lastupdate)",2,3f9d9ac5e95989c7,d6962d6e3b136ffa
+2026-12-28,casps,changed,209c9272d805cc6b,259400JCJJ78A4ZCXP93,SIA AlphaRoute,LV,,services_added|last_update_changed,ac_serviceCode|ac_lastupdate,"register row content changed (ac_serviceCode, ac_lastupdate)",2,5674f425e129be34,dd50b8d71d92d32a
+2026-12-28,casps,changed,70c994d6d673a5e5,648800CZ0UN5M4WVZ402,Atrya Technologies SIA,LV,,,ae_website_platform,register row content changed (ae_website_platform),2,314a292824a6e33f,bd0e89ed20d81b9c
+2026-12-28,casps,added,0c7a6faea42dcbcd,648800JPPMVG3GEZTM74,"Payset, SIA",LV,,,,,2,246633090a801454,902f368ed7fc01aa
+2026-12-28,casps,added,d52165aa0f89a9ec,259400ES9KZ2TPBKUX43,Autopay Europe SIA,LV,,,,,2,31036ca9e1b92ec6,5303f2c0b93db643
+2026-12-28,casps,changed,7dde7152f4d0d7f6,724500T7PFN30PF3ZQ87,Amdax B.V.,NL,,last_update_changed,ae_address|ac_lastupdate,"register row content changed (ae_address, ac_lastupdate)",2,da5831b708cf0187,47eef6eb99e0dd4b
+2026-12-28,ncasp,changed,c175634a9d073f78,,MEXC Global,NL,,last_update_changed,ae_decision_date|ae_lastupdate,"register row content changed (ae_decision_date, ae_lastupdate)",2,2ea9abada4b917b3,0d269e444714309b
+2026-12-28,ncasp,changed,9421b9467ff9448b,,LWEX,SK,,last_update_changed,ae_decision_date|ae_lastupdate,"register row content changed (ae_decision_date, ae_lastupdate)",2,bbf1948b9d2af165,0e627f2822d80453
